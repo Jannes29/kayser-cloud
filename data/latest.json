@@ -1,30 +1,30 @@
 {
- "collected_at": "2026-11-29T10:26:50Z",
+ "collected_at": "2026-11-29T19:15:51Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8357,
-   "chg1d_pct": 0.14
+   "price": 0.8354,
+   "chg1d_pct": 0.11
   },
   "USDJPY": {
-   "price": 159.515,
-   "chg1d_pct": 0.15
+   "price": 159.538,
+   "chg1d_pct": 0.16
   },
   "GBPCAD": {
-   "price": 1.8662,
-   "chg1d_pct": -0.04
+   "price": 1.8655,
+   "chg1d_pct": -0.08
   },
   "AUDJPY": {
-   "price": 106.075,
-   "chg1d_pct": 0.36
+   "price": 105.979,
+   "chg1d_pct": 0.27
   },
   "EURUSD": {
    "price": 1.0939,
    "chg1d_pct": -0.28
   },
   "GBPCHF": {
-   "price": 1.0949,
-   "chg1d_pct": 0.11
+   "price": 1.0943,
+   "chg1d_pct": 0.05
   },
   "WTI": {
    "price": 83.08,
@@ -49,44 +49,24 @@
  },
  "headlines": [
   {
-   "t": "Starlink-Eklat: Iran nutzte wohl Elon Musks Satelliten für Angriffe - Tech-Milliardär wütend - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1U5Sll3U0piUjZjYkg1enY3QlBYNDl5U0doRVFwVGptZllhVXIwcEx3aG0xOVk4TVVzSEs4QjZGRGktNnNFLTdVLXdxZUxTYnpFejV0aWdudll1OG92Ymc0amZxUXNhOE1XVVVYNFVjNXhPcHdXVFktU0hHYlJHek5YdGZCVE5GRGVvQ1QtU3JDaEtKMFBr?oc=5",
-   "pub": "Sun, 29 Nov 2026 09:02:00 GMT"
-  },
-  {
-   "t": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUktsUG9BQmk3Vi1Hdk4ta2g3SVFuX3RYYkRHaDhwMWtoay1HaDY4MUx5M2lZajZ1bXg3Z1ExLWpvVDh2YUxJQWNLR1NkM1VNZGdxakl4dXl4aHVZdEJaMnRSbHdnYjFnWGxjRkp6QWZaZXphdjVxS19nSXZJbkpfV1JxdFVzRW1vd3Q3YmNOOTNjemFFODlIZjFxQm1FdUFQN1RTNFg4V1ZQS2o5MHVYQXRPQ3BPSjc4dTU2SmVpUHNndVE5cmo1Mzl3eWRFUUVwenhoWE03MA?oc=5",
-   "pub": "Sun, 29 Nov 2026 03:02:00 GMT"
-  },
-  {
-   "t": "Hegseth-Bericht: Iran soll Starlink bei Angriffen auf US-Truppen genutzt haben - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGpweXZIclYxTUxNZmR0VkRHOUxWT2tESHpMTWtEU2psOXN0OG50Uks2RGJyaWZ1YXRGSFdjRUNLMEVEWVZ6OWYzaTVnUXpjSXU2RTg3R0tvbWl6a3ZtczRjVFFSNWMyamJFX01rWUpGVGx1UTJtUHoweUZYZDMyeHBrZlNKcGZtRjUyUk1aWG91VGVCXzY1alBHSmJaZ2Qxb0YwNzBMdnIyRm8wMnVTQkpqVnRUZFIyU2pBVU45UE1VVmpQNmNHWGdaM2ZEMVhHYlRDdm9tdGJNY0lSOG8wQlUwSHU?oc=5",
-   "pub": "Sun, 29 Nov 2026 05:53:22 GMT"
-  },
-  {
-   "t": "Kontrollverlust für Tech-Milliardär: Iran soll Musks Starlink gegen US-Truppen genutzt haben - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUtFVWRBVk9pWFlQLWNvSlNFMTNBSE96SjZjRlVtMDF4NEwwM0dIQ1hoUWNWZS13cWo1ZGt1R1dJSTNwYnNGUjdYQmg2cXlkcGNPTjRFdHBYRHdNTHl0VVZMeDlkU2VvaFFwcXRFTDZfRnd6ZWR5cHRmX0NsUEtsQWVWMk1vQ2RMVzBBN0RweVVFWWotcWcxSUZ0ZzdSTDZneHgtXzc1emI?oc=5",
-   "pub": "Sun, 29 Nov 2026 07:06:29 GMT"
-  },
-  {
-   "t": "Ohne Zustimmung von Elon Musk: Iran nutzte wohl Starlink bei Angriffen auf US-Truppen - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZF8xR01Sb2VrR0Fyekh2RVJSekc5M2JTNHktS1NxeGhsQXIzcDR5a0NGSWF6a19kYy1oRXczTm1QN3ZPX3RObHd4ZExwejdaRDZwR1h4NW1aNW1LamZueWZNdGtzV3NwRnZIbjd0cEZCenZPTTlEQk5EMFZ5OENRMlcyTEMwQWtIS1pTUTlTLWUzd2NLRDJNUGpfc0x0SWc?oc=5",
-   "pub": "Sun, 29 Nov 2026 02:13:32 GMT"
-  },
-  {
-   "t": "Iran soll Starlink bei Angriffen auf US-Truppen eingesetzt haben - BILD",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2dfOUpfNFJjMHpBdU1HMWU0dmoxMnQ0ZGRlWVFWbVU2VldHc0hhd3dIejBpTkZpb0hheEltaGhJMVBHWS1NOHM3eUg3UElvdXd6VWRHLVNqWmh2M2RjTVVfMENNbmEtbmJLVnprSk8tUFhXUUVwdzRsZ0hJbjJ0MUlLMzU0Znhoc1lkOHI5OWhCNEtDU1M2aEIzb2R5MDB5OHJ5aXRhVFpRX2hHUFN6aE0xcXplNHk3MFE1Z2F1RDBsYzVWUU1EbllkYkZWeXFiZXpKNHFjLTJ3RkdvWFE?oc=5",
-   "pub": "Sun, 29 Nov 2026 09:02:46 GMT"
-  },
-  {
    "t": "Iran soll bei Angriffen auf US-Streitkräfte Satelliten-Internetdienst Starlink benutzt haben - tagesschau.de",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54S3ZJT2ZUTWNHX1FLTEZTeDQtc0pPOW9zNWQ2LUZ2Qlk0LVpxbURTMU5HRFZGQ3NtQ2pCY1MxVE1QV1RyRTZPN1N5cGRFX3Q1X2J1bFJpWW53TTVpTHNJ?oc=5",
    "pub": "Sun, 29 Nov 2026 10:16:57 GMT"
   },
   {
-   "t": "Fujikura Aktie: SMBC Nikko kappt Kursziel auf 2.600 Yen - Finanztrends",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzg1QVZ5cXM1WmM5SFRCMlJpWXZYX3l2a3V4TUJNdDhaMTFSaXdzR09NZ2wzVlhKTlMzbmxzWG5lZWxfTFp1S0swRExObnBCSTZUeUNJc3lqZnQ1TjlEQXRBNm5kaEZIdzA5UFZTX3NkN2hSblFrSmlKS0FUSUhvN2tuYk9zNzhwampSM1pDMGVRQQ?oc=5",
-   "pub": "Sun, 29 Nov 2026 04:16:18 GMT"
+   "t": "Starlink-Eklat: Iran nutzte wohl Elon Musks Satelliten für Angriffe - Tech-Milliardär wütend - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1U5Sll3U0piUjZjYkg1enY3QlBYNDl5U0doRVFwVGptZllhVXIwcEx3aG0xOVk4TVVzSEs4QjZGRGktNnNFLTdVLXdxZUxTYnpFejV0aWdudll1OG92Ymc0amZxUXNhOE1XVVVYNFVjNXhPcHdXVFktU0hHYlJHek5YdGZCVE5GRGVvQ1QtU3JDaEtKMFBr?oc=5",
+   "pub": "Sun, 29 Nov 2026 07:42:24 GMT"
+  },
+  {
+   "t": "Iran soll Starlink für Angriffe auf US-Truppen benutzt haben - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUktsUG9BQmk3Vi1Hdk4ta2g3SVFuX3RYYkRHaDhwMWtoay1HaDY4MUx5M2lZajZ1bXg3Z1ExLWpvVDh2YUxJQWNLR1NkM1VNZGdxakl4dXl4aHVZdEJaMnRSbHdnYjFnWGxjRkp6QWZaZXphdjVxS19nSXZJbkpfV1JxdFVzRW1vd3Q3YmNOOTNjemFFODlIZjFxQm1FdUFQN1RTNFg4V1ZQS2o5MHVYQXRPQ3BPSjc4dTU2SmVpUHNndVE5cmo1Mzl3eWRFUUVwenhoWE03MA?oc=5",
+   "pub": "Sun, 29 Nov 2026 03:02:00 GMT"
+  },
+  {
+   "t": "Minen - oder doch Angriffe?: Iran: Detonationen an zwei Öltankern in Straße von Hormus - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVU1oaHVNQ3p3b1padzdZd1ZOREw4R0hsSk9ka1k1d3JtUEtKTjJnQ3d5NUZTN3dyWV91c20xNDhPeW10eFZhazI2U0h1eDFfOXlMT3pHa2ZfUEk4cHNaWXhvX1lDb2huaEFBNmNxWE1jcjNnMXh4LXdLWi1ScVRyMUFzUTRzS0FLNnIyMlRYY0xHb05nQ21zRDdnRXd2RXlqR3kwLQ?oc=5",
+   "pub": "Sun, 29 Nov 2026 12:22:36 GMT"
   },
   {
    "t": "Musk soll wütend gewesen sein: Iran nutzte offenbar Starlink bei Angriffen auf US-Truppen - Tagesspiegel",
@@ -94,19 +74,39 @@
    "pub": "Sun, 29 Nov 2026 09:56:57 GMT"
   },
   {
-   "t": "Der Iran hat Starlink bei Angriffen auf US-Streitkräfte eingesetzt, berichtet die „Washington Post“ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1WGlORjlJaDBUai1WOTlfRnhFcmZQanRBekVERjhJc1VKQkVYNUJXeFFBV0Z1OER3X19kMWhXMWpsLVo2SG53bDNpZEw4andyZVZrUmh3SF9wX2tiUjZDcTVCMXJGUmdjRGE2V0VUaTliamRuZjlN?oc=5",
-   "pub": "Sat, 28 Nov 2026 23:18:01 GMT"
+   "t": "„Washington Post“: Iran nutzte amerikanisches „Starlink“-Satellitensystem bei Angriffen auf US-Truppen - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGVSUlloR2VqTlBqR29qVmxyVmdFQjF1UU53Z19QUExFTUJkSDVvUUFsdUZ1QmdFS0JTMGNPd3FDbUVoWXI0WjdZcnRZVjlUSHhTV2RfVXBHM3dRNDR5YnBsdnhreWcwdDRncnVKQjA0SVRmWWkzN1NrM0kxNjlOc2I0TmRqUUpNNy1FRkpUeWJnUHY0MERNRWxDYTg2NnNNRy1lbjhwajVBVE1WLWM2T1ZMSlBTeUJhWk1xSjRjSzNUZ1JaODVGaDYzcXZRcDM2SEF3?oc=5",
+   "pub": "Sun, 29 Nov 2026 17:38:14 GMT"
   },
   {
-   "t": "Iran-Rial fällt nahe 3 Millionen pro US-Dollar unter Druck - aktien.news",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeFlsUDFxampXMW1aaV9fYkpONThuUmFBU2lCSmpHY1c1eUFhVFFHY252QnMyQzU3bmNvT0hLczh4UDYxX3FHQkVMNjZma3UzRHNMR0Y1X1NhNk1xbkhaM0FKUDJDeTFjaWlRSlpRZ2tzclBqWXJaWWNvLXRJc1RFc1h2RDU0R0Y5X2c?oc=5",
-   "pub": "Sun, 29 Nov 2026 07:44:24 GMT"
+   "t": "Iran soll Musks Starlink für Angriffe auf US-Soldaten missbraucht haben - WEB.DE",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2ZjRWhYU1lxMG9UeVA0OGxMVVlzVUVxQS1hZVAxTU9XLTc2WG8yR3hTb1pQbXp3TE9IVm1UQUdiTjJ0aU5jLUZwMDZkUGNNbFBtRlFSOVM1TE82UnRSZlFDN3MycHpkaDlmOEE2aDFmNThWdjhpeXN3WTRZUlczQUU5NU9oSktNc1QtbVM5LWVFeXRqT2UwWkRfY2w?oc=5",
+   "pub": "Sun, 29 Nov 2026 10:25:34 GMT"
+  },
+  {
+   "t": "Kontrollverlust für Tech-Milliardär: Iran soll Musks Starlink gegen US-Truppen genutzt haben - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUtFVWRBVk9pWFlQLWNvSlNFMTNBSE96SjZjRlVtMDF4NEwwM0dIQ1hoUWNWZS13cWo1ZGt1R1dJSTNwYnNGUjdYQmg2cXlkcGNPTjRFdHBYRHdNTHl0VVZMeDlkU2VvaFFwcXRFTDZfRnd6ZWR5cHRmX0NsUEtsQWVWMk1vQ2RMVzBBN0RweVVFWWotcWcxSUZ0ZzdSTDZneHgtXzc1emI?oc=5",
+   "pub": "Sun, 29 Nov 2026 07:06:29 GMT"
+  },
+  {
+   "t": "Bericht: Iran nutzte Starlink im Krieg gegen USA - ORF",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEQ3VVb0NRNk5ScnhYUUE1bHlsdGZ1b0VYUkRnZFU5TmQ2Wl9XYU1UbTVOU25nekt0cVowR09Ja1BtLVNsQXc?oc=5",
+   "pub": "Sun, 29 Nov 2026 12:28:12 GMT"
   },
   {
    "t": "Streit um Angriff gegen Iran: Mossad-Chef drängt auf israelischen Alleingang - Jüdische Allgemeine",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzZJM0pUOUdMYl8ydUZXMDdnSkhCd0toN2tKdEhEVkdDQ2V3UU5WcTg0SUI2MUJaVkRxRmRhTWtnbVZlUTVDcFpRM3BSS05VbXlGQnpZd3lTNEpvbmRXX0tDcFlUcDdzT1hSS3kyT0FfNWx1NTdncmJZaDB3QmJfWm95SjRWMm02d2M0TUx4eE5NT0h6MnQ1UHB3TTFfSUh1cUx1c1l2ZVFQT191aTJYWnpJQjVjZ09OcEd6RA?oc=5",
    "pub": "Fri, 27 Nov 2026 11:18:00 GMT"
+  },
+  {
+   "t": "Iran soll Starlink bei Angriffen auf US-Truppen eingesetzt haben - BILD",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2dfOUpfNFJjMHpBdU1HMWU0dmoxMnQ0ZGRlWVFWbVU2VldHc0hhd3dIejBpTkZpb0hheEltaGhJMVBHWS1NOHM3eUg3UElvdXd6VWRHLVNqWmh2M2RjTVVfMENNbmEtbmJLVnprSk8tUFhXUUVwdzRsZ0hJbjJ0MUlLMzU0Znhoc1lkOHI5OWhCNEtDU1M2aEIzb2R5MDB5OHJ5aXRhVFpRX2hHUFN6aE0xcXplNHk3MFE1Z2F1RDBsYzVWUU1EbllkYkZWeXFiZXpKNHFjLTJ3RkdvWFE?oc=5",
+   "pub": "Sun, 29 Nov 2026 09:02:46 GMT"
+  },
+  {
+   "t": "Anschläge, Entführungen, Morde – Deutschland und Europa im Visier des Iran - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaUFtOGxZajhSWWJtRnNhUk1xcWFFa3I0amtYUEh2dmEwY3VSNzFkUzN6aU1aMV9rWWhfOWVYemVidzRWeW0wTi1UZ2V5QXJpbnNSaWZXV2lSRDJ0TlRFQ2VxQXZUZU9YX0xZWUVra2x3ZHRrMElkR19TSmdPZkhfN2NKdkhWcjNVRWNBTFFKR3JWR205VUg5RDZkeGwycFBKWlVoNzcyM1JoQlp1LUt5R3BYTWhiZnprcTNLbThYbTZ6bFR0aFNyLU00Q2NNdklmcDdnU3dJWkIwR2RaUkE?oc=5",
+   "pub": "Sat, 28 Nov 2026 13:51:49 GMT"
   }
  ]
 }
