@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-28T20:06:53Z",
+ "collected_at": "2026-11-29T01:18:05Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -23,8 +23,8 @@
    "chg1d_pct": -0.28
   },
   "GBPCHF": {
-   "price": 1.0947,
-   "chg1d_pct": 0.09
+   "price": 1.0949,
+   "chg1d_pct": 0.11
   },
   "WTI": {
    "price": 83.08,
@@ -49,64 +49,7 @@
  },
  "headlines": [
   {
-   "t": "Anschläge, Entführungen, Morde – Deutschland und Europa im Visier des Iran - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaUFtOGxZajhSWWJtRnNhUk1xcWFFa3I0amtYUEh2dmEwY3VSNzFkUzN6aU1aMV9rWWhfOWVYemVidzRWeW0wTi1UZ2V5QXJpbnNSaWZXV2lSRDJ0TlRFQ2VxQXZUZU9YX0xZWUVra2x3ZHRrMElkR19TSmdPZkhfN2NKdkhWcjNVRWNBTFFKR3JWR205VUg5RDZkeGwycFBKWlVoNzcyM1JoQlp1LUt5R3BYTWhiZnprcTNLbThYbTZ6bFR0aFNyLU00Q2NNdklmcDdnU3dJWkIwR2RaUkE?oc=5",
-   "pub": "Sat, 28 Nov 2026 07:01:22 GMT"
-  },
-  {
-   "t": "Drohnen über RAF Lakenheath: Verdacht gegen den Iran - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVlqRmpwOGFZcmlmRUdtV3Ryajl6eUhSMFBoZVJsRlNRQ0xPU1liUG54dVdfWjdjeGhyNkQyYlJqbkthTm1yamFCYVBTWmhRUTM3YzJ4bkZFMG1uWS1IWGFBRDdPN0I5WnhLVzJnak5IUkxfNUZiN1VHVXIyeWNkbDNNd3plOGZFZXRzOHA4aXNoU21UVUlZcnp0MmhtVU9Oekpn?oc=5",
-   "pub": "Sat, 28 Nov 2026 09:11:57 GMT"
-  },
-  {
-   "t": "Zehn Tage nach der Geburt ihres Kindes: 14-Jährige im Iran totgeprügelt - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdHd4ekJoR043MEFFcWtpZXU5czRVd0YyWldVa29kMHV1NHozSjlRbUNXdHlTQThMZXFIbHR2N0hnQ0V3S29XcUE4bGpPZXJsaTREWUxPbmhidk1zTGs1QU16T3VYOWhxLTQyZzVBaG52SzRIVFRCZ24tQXh0U2xKTE5vRi1LczVBNzVZeHFtSFJldkRMdHFnbENFZVI3T3hSQU9UOGgzUTRNNzFtbzdsS1JOTkF4Q1dkSUVRM3VfczhSaWQwNTRiNE9VcFRkWk5EMlgyeGlJWV9ERlc0aWc?oc=5",
-   "pub": "Sat, 28 Nov 2026 13:20:50 GMT"
-  },
-  {
-   "t": "Streit um Angriff gegen Iran: Mossad-Chef drängt auf israelischen Alleingang - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzZJM0pUOUdMYl8ydUZXMDdnSkhCd0toN2tKdEhEVkdDQ2V3UU5WcTg0SUI2MUJaVkRxRmRhTWtnbVZlUTVDcFpRM3BSS05VbXlGQnpZd3lTNEpvbmRXX0tDcFlUcDdzT1hSS3kyT0FfNWx1NTdncmJZaDB3QmJfWm95SjRWMm02d2M0TUx4eE5NT0h6MnQ1UHB3TTFfSUh1cUx1c1l2ZVFQT191aTJYWnpJQjVjZ09OcEd6RA?oc=5",
-   "pub": "Fri, 27 Nov 2026 11:18:00 GMT"
-  },
-  {
-   "t": "Trump spielt Berichte über Hilfe Russlands und Chinas für den Iran herunter - STERN.de",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObDl2WHVQeVNWNlN3QjVib2htandMWHBvaWh4cTlzenJ0aEZoaFNISEhzY1MwczFqeUw0b2VEdFN6dEJMbGY0MjEzbjlNcXhHTTFGNU82NVJLbktLN2ptOWYtazRfTnJoUjZUM3VHVmd0Yi0yMlcyZ0RNcW91UkFnVjZYSWkxUzE3a2tIazRocXVIeUgwOXgwS2dBUmQ4MWJqRlFSMXFQZE1uZHBLYkRpNDNjUTdrVWRf?oc=5",
-   "pub": "Fri, 27 Nov 2026 03:14:37 GMT"
-  },
-  {
-   "t": "Russland und Iran könnten sich gegen Europa zusammentun, befürchten Terrorexperten - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXIzZUJQSTd1UlQtNE51ZEJCSU03T08tNUlpUVNKdFUzdGpoX243WEpYOVJHajBUbFU5S05MNC14ZUtNWW1PX3FBaXVYZVZhblNuNEpTOGoxR2pWcnBXRkJkbTMwd19UZF9fc3VaeW8yNGFFODlQNXRua2ZrRXNWSzdva0dsektHUGlHeEFzbGc4aTVMOGQySjZmUm8xWWluR292emcwWHhDMU1pS25BNkc1R0twYmh4RWJ1OW05dw?oc=5",
-   "pub": "Thu, 26 Nov 2026 16:48:00 GMT"
-  },
-  {
-   "t": "Erschütterndes Schicksal: Baby mit 14, dann prügelte sie ihr Ehemann tot - BILD",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2NmVWRMWUJ6VTJJYzVLRzkzbVhCdlFJcEhkMVcyVS1sUnRQVUhMNnFjUlRwcFVoMmtPZkxqc0QwUEg0YVhVOEtWblV1UHlLWjE2STlJWDQyMXB4M2RjWi1zUzJNcjBxQWtaWlVyYTJUZTNCT3otbnFra0FETFhBWHJwa3Q5MEszSm1oeWozc0RvVXdDMWV2bDZYUkprVU43bWFhcU5DNXV3WTdVbmdmakZ2dEVfMW42QmlKYXVIZUduWVJvckFKV3pfcjZlUkJ1dlE?oc=5",
-   "pub": "Sat, 28 Nov 2026 10:03:00 GMT"
-  },
-  {
-   "t": "Frauen in Iran: Die Unbeugsame - taz.de",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XcjZyRG5mLWIwRmdpcGE0WGxWeEhNaWcwRU9QSE45UlFOQWUwQjEzdDhRZkZoUEFtQ18yY2VlTkhKLTdpSFhteGRFV1JNRHd3?oc=5",
-   "pub": "Wed, 25 Nov 2026 19:07:18 GMT"
-  },
-  {
-   "t": "Verdacht gegen Iran: US-Militär soll Drohnen über britischem Luftwaffenstützpunkt abgewehrt haben - WELT",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOck1fM01RRUVyV19pMm10aGtJUThvNjhBQ1N2QWhhN2VaUXJSVG5sTFA2WXFzTGxlUzdLMWVMYXVQcHViZ3BvRDZ1OGkzeXBQR1JDNEhGaVdLR2IxbkRmRklLM051Q2ZwaHoyMnRrUGVza2xiekNvN0NrcEFXeVl2NEw4WjhGRWptQTgtQ2E2NWE2ODhQTUlsMDlxX2l4dkhNRHhmR3lzdGlfaHA3XzVoNk9lT1ZfRG54RFhocm5aSDhNU09zcW1ZYTJhbXNqMmlIWFBIOG1HNWE0TjI0Mm8wQVA3RHR4WENjem1Nc2tNY096M1B4Nml6X1ctM3pKWnlJdkE?oc=5",
-   "pub": "Sat, 28 Nov 2026 18:24:44 GMT"
-  },
-  {
-   "t": "USA wehrten offenbar Drohnen an britischer Militärbasis ab – Iran im Verdacht - Berliner Morgenpost",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMElfcjl4NWhGRGZQaFJqSFB3RTBhenNyOUJKTENhUEptLURwTjdBbVFObHE4bzRfNXBRWEhJQzA1RjRNMFI0THdGcG1zMVE2X1pSNnNONlprdFpiU3VpSHZHVk1HbkhzTTE4WVAzVjUyeFdrQnp1TXJpUUREbUJSUkttbDY2d1pwYURDWmpTaVBxdXhGYmVSTkJuQmdWT1hzc0J1aDRrdGVFaWlsSjk2ZUFydkFUY0xWZVNjZDROV0tjc0lsOEtIM1BCZWlBQQ?oc=5",
-   "pub": "Sat, 28 Nov 2026 17:16:43 GMT"
-  },
-  {
-   "t": "Iran: Sängerin nach Konzert ausgepeitscht - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVVRZEluMnNKbEpTX25SNTc1Z1MyRjd6T09nYVlzTC1rNXN6UXRiaFp3NE5CRFJzLWxpbzVfY2FUSW1yTmxHSEEwMmg5WHp0SmFVOVF4bXZIbTZMSjkzMU42aVNhLTRKWHMxYmg2VkJ3aFJrWUtram95Q0tDWlUtcDhTRTBPcGEw?oc=5",
-   "pub": "Fri, 27 Nov 2026 21:00:00 GMT"
-  },
-  {
-   "t": "Iran: Diesem Regime ist vollkommen egal, wie es im Ausland wahrgenommen wird - Kultur - SZ.de - SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRFFESlF2MVM5RW5jMm1jNXhhTk5GV25lTjUtRkg1dURyWDktUkdPMmlTbTh5TEZRaWtrcjJEcnJmOHdhRWJXUm1qVE1rRXpRRDMyUnNwZHE5R3o5YXZuUWJfTVlMaVg2ZGczbjF3UWFuMm0ydGlwQy1aWXBXOC1kdFpTeXlCazliUzFjalJ0VHhIUWZucDVOOVZ3?oc=5",
-   "pub": "Thu, 26 Nov 2026 12:10:01 GMT"
+   "t": "RSS-Fehler: HTTP Error 503: Service Unavailable"
   }
  ]
 }
