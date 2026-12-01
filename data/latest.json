@@ -1,72 +1,72 @@
 {
- "collected_at": "2026-11-30T11:38:32Z",
+ "collected_at": "2026-12-01T02:10:01Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8389,
-   "chg1d_pct": 0.53
+   "price": 0.8415,
+   "chg1d_pct": 0.59
   },
   "USDJPY": {
-   "price": 159.667,
-   "chg1d_pct": 0.24
+   "price": 159.621,
+   "chg1d_pct": 0.04
   },
   "GBPCAD": {
-   "price": 1.8652,
-   "chg1d_pct": -0.1
+   "price": 1.8626,
+   "chg1d_pct": -0.2
   },
   "AUDJPY": {
-   "price": 105.565,
-   "chg1d_pct": -0.12
+   "price": 105.681,
+   "chg1d_pct": -0.36
   },
   "EURUSD": {
-   "price": 1.091,
-   "chg1d_pct": -0.57
+   "price": 1.0896,
+   "chg1d_pct": -0.34
   },
   "GBPCHF": {
-   "price": 1.096,
-   "chg1d_pct": 0.21
+   "price": 1.0979,
+   "chg1d_pct": 0.22
   },
   "WTI": {
-   "price": 83.67,
-   "chg1d_pct": 0.71
+   "price": 82.51,
+   "chg1d_pct": 0.13
   },
   "BRENT": {
-   "price": 88.69,
-   "chg1d_pct": -7.07
+   "price": 88.03,
+   "chg1d_pct": -7.98
   },
   "GOLD": {
-   "price": 3689.2,
-   "chg1d_pct": 1.36
+   "price": 3616.5,
+   "chg1d_pct": -1.34
   },
   "SPX_FUT": {
-   "price": 7344.25,
-   "chg1d_pct": 0.49
+   "price": 7362.5,
+   "chg1d_pct": 0.16
   },
   "NAS_FUT": {
-   "price": 27045.0,
-   "chg1d_pct": 1.05
+   "price": 27096.0,
+   "chg1d_pct": -0.02
   }
  },
  "headlines": [
+  {
+   "t": "Israel sollte vor Regierungsbildung keine neuen Iran-Angriffe starten, sagt Donald Trump - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQk10aFBsMV9ETURJV0E0OHhkbW1FVXcyMTZaOEFMTWNSQkVRb01EWmg3ZmRMX0wzUlo4eWx6LWlRNUozeGxJUWE0VXNXSkFuQzM5SHZfWDlPaTdHbHhNM2lrZ2gxTWw5RnJqcHpZY3Q4MDhjbjV6dk81S2M4MnQzYXNNNTFZNGppU3hPcFN3MEZXejlidW15aWtGVWV0aUd1LTZEUlNjcDFoVjI0T25Wel8zbXBBcExnRllfaXY2cEw0QlhVdFdDNDRXUlczaU5TSHlBZi1LVjJCempqMFJyM2JWdzh3VUVkdmhmSldR?oc=5",
+   "pub": "Mon, 30 Nov 2026 18:35:00 GMT"
+  },
   {
    "t": "US-Militär hindert Iran am Auslegen von Seeminen in der Straße von Hormus - tagesschau.de",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VNU5LMDVydzgzdnZTRV9mQTRXSUFNUnMxZm9jUVF0amNieGRONnBSc3FsY3ZteEhwVTBPU1RsSC1vOXdrTUNSUkM1R3dsTi1kMWFkNm5ZZmtiVVJjYU1J?oc=5",
    "pub": "Mon, 30 Nov 2026 10:13:48 GMT"
   },
   {
-   "t": "Drohnen-Abschuss: Konflikt in Straße von Hormus – US-Militär hindert Iran am Auslegen von Seeminen - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYm0zMW42ZHdpNHJCT2Y1a1JESWF1NW8wMzZBeUFfSkNHejJaTnBfSFJBdldHTmVuU0lUT2tibjF2aDYwZW9NZjRKX3NoNVhBNjYwNDhWbVpTSWJPNjhQYWdiU0N5elVtNzBwYjZJbnhObFNDaE9lUTlVR0dEOHJQRVd3OERDUzNhNXZWOWFyQm9qVE5fcmVlejJGYU1uSmJ0M2gxRGxhcXJxc1JZNWJEZ0s0X05mSFdwUlFzbWxsaVVNcVJ5eHJBWGk5czVoZmJyVi1ZQ3dQa25md2ZXMlFXMUdQX0I4MDNPbWMzZGY3bHhWbXMxTHYzWDZyZUtEZDA?oc=5",
-   "pub": "Mon, 30 Nov 2026 05:16:53 GMT"
+   "t": "Iran-Angriff: Trump pfeift Israel zurück - BILD",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDczNnBMWVdiLWVLeFJGYVhSZzJfQllfNDNBWkhIblVEcVJIWjN5OS1EdlRMUXVpRmNJTnJHNkZlUzdBNFJWVDFfOGF6UEJsWFoycGRuWkQ3X3JHNVlzcEEyWGJoSDdUeXZVcU9ET0owSUhXQXdyOUJsNFFDclNPZzFxZGpxM1huMU54eHRtcUQ0V3JrTVNXVTJWSHdaYTdmdFphR2lOcXM4WG5uNEo0NDZ2NXVfWXQ4OWVkQk5R?oc=5",
+   "pub": "Mon, 30 Nov 2026 15:47:56 GMT"
   },
   {
-   "t": "„Washington Post“: Iran nutzte amerikanisches „Starlink“-Satellitensystem bei Angriffen auf US-Truppen - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGVSUlloR2VqTlBqR29qVmxyVmdFQjF1UU53Z19QUExFTUJkSDVvUUFsdUZ1QmdFS0JTMGNPd3FDbUVoWXI0WjdZcnRZVjlUSHhTV2RfVXBHM3dRNDR5YnBsdnhreWcwdDRncnVKQjA0SVRmWWkzN1NrM0kxNjlOc2I0TmRqUUpNNy1FRkpUeWJnUHY0MERNRWxDYTg2NnNNRy1lbjhwajVBVE1WLWM2T1ZMSlBTeUJhWk1xSjRjSzNUZ1JaODVGaDYzcXZRcDM2SEF3?oc=5",
-   "pub": "Sun, 29 Nov 2026 19:43:31 GMT"
-  },
-  {
-   "t": "Musk „außer sich vor Wut“: Iran soll mit Starlink US-Soldaten angegriffen haben - heise online",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUFqek9nMkI3UGlMc2RrMFhHdW85TlJibExRVDEzRmdpb3ZXU2tNXzVRWThjWHdUamFFRW9VZG9qRndkQ3lCMS14cEgwUnJwbko0Y1dpWHVmZnZweGpKS1VLXzV1YlRzNHNSWVF5ZmNiSHFYRUNkYncwQXBWX0dwWC13SGNTUlBfeUVER015Z1MycVZFeXNGNzF2SDRMQXVjdWNZNzZjWVZoWThKZEFJSGh2MVY?oc=5",
-   "pub": "Mon, 30 Nov 2026 06:03:00 GMT"
+   "t": "Iran will US-Seeblockade durchbrechen - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGlrelVtc25PNjB2S0xkUldPanhxdzk0SlBicmc1T05XbEZQTUVxeG9GWHNSMjFvYlFHTjNPMnFuNDV5UERpUVY1TFJEZVk0aGMzcURVSzVhZUNIcTFsSkJmbFBDZmJOUnZNZTlFXzYwaUVJT0M2VzM5aWxDVUNkdEU5SXBxZ0d6b1E?oc=5",
+   "pub": "Mon, 30 Nov 2026 11:17:00 GMT"
   },
   {
    "t": "\"So Gott will\": Iran will US-Seeblockade durchbrechen - n-tv.de",
@@ -74,34 +74,34 @@
    "pub": "Mon, 30 Nov 2026 10:36:14 GMT"
   },
   {
-   "t": "Im Iran werden Medikamente immer knapper - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52S0lxNXZKOGJzQTRQaURLS2RKb1hCNHAxQWpHbU5GUEJfc0VrNEZGVVVhTDFVaExLbDJSZ0xNNEk2blRaTDNEazktcWlNa0V1NHRYSGE1ZENwOHJxNThDVDZ2LW9nNTRIdnZlZVF1N2tYcDNCWjU1OENrMGYtZ9IBfkFVX3lxTE1OcUhjQ1ZvMWtERXoyRTI3TndLX3pGOGphMXVjaWREYnpVdXp0dHRHNnN6Y0c3bThYZHRxcy1WMGMybmptT0ZDblMxWmJBdTU5aEMwZFdsU0JTYUhkVld1Zzk2QlhGRHJaamhnVVdZcGVsSGd3dVRxWVAtYWY4Zw?oc=5",
-   "pub": "Mon, 30 Nov 2026 01:07:49 GMT"
+   "t": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGVRZ0s3UER2dGZBakF0RzJqdjNZTnBDSFVzYUM4VWhTREFiYnY1ZS0zeW9yTzE0N19FMHY4VktZck9JNXptMXZheXFXN05udUZWcDRqemFYNDdvenZkQTM5cVBoWXBYUXZNYVNwQUJGdjlsTXVxeWU3MEhxUmtZUENRZks0UEFYQ3JERVlGN21BZnZoV2NjaGFmck9NRmpU?oc=5",
+   "pub": "Mon, 30 Nov 2026 13:57:56 GMT"
   },
   {
-   "t": "Iran soll Starlink für Angriffe auf US-Truppen benutzt haben - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUktsUG9BQmk3Vi1Hdk4ta2g3SVFuX3RYYkRHaDhwMWtoay1HaDY4MUx5M2lZajZ1bXg3Z1ExLWpvVDh2YUxJQWNLR1NkM1VNZGdxakl4dXl4aHVZdEJaMnRSbHdnYjFnWGxjRkp6QWZaZXphdjVxS19nSXZJbkpfV1JxdFVzRW1vd3Q3YmNOOTNjemFFODlIZjFxQm1FdUFQN1RTNFg4V1ZQS2o5MHVYQXRPQ3BPSjc4dTU2SmVpUHNndVE5cmo1Mzl3eWRFUUVwenhoWE03MA?oc=5",
-   "pub": "Sun, 29 Nov 2026 03:02:00 GMT"
+   "t": "Iran droht USA mit Angriffen auf KI-Rechenzentren und historischem Börsencrash - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXBWS0ROWXAxcnhLdi1sRFRwT2JwTWxIekhNZWR6VWxRNHFJTHlKd2ZucXk5alJFanlZOXp6NktBZHF3Q2JsNHRtZ3V0Q2ZOeEpWTDEtVi1laTZGU0NxejRKSURBX3RtVWdnU3RVMDJWSjBxd2c3b2ZSNC1nZ2pqN210MXo5VG9paWY2VUZzb2RjMllmT0hsSVBEUFJGXzVnaUhuVkNST1Q?oc=5",
+   "pub": "Mon, 30 Nov 2026 12:21:31 GMT"
   },
   {
-   "t": "Medienbericht dementiert: SpaceX weist Bericht über Nutzung von Starlink durch den Iran zurück - taz.de",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1JTX0Q5aDliNEYyYzdjZFdVc1lJa05CTnV1blZ6UTF2djFPVVZ2MWxXX05PLTdKVUVkUXNhNzE0WUhmY29RZ0FoZzhiV3l1WWczUm5TTzBDSmdYbGJUdHNTVGEwWmR3a2hSUWhKNVBHZUVJbjBUX3ZHQzlPdGhiekJoUUg3RzJsT091UEFwRGJseDRMT2VGcUZMNA?oc=5",
-   "pub": "Mon, 30 Nov 2026 08:25:23 GMT"
+   "t": "Drohnen-Abschuss: Konflikt in Straße von Hormus – US-Militär hindert Iran am Auslegen von Seeminen - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYm0zMW42ZHdpNHJCT2Y1a1JESWF1NW8wMzZBeUFfSkNHejJaTnBfSFJBdldHTmVuU0lUT2tibjF2aDYwZW9NZjRKX3NoNVhBNjYwNDhWbVpTSWJPNjhQYWdiU0N5elVtNzBwYjZJbnhObFNDaE9lUTlVR0dEOHJQRVd3OERDUzNhNXZWOWFyQm9qVE5fcmVlejJGYU1uSmJ0M2gxRGxhcXJxc1JZNWJEZ0s0X05mSFdwUlFzbWxsaVVNcVJ5eHJBWGk5czVoZmJyVi1ZQ3dQa25md2ZXMlFXMUdQX0I4MDNPbWMzZGY3bHhWbXMxTHYzWDZyZUtEZDA?oc=5",
+   "pub": "Mon, 30 Nov 2026 05:16:53 GMT"
   },
   {
-   "t": "Iran greift US-Truppen mit Starlink an – Elon Musk tobt - STERN.de",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFE4elFiejVDalhfREl6eVplclVWY2NnYTJURUYxXzFERzJNSVN6TDRnX0h3dklLU0czUWVxQWNRRW9nTVJzMVFNZUVBc2JTbGxKSXRaUkdtRVNyMlFjYm8zNU5hMG5uQ01SdTk2ZTVCRWVtLTBZVnhVd2VtZnJUSVFlNjRpbGJLcVZJcDlLUW1Lb0ZhWW1ZSXFaZEoxNVFWUk93YllvRFk1dw?oc=5",
-   "pub": "Sun, 29 Nov 2026 13:10:00 GMT"
+   "t": "Starlink im Iran-Krieg: Falschbericht-Eklat zwischen Musk und „Washington Post“ – Trump mischt sich ein - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmdUSHI2ZE40VXl6MkhQS092TXQ5cTZOTklGT0ItMlMwZ0RtSWU1cXRXcHd3TnIzR3dJbl9jdmtHTGJuVmpzMU9URGxEOW1ROTMxVmg3cWhzYmZWNnFVM2hZNzRPYnVtTEN2QXppdXE2TW9JTS1VRU1fZmh4OHFFVGFsbXktdmtQUWhjQVlCRENsWUN5T29VaXhvYW9lQ2xjNnB5Xw?oc=5",
+   "pub": "Mon, 30 Nov 2026 22:31:46 GMT"
   },
   {
-   "t": "Streit um Angriff gegen Iran: Mossad-Chef drängt auf israelischen Alleingang - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzZJM0pUOUdMYl8ydUZXMDdnSkhCd0toN2tKdEhEVkdDQ2V3UU5WcTg0SUI2MUJaVkRxRmRhTWtnbVZlUTVDcFpRM3BSS05VbXlGQnpZd3lTNEpvbmRXX0tDcFlUcDdzT1hSS3kyT0FfNWx1NTdncmJZaDB3QmJfWm95SjRWMm02d2M0TUx4eE5NT0h6MnQ1UHB3TTFfSUh1cUx1c1l2ZVFQT191aTJYWnpJQjVjZ09OcEd6RA?oc=5",
-   "pub": "Fri, 27 Nov 2026 11:18:00 GMT"
+   "t": "„Washington Post“: Iran nutzte amerikanisches „Starlink“-Satellitensystem bei Angriffen auf US-Truppen - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGVSUlloR2VqTlBqR29qVmxyVmdFQjF1UU53Z19QUExFTUJkSDVvUUFsdUZ1QmdFS0JTMGNPd3FDbUVoWXI0WjdZcnRZVjlUSHhTV2RfVXBHM3dRNDR5YnBsdnhreWcwdDRncnVKQjA0SVRmWWkzN1NrM0kxNjlOc2I0TmRqUUpNNy1FRkpUeWJnUHY0MERNRWxDYTg2NnNNRy1lbjhwajVBVE1WLWM2T1ZMSlBTeUJhWk1xSjRjSzNUZ1JaODVGaDYzcXZRcDM2SEF3?oc=5",
+   "pub": "Sun, 29 Nov 2026 19:43:31 GMT"
   },
   {
-   "t": "Hegseth-Bericht: Iran soll Starlink bei Angriffen auf US-Truppen genutzt haben - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGpweXZIclYxTUxNZmR0VkRHOUxWT2tESHpMTWtEU2psOXN0OG50Uks2RGJyaWZ1YXRGSFdjRUNLMEVEWVZ6OWYzaTVnUXpjSXU2RTg3R0tvbWl6a3ZtczRjVFFSNWMyamJFX01rWUpGVGx1UTJtUHoweUZYZDMyeHBrZlNKcGZtRjUyUk1aWG91VGVCXzY1alBHSmJaZ2Qxb0YwNzBMdnIyRm8wMnVTQkpqVnRUZFIyU2pBVU45UE1VVmpQNmNHWGdaM2ZEMVhHYlRDdm9tdGJNY0lSOG8wQlUwSHU?oc=5",
-   "pub": "Mon, 30 Nov 2026 00:34:03 GMT"
+   "t": "Iran: Nutzt das Regime heimlich Starlink-Terminals aus den USA? - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGtOV0dsQTdwWUNNTUIyXzRsZlJ1R1IzWXJNUUlxZE84V1IwT0dtS1N2Qk5MTzZSQTZNREJJNnFobWV0OTZEWUN4ZTlHbVZ6NG9wUjFXZFFPOElMX0RsWkZtQlRXY0ItazZha3dqZjU0VlZYUTl2eGphTlBNMEZVcVBuNDdNVzIwMWpBNEhSLWtBYlVpVENUYW5xQmRHNDZjZ3BFVlhuZExGR0ZYZGZQeHNOcmF1NFkyalZaUkdvYVJBU2Z0cWxweG5MWQ?oc=5",
+   "pub": "Mon, 30 Nov 2026 18:23:00 GMT"
   },
   {
    "t": "Starlink-Eklat: Iran nutzte wohl Elon Musks Satelliten für Angriffe - Tech-Milliardär wütend - ZDFheute",
