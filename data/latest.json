@@ -1,72 +1,72 @@
 {
- "collected_at": "2026-12-01T19:20:42Z",
+ "collected_at": "2026-12-02T16:09:15Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8467,
-   "chg1d_pct": 1.21
+   "price": 0.8493,
+   "chg1d_pct": 0.94
   },
   "USDJPY": {
-   "price": 160.833,
-   "chg1d_pct": 0.8
+   "price": 160.853,
+   "chg1d_pct": 0.78
   },
   "GBPCAD": {
-   "price": 1.8585,
-   "chg1d_pct": -0.42
+   "price": 1.8521,
+   "chg1d_pct": -0.55
   },
   "AUDJPY": {
-   "price": 106.589,
-   "chg1d_pct": 0.49
+   "price": 106.812,
+   "chg1d_pct": 1.19
   },
   "EURUSD": {
-   "price": 1.0864,
-   "chg1d_pct": -0.63
+   "price": 1.085,
+   "chg1d_pct": -0.3
   },
   "GBPCHF": {
-   "price": 1.102,
-   "chg1d_pct": 0.59
+   "price": 1.1058,
+   "chg1d_pct": 0.78
   },
   "WTI": {
-   "price": 86.32,
-   "chg1d_pct": 4.76
+   "price": 87.2,
+   "chg1d_pct": 0.91
   },
   "BRENT": {
-   "price": 92.01,
-   "chg1d_pct": -3.82
+   "price": 92.75,
+   "chg1d_pct": -2.15
   },
   "GOLD": {
-   "price": 3634.5,
-   "chg1d_pct": -0.85
+   "price": 3674.1,
+   "chg1d_pct": 1.28
   },
   "SPX_FUT": {
-   "price": 7415.75,
-   "chg1d_pct": 0.88
+   "price": 7413.75,
+   "chg1d_pct": -0.02
   },
   "NAS_FUT": {
-   "price": 27516.75,
-   "chg1d_pct": 1.54
+   "price": 27395.75,
+   "chg1d_pct": -0.61
   }
  },
  "headlines": [
+  {
+   "t": "Russland, China, Iran: Allianz lässt zwei Kriege zu EINEM werden - BILD",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT0RUSWJXMms1UC00N2UyTzJrTTJJYUJLbnBKVWk1cnlZajA3SXNIcDZtQ0lvMmNfb0ZvTlJwQXRSaEgxQ3Y0ZkVuZWttQ3pxeS1ZeDBVSlhGcnNpQ3JMcy1INmc4c0xCSl9YT3NDLXBXSGdORVJCdXgxLWFZUWlyTWMzeWtSNlYxb3M2NTdVUnlxNWxBUW41WEI0OU9CLU4zbDBSWm1XZ3RabEZMX3RfMEpmTF9xblB1RHNMMGJBRlFDMXpKSGJvb0J4ckZVN0tZNUZZdVpyckZJQTA?oc=5",
+   "pub": "Wed, 02 Dec 2026 14:01:12 GMT"
+  },
+  {
+   "t": "Verhilft Russland Iran zu einer Trägerrakete? Westlicher Geheimdienst warnt - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWZtbkdTNDRNRmNJaTV1b0lIb1JXLW9wT1pIaU5fMEhlajQ4UmJ1bV9iaEFJMjROMXo0QmVQVHZTQlpyTV82OGdoUlhGZWQxSTR0VzRwWkgtSWdOczh0azZVelZhNXhBSHNzN0QtSW51MVR3ZW9JTTNFbk5oZVg4U3p4cjdrSmNBTmFESUhiMkhzZWRvZ2JSRTVzUHVyY3NjSDNNOTY0S3B4UE5aQkVSX1NDMldLOVpUNmRfTjd5SG1WVUQ0b2xFSHFCSlBubW82ZGE0V3p3?oc=5",
+   "pub": "Wed, 02 Dec 2026 05:00:00 GMT"
+  },
   {
    "t": "Netanjahu soll Eisenkot zu Angriff auf Iran gedrängt haben - Jüdische Allgemeine",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWJ1a3pmYjVrOUZvZVhUQ2Z4RTF4R18yU0E2d2JIX2FQbGpvUldaWklIR0pjcUlvVzQyRlh1eVdXeS1pNGxmV09VbFM3RTZLbE5nMmNXQnUtUWlnbk05d29Hc0JxVEV1YnZfUFYweHl3N2ljeEdMVkozS1d1aEoyQXBsRGZpRTRSSWcxM21DUzVPMTZacVB5c3lyaVVWZEV6YzU1dnR3?oc=5",
    "pub": "Tue, 01 Dec 2026 16:21:00 GMT"
   },
   {
-   "t": "Irans Revolutionsgarden wollen US-Seeblockade durchbrechen: „So Gott will“ - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnl1NEhBb2VJUEtKdmNMTS1aM19ic05NNlkxc1hGaXZ3OUczUlJWZHBONlJpY0ctN213RkpKMU5LRDlNN2JqZTVQejNVLXBILVZuZFBMWjd4UzRhMEd5UmhFWXB5cDhYNWs4OWV6M29KbDlMY2pfd0RYVGpCanp1bzd6enhLMDRLU1RCMUFHZVpIN1ZMaVZCdXU1N0hITzRuT05Ob3FYdGhQM0U0YjZtUGVFd0dtdw?oc=5",
-   "pub": "Tue, 01 Dec 2026 07:18:00 GMT"
-  },
-  {
-   "t": "Risse im Trump-Lager: Warum sich Fox-Moderatoren über den Iran-Krieg zoffen – Experte ordnet ein - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHBNNk9nT2VXal9pd3pKcGI3Mm9jRzRDazJxY0dMbFgtMzladWFOSElRNWJHeUxyQXE1bHdBVHo1MWtYZThNVTFXY1p6c1hCQ25fMFZtS09sY0FLb05rWjZaRHFTd25jTVBqNzV3eUVNTmRKc2RDNERYdnRjcWdVNWxIbldodTIyLXlVMkdjd21KcGNONUdNQ1pKY1IyTXJwRVJzVWUxMC1nemJzNWZFeTlrSHBlN0JnT0I1MDNVVm5kdlZ0Umc?oc=5",
-   "pub": "Tue, 01 Dec 2026 04:06:51 GMT"
-  },
-  {
-   "t": "Freight Shipping: Schwerin Aims to Relocate the Oil Tanker Eventin - Logistik Heute",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNkFYeHBlanRuV2oybW90TjRybEpNR1JCM1k0anBpenFoMHhXVmozVzB2Nko5T194YUdFSHVHUFJPNWhOdG1ocEp4d184Y05ycURiZTFabXZmcUpFb25ZMzBrV0VwNFh0MzhjeHRYNmM3c091OVctcUtkMGZad2k4ZlpTMGJZcUNodlB2Zko2T19TZ003UW5IUVRUVUxlSmpiN2dtcDZDZw?oc=5",
-   "pub": "Tue, 01 Dec 2026 16:23:00 GMT"
+   "t": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGVRZ0s3UER2dGZBakF0RzJqdjNZTnBDSFVzYUM4VWhTREFiYnY1ZS0zeW9yTzE0N19FMHY4VktZck9JNXptMXZheXFXN05udUZWcDRqemFYNDdvenZkQTM5cVBoWXBYUXZNYVNwQUJGdjlsTXVxeWU3MEhxUmtZUENRZks0UEFYQ3JERVlGN21BZnZoV2NjaGFmck9NRmpU?oc=5",
+   "pub": "Mon, 30 Nov 2026 13:57:56 GMT"
   },
   {
    "t": "Israel sollte vor Regierungsbildung keine neuen Iran-Angriffe starten, sagt Donald Trump - Spiegel",
@@ -74,9 +74,19 @@
    "pub": "Mon, 30 Nov 2026 18:35:00 GMT"
   },
   {
-   "t": "Kreta-Urlaub während des Iran-Kriegs: Liegt eine Reisewarnung vor? - Augsburger Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZzFFWE5MdW5neDVpSGZLVllQbHcxX1A1RnZ1aFpsTmN0anRGTjZ1QlAweVVQY1pXVmhsb2x0elN2NkVjZUpJOVBVTjhUUG5BYVhTNmYzek16Z1d5eDRqV2hrS3NnY1hOcVBlam10Ri1VRV96LWV0QWNSb284c0RWV2VfaF84REFTMnh6SllGeU5TcEhzRmFLVnF0TWI3SDZJbHlieDYyZ3R4MFc0V19JeFJKWm56Q2dVZ1NHN1k2VkZRenRYMXViVl9VZHk1Nlk?oc=5",
-   "pub": "Tue, 01 Dec 2026 13:17:11 GMT"
+   "t": "Europa und USA im Visier?: Iran schraubt am Traum von der Raketen-Revolution - mit dem Segen Moskaus - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkYwM0c3aTNfdUxXNVF1YnZJZ2gwYmFiRE1JeXlkdG5qYnNuN3pWZ2VpRDRhYWJPUV9uMU43VmZrNHgyVHRBNmx6SndSd3BpS2JjMXF6bkZnNTR4SWtuRDB4NG9sVkhGMklJTVBvOURNdm9JOGtkVEFxT29kbkVkVUhVckxXNDFvNEJldURuUlVKNXZ4SjRDZXlNTUx6U3FSRnVGWGc0QWdIVFhHV3d6Q1VrTGs0dw?oc=5",
+   "pub": "Wed, 02 Dec 2026 15:32:35 GMT"
+  },
+  {
+   "t": "Iran meldet Inflationsrate von mehr als 90 Prozent - Watson",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXZpUHV4dWFsaEpQdHVuR2tGeXVwVHM1UDlGdjdCejY1dFhmeWtURHBJNzZTdHFMc2UtUlNPdkw2OTZKU041NE10dGVBcXhJMUNpWFhVZ1psR1Uzai0xRUVzODlxS3FfN0xZRmJQY2dmUXRJTFN4bDdiSzlkaThLRTRmdExiT2xYUXNscjFSczB4Uk9BR1ZDSG0zRExBd0NDNnc?oc=5",
+   "pub": "Wed, 02 Dec 2026 14:17:04 GMT"
+  },
+  {
+   "t": "Iran-Krieg und hohe Benzinpreise: Sicherheitsexperte Nico Lange warnt vor anhaltenden Risiken - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeFktOVQ3eE14blBpR1dZa2xDdzlBV3BybktySWtBRHR0cU5GUFg5eFRzQXRrMW9rOTg5aUtwdWdhWkFhZ0tBUlBEckpEZEVCcWdybjFQQ01DdGc2RnJVWnh3OTFLOFllNDE3TS0tWVJqak9Fem1haG5pTjZ4cERmWllEcGtqeHRZRzVJZjBzRUl6MVdxTDhRcGFBOE5oeTA0V0drdkNyQTlBc2FLdkprMVRrZENiUGxXYUEyYUtzUHMwNTlyUTdwTW1FcHZ0b1pKME9Ga3pjckJpdWdxTkFMZGtTd0xpNmRHdDlWRUNhTXFnWnpzbUE?oc=5",
+   "pub": "Wed, 02 Dec 2026 14:18:09 GMT"
   },
   {
    "t": "US-Militär hindert Iran am Auslegen von Seeminen in der Straße von Hormus - tagesschau.de",
@@ -84,29 +94,19 @@
    "pub": "Mon, 30 Nov 2026 10:13:48 GMT"
   },
   {
-   "t": "„Washington Post“: Iran nutzte amerikanisches „Starlink“-Satellitensystem bei Angriffen auf US-Truppen - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGVSUlloR2VqTlBqR29qVmxyVmdFQjF1UU53Z19QUExFTUJkSDVvUUFsdUZ1QmdFS0JTMGNPd3FDbUVoWXI0WjdZcnRZVjlUSHhTV2RfVXBHM3dRNDR5YnBsdnhreWcwdDRncnVKQjA0SVRmWWkzN1NrM0kxNjlOc2I0TmRqUUpNNy1FRkpUeWJnUHY0MERNRWxDYTg2NnNNRy1lbjhwajVBVE1WLWM2T1ZMSlBTeUJhWk1xSjRjSzNUZ1JaODVGaDYzcXZRcDM2SEF3?oc=5",
-   "pub": "Sun, 29 Nov 2026 19:43:31 GMT"
+   "t": "US-Zinsen – warum der Kapitalzyklus mehr zählt als die Fed - das investment",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdDFnTUtZazVnRHE2ZW16bm9kNzE0TWxwVXRlelZqWWxMVWtldVhvdGFWdlc1OHhrc0JDbXNIdXdzYUFaaXBTS2pGQ1RpOU5UOXdBdmY1cHByRzY3TGtrWlNjUjBkX08xblZEWGRtNExCTFNVRmIzNDRhcEl1NGVCcVlIQ1U1dw?oc=5",
+   "pub": "Wed, 02 Dec 2026 09:45:00 GMT"
+  },
+  {
+   "t": "Kriegswinter im Iran: Stromsperren und Gasmangel treffen Millionen Haushalte - Allgemeine Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWpfbUdLS0RaV2tDc0J6YzJ5TlNBMXpaT1gtcTFsdXhLX0JVVS1yWnB1R2JRc084TXlUeHp0UEhPdkFPMkR4U1p0THp1OXllOXI3dVZiWVA1WFBqMVJneGpxbXlxcG84Vk96cWU4UmRQMnlrVnZfSkZiUHNpTGJ4VVVDTHhuUDVZZjZOZWd2OHd3MEQtZVF4aTdjdWt3anhlRUktN1FyN011Vm1l?oc=5",
+   "pub": "Wed, 02 Dec 2026 14:00:00 GMT"
   },
   {
    "t": "Starlink-Eklat: Iran nutzte wohl Elon Musks Satelliten für Angriffe - Tech-Milliardär wütend - ZDFheute",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1U5Sll3U0piUjZjYkg1enY3QlBYNDl5U0doRVFwVGptZllhVXIwcEx3aG0xOVk4TVVzSEs4QjZGRGktNnNFLTdVLXdxZUxTYnpFejV0aWdudll1OG92Ymc0amZxUXNhOE1XVVVYNFVjNXhPcHdXVFktU0hHYlJHek5YdGZCVE5GRGVvQ1QtU3JDaEtKMFBr?oc=5",
    "pub": "Sun, 29 Nov 2026 07:42:24 GMT"
-  },
-  {
-   "t": "Gedenken: Die Stunde der starken Frauen - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZkZsZExhTllaZzA2S3Ffby13aGtHeU1IQ2JlLVhtVEIzeXBwaW9kRG5vU0I0UTVHdXM4MkxoalBhOG9QTWxOUFJ6eV9ma3VwSGR4OFlrY0M0RUx1eUlFSG1tQXF1NXVZOHFqTEJhQUk4YnhIRDNDck5NNjc3Zw?oc=5",
-   "pub": "Tue, 01 Dec 2026 12:37:00 GMT"
-  },
-  {
-   "t": "Iran will US-Seeblockade durchbrechen - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGlrelVtc25PNjB2S0xkUldPanhxdzk0SlBicmc1T05XbEZQTUVxeG9GWHNSMjFvYlFHTjNPMnFuNDV5UERpUVY1TFJEZVk0aGMzcURVSzVhZUNIcTFsSkJmbFBDZmJOUnZNZTlFXzYwaUVJT0M2VzM5aWxDVUNkdEU5SXBxZ0d6b1E?oc=5",
-   "pub": "Mon, 30 Nov 2026 11:17:00 GMT"
-  },
-  {
-   "t": "Krieg und Alltag am Persischen Golf - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43dFcxN2pHT3NjUnp5SXBKMEdFVEF4RTJlQ2pjTklpa2xiS2c5MTdpZmRLTVNWTVJjbDh3MmZseTNHSzJBaVQzUWNvdDNpdGN4TXliT1FOU2pMNFRSZUFHWThHTmk2SE9oWkdmODNqQUZxb1RkY2pJ?oc=5",
-   "pub": "Tue, 01 Dec 2026 13:54:44 GMT"
   }
  ]
 }
