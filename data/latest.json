@@ -1,50 +1,50 @@
 {
- "collected_at": "2026-12-04T19:06:03Z",
+ "collected_at": "2026-12-05T01:49:02Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8516,
-   "chg1d_pct": 0.38
+   "price": 0.8522,
+   "chg1d_pct": 0.45
   },
   "USDJPY": {
-   "price": 160.632,
-   "chg1d_pct": 0.03
+   "price": 160.706,
+   "chg1d_pct": 0.08
   },
   "GBPCAD": {
-   "price": 1.8471,
-   "chg1d_pct": -0.28
+   "price": 1.8484,
+   "chg1d_pct": -0.11
   },
   "AUDJPY": {
-   "price": 105.742,
-   "chg1d_pct": -0.76
+   "price": 105.797,
+   "chg1d_pct": -0.71
   },
   "EURUSD": {
-   "price": 1.0834,
-   "chg1d_pct": -0.09
+   "price": 1.083,
+   "chg1d_pct": -0.13
   },
   "GBPCHF": {
-   "price": 1.1065,
-   "chg1d_pct": 0.21
+   "price": 1.1067,
+   "chg1d_pct": 0.23
   },
   "WTI": {
-   "price": 83.25,
-   "chg1d_pct": -1.32
+   "price": 83.07,
+   "chg1d_pct": -1.53
   },
   "BRENT": {
-   "price": 91.68,
-   "chg1d_pct": -1.36
+   "price": 91.44,
+   "chg1d_pct": -1.61
   },
   "GOLD": {
-   "price": 3792.4,
-   "chg1d_pct": 0.57
+   "price": 3820.1,
+   "chg1d_pct": 1.3
   },
   "SPX_FUT": {
-   "price": 7306.5,
-   "chg1d_pct": -1.47
+   "price": 7300.25,
+   "chg1d_pct": -1.55
   },
   "NAS_FUT": {
-   "price": 26969.25,
-   "chg1d_pct": -2.48
+   "price": 26925.0,
+   "chg1d_pct": -2.64
   }
  },
  "headlines": [
@@ -54,14 +54,14 @@
    "pub": "Fri, 04 Dec 2026 10:55:41 GMT"
   },
   {
+   "t": "Nvidia, Bitcoin, Fed: Was die Börsenwoche bewegt hat - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmN4akQwM1hVSDY3dkNHblRRbnR5TWRQMVZEeDl6OHVKM3NEa29YQXFnOFdNTmFydWZOczFlNjU2WjlKNEcwTmN5UmNRZGpqdVZsN2dKS21CUkV2X0stRF9TWjF6TG5jLWpRamdVU0RONFRrWFp4eDJLTUx3SUFMOU9naUFkRmo3UWowM1FGY1BGRmltMjZoQnIzaWNGNGNCbFhreQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 17:57:41 GMT"
+  },
+  {
    "t": "Nach Drohung: Internetnutzer verraten US-Rechenzentren an Iran - BILD",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWd5ajRVemxiZGtXelJCZGhobW1GNldrc3gzV3VCVWNVdnh5T1JiZVFQVG94ZkMyOGxQemZRYTI3dVAxZzM4UVdkUDg3a0NPaWFudFBqbG5Yc2F4ZmdJMEZmMFZqRFFMQVRmMl9WRm0yR0s0NndCU2RJVTNRcUxiTmFZaGZIdTdCQ0w4TWpDLVhiME01STdKQ2p0VXlmYkc1cFM0emFpU0ZQQnNMRDNiTkZGX3N4aXczVzBjaUNDczJQa1E4WEE?oc=5",
    "pub": "Fri, 04 Dec 2026 10:55:48 GMT"
-  },
-  {
-   "t": "Strait of Hormuz: Iran reports explosions on tankers again - Logistik Heute",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFJ3TzFLa1RqUFlpRG45eHVHY1k3OHVYUHBWZVRYOElaZjBmUGxSQjg3NTFsYmk3YmZqSlhaQmhRMGh4em9FZUVGVTVpaGt0UG9ZQVVQME5xdUNTMHZpUkJ4akhXOUQyLW5JQkNfa2xxaXdxRkVrV1ZybzU2Z0o0SXhIMnJDYVdPazFYc0VhaXRmN3RpajBDaEYtemJtUQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 18:11:00 GMT"
   },
   {
    "t": "Netanjahu drängt auf neuen Iran-Krieg, USA zu Abwehreinsätzen gezwungen - Jüdische Allgemeine",
@@ -69,9 +69,19 @@
    "pub": "Thu, 03 Dec 2026 09:02:00 GMT"
   },
   {
-   "t": "Nvidia, Bitcoin, Fed: Was die Börsenwoche bewegt hat - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmN4akQwM1hVSDY3dkNHblRRbnR5TWRQMVZEeDl6OHVKM3NEa29YQXFnOFdNTmFydWZOczFlNjU2WjlKNEcwTmN5UmNRZGpqdVZsN2dKS21CUkV2X0stRF9TWjF6TG5jLWpRamdVU0RONFRrWFp4eDJLTUx3SUFMOU9naUFkRmo3UWowM1FGY1BGRmltMjZoQnIzaWNGNGNCbFhreQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 17:57:41 GMT"
+   "t": "Strait of Hormuz: Iran reports explosions on tankers again - Logistik Heute",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFJ3TzFLa1RqUFlpRG45eHVHY1k3OHVYUHBWZVRYOElaZjBmUGxSQjg3NTFsYmk3YmZqSlhaQmhRMGh4em9FZUVGVTVpaGt0UG9ZQVVQME5xdUNTMHZpUkJ4akhXOUQyLW5JQkNfa2xxaXdxRkVrV1ZybzU2Z0o0SXhIMnJDYVdPazFYc0VhaXRmN3RpajBDaEYtemJtUQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 18:11:00 GMT"
+  },
+  {
+   "t": "Generali-Ökonom Zanghieri: Fed dürfte Leitzins im Dezember um 25 Basispunkte anheben - e-fundresearch.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdm5aX1VOTW03V3BBY2hjYXpNX3JZVnBIaTdpT2ZDbzkyU2s5ZlNNSkI5TXhzMHZOa3hfeWNDX3hxRHNfTWUyd0d2aF90Tk0td3JFYVVpRTlBejZldnlaQ1JhQlpwenphN1kycVNHT2ZpZjJCU3d5WGY1QUlST1pUNVB6YloxOXNsMW5tX3VyOHZrLVgwS2FiaEVOQWNNMlZKbUdmUlB3UGpHVHpVSG5QbHpNc2htSnZEUXVXS2ZCVDlfMXY0N0VYY0xyNmpiNDRsQkl2R0FnYjBWTEhBWmQxaGxhRnlHTzBZSkhMbWhId1pwb1Vl?oc=5",
+   "pub": "Fri, 04 Dec 2026 20:10:41 GMT"
+  },
+  {
+   "t": "\"Deutlich repressiver\": Wie der Krieg mit den USA die Macht in Iran zunehmend verschiebt - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2NzRDdkUVF3WjRCaXRRcVEyX215MmhmamdjajlhM2c3WWNIdE5zZkU4OHhxUXhVaXZDdFlrTm5TWFFiVVh0X3R3Szh0VkpYYkhoX3E5aXJPcnk1a1I1WURwNWlieW1yZUl2d2Ztdk5fWW5JUVRtWGF6YXo4SEpyVm93d3duNTZWeXNQZVdsSk9RaTdpSHRQc1JEdFUtMVIyc0NEanhZRTVHSXct?oc=5",
+   "pub": "Fri, 04 Dec 2026 19:38:00 GMT"
   },
   {
    "t": "Iran will die Seeblockade der USA brechen - es droht eine neue Eskalation - Spiegel",
@@ -79,34 +89,24 @@
    "pub": "Wed, 02 Dec 2026 18:38:00 GMT"
   },
   {
-   "t": "Generali-Ökonom Zanghieri: Fed dürfte Leitzins im Dezember um 25 Basispunkte anheben - e-fundresearch.com",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdm5aX1VOTW03V3BBY2hjYXpNX3JZVnBIaTdpT2ZDbzkyU2s5ZlNNSkI5TXhzMHZOa3hfeWNDX3hxRHNfTWUyd0d2aF90Tk0td3JFYVVpRTlBejZldnlaQ1JhQlpwenphN1kycVNHT2ZpZjJCU3d5WGY1QUlST1pUNVB6YloxOXNsMW5tX3VyOHZrLVgwS2FiaEVOQWNNMlZKbUdmUlB3UGpHVHpVSG5QbHpNc2htSnZEUXVXS2ZCVDlfMXY0N0VYY0xyNmpiNDRsQkl2R0FnYjBWTEhBWmQxaGxhRnlHTzBZSkhMbWhId1pwb1Vl?oc=5",
-   "pub": "Fri, 04 Dec 2026 13:06:07 GMT"
-  },
-  {
    "t": "Fünf Szenarien für den Iran-Krieg – und die Folgen für die Benzinpreise - Berliner Morgenpost",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUZGQVBvTmk5Y3pLbmw0WUN2VFhtS19YcW1VaGVIY0RxaGc0SkRtMEZ6V2tEUkJWVDhFWlA2MVBPZkI4bm1qS3hwZ0tVWUJsUjdxcVFEbGRwMERRS29VaHN3ZjBFc1BWQWN3ODl4cTEwVDl5enllMGFPcHpxMUdxNEtVZHN5VXM1bEJRQ1ppUlFrRlVybTNJQ2lGUGt6WTFvX0lqOWFUOXRXMHc2VXhXdVd4aHc4RTBucWNRbUcxNUZDMGI3U3Nv?oc=5",
    "pub": "Thu, 03 Dec 2026 13:28:31 GMT"
   },
   {
-   "t": "Japanischer Yen: Interventionsrisiko begrenzt Verluste gegenüber dem US-Dollar - OCBC - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVXZoanVkdElOc19hZnl0WXd5czZQZTZNZ2s4ZUZPV2hMS1AzQWFDelFMNmgwSWJWZlJlUFZUYnEtcm1ndkFROGMxQnZVM08zNFdiQVRmM3E3QW9zTjlZTnhub3lpcmo1XzBEMFYzMGV5TEsweHVodVg5TzJuQUsyMFp6TzRmTXRPcnJ1NW5LZXV3M21rYXM5NFEtYURqY0JYdmNZV3JxampPUEJVNGFVLVd3RmhoUkJpbldGVmh5V1RzeGhfd1k5QVdDZGR1UQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 16:48:59 GMT"
+   "t": "Indien entsendet 20 Kriegsschiffe ins Arabische Meer - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmk5SU04OUpDd0FiMXVVQUw4M2NDN2lYLTA3MTN1ZHIxME9CUDgxaTh2QmpEeDhjRVF3T214U2tEWFZYek5yZE1ZWjZveUlpbDh2XzRuWE9ra3lJdnFueVBGdEZUS21RanZ1UzBfZFlJN1dVdlZrYko3U3Vha2h6dDZSZEh3VFliSElrM2xueGpLSHUwNWNEQWtJUTVRak5mV19TbVBzck1oZ3BGRUxRZm9FdEg2UQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 20:35:57 GMT"
   },
   {
-   "t": "Iran-Hacker stehlen Daten aus US-Gefängnissen – Bombendrohungen über Tablets der Häftlinge - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNExiZEVMcEYxemVxVDJHamNUWTEwczNOck5VcVcxRFExOU55eGNuSzVXMUxpazg4cHVwdVk5Q1JJM3pNNk5CWHFleWdXajlUaTh0dFVEeFN6Ql9fWEJQZnZ4djNZc216eEgwNGNnSWtLNWtvamlUdVZfaUg4UU56UERkdmNlUTM4Q1lqb3V4Y1p4ck1NbzJ6VzcwbkZaU1BQTEJQT09BZUIzYU85WWNEZ0pKOHVIcWM3R2VjLTd5THdsZGhkN19vTW1wcFp2UXZMamdxeExGWQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 12:08:17 GMT"
+   "t": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGVRZ0s3UER2dGZBakF0RzJqdjNZTnBDSFVzYUM4VWhTREFiYnY1ZS0zeW9yTzE0N19FMHY4VktZck9JNXptMXZheXFXN05udUZWcDRqemFYNDdvenZkQTM5cVBoWXBYUXZNYVNwQUJGdjlsTXVxeWU3MEhxUmtZUENRZks0UEFYQ3JERVlGN21BZnZoV2NjaGFmck9NRmpU?oc=5",
+   "pub": "Mon, 30 Nov 2026 13:57:56 GMT"
   },
   {
-   "t": "Online-Trading-Betrug: Forex, CFDs, Krypto – drei Märkte, eine Masche - Anwalt.de",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEpRY19ZUmFwZXRCb1NtellOMXJ0VUY2b1VVRmF0Vk84RFBuMjFUT3VPRlVRYWFTVTAxcWlBNFhGOWtsNWNXeHJfR0MwM3AwWkxmMVdPSjZPSnotcDREOG5KaUQ5TEFRWFZTYnhyc3JCR3U4SUZzQVY4YkFTVDlFMncwLWpoVUlZV280SGpHM2lhMmwzQ09BM1lqbTl2RWhrbWh4Z1dLOTd4aF9CUTE4?oc=5",
-   "pub": "Fri, 04 Dec 2026 10:42:42 GMT"
-  },
-  {
-   "t": "Intervention ohne gute Erfolgsaussichten - Börsen-Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0ZpbzJtVTBqSGVBeW1aWGhEVUZua1VadzVwOGhmSWxFSU1xQ25qOUQzQXR1VFh0WnJRaDFqUW4xNXFrUGpSZ3gtVUNUeFgyWEhvSjF0S2FmVlNYaEZWcUZQeHdfYlhNbk1BRnRCdUIzUGFjc20xcjBtdmo3amQ1amlDSUl3UlhGU3RUeF80SQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 04:30:00 GMT"
+   "t": "USD/JPY Price Forecast: Bulls eye 162.00 despite intervention risk - tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1lPVk0tMUVUZ1A5bHhUOUVEaUhfRUtBUjFkM0wzLW1MYXZXbEVRcWxSa1J5V3g2ZTBPS2tKOGc2c3cydFEwY0NTb0RIZ2Z5aWpReU00TTRuNE5SWHl5QWE3N1h6bHNqcWs1VWgyVXMyNExFaG0xaEJXQTZ3aFE1NFY4eEt3c1NKeXU0ZUlWS09odXpMQXljX3JuMkl6Uy1nOU92dXlqV3FKRHdoeHg5MnpUT1RUb0pyekVEQ1I5NFJwTlpmVlVNTTR3?oc=5",
+   "pub": "Fri, 04 Dec 2026 22:54:59 GMT"
   }
  ]
 }
