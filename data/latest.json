@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-05T01:49:02Z",
+ "collected_at": "2026-12-05T10:44:30Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -23,65 +23,45 @@
    "chg1d_pct": -0.13
   },
   "GBPCHF": {
-   "price": 1.1067,
-   "chg1d_pct": 0.23
+   "price": 1.1071,
+   "chg1d_pct": 0.13
   },
   "WTI": {
-   "price": 83.07,
-   "chg1d_pct": -1.53
+   "price": 83.15,
+   "chg1d_pct": -1.43
   },
   "BRENT": {
-   "price": 91.44,
-   "chg1d_pct": -1.61
+   "price": 91.63,
+   "chg1d_pct": -1.41
   },
   "GOLD": {
-   "price": 3820.1,
-   "chg1d_pct": 1.3
+   "price": 3783.3,
+   "chg1d_pct": 0.33
   },
   "SPX_FUT": {
-   "price": 7300.25,
-   "chg1d_pct": -1.55
+   "price": 7305.0,
+   "chg1d_pct": -1.49
   },
   "NAS_FUT": {
-   "price": 26925.0,
-   "chg1d_pct": -2.64
+   "price": 26937.75,
+   "chg1d_pct": -2.6
   }
  },
  "headlines": [
   {
-   "t": "Zu zehn Jahren Haft verurteilt: STELP-Gründer Serkan Eren meldet sich erstmals aus iranischem Gefängnis - SWR",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjFxd1lyeExseldqUHZjM0ZLbEJGaVBGOEFlNjgwLXVzQWxweW5vV3docmVxN3FjX1cybUpTSDRkZDVCS0UyS1U1TG1tRUNFenJwQUN0a09JNHo4SzdlMXN4aHV5bl9DbDBSODdPQl9Fdm55MkpfUHhZeHVwaXBzMjlqS0lGNjdyWGQ0cnQ1dVp0Y0xJTTVSRmFuUWhNWUx2THRyWHNNZ2hFT3REX19qRVBod0xSUTQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 10:55:41 GMT"
+   "t": "F-16-Absturz bei Hormus: Pentagon prüft iranischen Abschuss - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzRKcFFIVkRWal9QakFYaHRGdy1SdWduclJUWVlYb0RZR3JTSWlTdVpxZW1hUzc1QzY5OTFXNENnMG9XRk1iVzZlZkVlZ1pYalhBOXFEVzZtZ3JkamgxY1RhWXBSWmhMWFpYSzVDR1FVNFFYSEUyTV9sX2cwa2VubG5oWFJNMnBIMDRtMW5KVE8tZ29peEM1MVEwZTZWSVpFaXJmc2N3?oc=5",
+   "pub": "Sat, 05 Dec 2026 07:21:39 GMT"
   },
   {
-   "t": "Nvidia, Bitcoin, Fed: Was die Börsenwoche bewegt hat - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmN4akQwM1hVSDY3dkNHblRRbnR5TWRQMVZEeDl6OHVKM3NEa29YQXFnOFdNTmFydWZOczFlNjU2WjlKNEcwTmN5UmNRZGpqdVZsN2dKS21CUkV2X0stRF9TWjF6TG5jLWpRamdVU0RONFRrWFp4eDJLTUx3SUFMOU9naUFkRmo3UWowM1FGY1BGRmltMjZoQnIzaWNGNGNCbFhreQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 17:57:41 GMT"
-  },
-  {
-   "t": "Nach Drohung: Internetnutzer verraten US-Rechenzentren an Iran - BILD",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWd5ajRVemxiZGtXelJCZGhobW1GNldrc3gzV3VCVWNVdnh5T1JiZVFQVG94ZkMyOGxQemZRYTI3dVAxZzM4UVdkUDg3a0NPaWFudFBqbG5Yc2F4ZmdJMEZmMFZqRFFMQVRmMl9WRm0yR0s0NndCU2RJVTNRcUxiTmFZaGZIdTdCQ0w4TWpDLVhiME01STdKQ2p0VXlmYkc1cFM0emFpU0ZQQnNMRDNiTkZGX3N4aXczVzBjaUNDczJQa1E4WEE?oc=5",
-   "pub": "Fri, 04 Dec 2026 10:55:48 GMT"
+   "t": "Mittlerer Osten - Nach Absturz von US-Kampfjet: Widersprüchliche Angaben aus dem Iran zur Ursache - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelZybFRucjBMWWlyaWM0TUczdnduakZpb0VRX2M4VXFMWnVFcDh6enVIRTREQjVlQXlDSENUMUt1OG1MZVZOV0VFMTB3TWFXT1JEaUFKNFk1aEFpZU14czFkN3h0dE1KZDEwUDN2N2FBSlNmeTMzcEtDbUdTUzJBWWRIR3JMLV9abTBOc2VKOWdPakhTbFhPTDFEUkp4d2xGZWl6REZEUXB1UGIxQ3NBbmRqWFZuc0JpSWZJ?oc=5",
+   "pub": "Sat, 05 Dec 2026 09:00:00 GMT"
   },
   {
    "t": "Netanjahu drängt auf neuen Iran-Krieg, USA zu Abwehreinsätzen gezwungen - Jüdische Allgemeine",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZl95VGNsQU1XSHcwZjB3WndPa0JQVzZJd1llZ1U3Ynl0aU9qVWJ1RHJyUHBQMzRobS1zWEREWVBIeGtiQ0M4dkNHREMyWG5qdzRzUm9nX19USVJhMDVkREk0dUFfWWcweWh2UGRSUE42bDVUX1RnMnlBU1ZBM21DQW5ySG1mcUpER3d6OEJxSG5nR25GMDFmYTRLdmF5UU1ULTBHbWVjQ2hXWW82V3JFdE9OVlB2TDdD?oc=5",
    "pub": "Thu, 03 Dec 2026 09:02:00 GMT"
-  },
-  {
-   "t": "Strait of Hormuz: Iran reports explosions on tankers again - Logistik Heute",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFJ3TzFLa1RqUFlpRG45eHVHY1k3OHVYUHBWZVRYOElaZjBmUGxSQjg3NTFsYmk3YmZqSlhaQmhRMGh4em9FZUVGVTVpaGt0UG9ZQVVQME5xdUNTMHZpUkJ4akhXOUQyLW5JQkNfa2xxaXdxRkVrV1ZybzU2Z0o0SXhIMnJDYVdPazFYc0VhaXRmN3RpajBDaEYtemJtUQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 18:11:00 GMT"
-  },
-  {
-   "t": "Generali-Ökonom Zanghieri: Fed dürfte Leitzins im Dezember um 25 Basispunkte anheben - e-fundresearch.com",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdm5aX1VOTW03V3BBY2hjYXpNX3JZVnBIaTdpT2ZDbzkyU2s5ZlNNSkI5TXhzMHZOa3hfeWNDX3hxRHNfTWUyd0d2aF90Tk0td3JFYVVpRTlBejZldnlaQ1JhQlpwenphN1kycVNHT2ZpZjJCU3d5WGY1QUlST1pUNVB6YloxOXNsMW5tX3VyOHZrLVgwS2FiaEVOQWNNMlZKbUdmUlB3UGpHVHpVSG5QbHpNc2htSnZEUXVXS2ZCVDlfMXY0N0VYY0xyNmpiNDRsQkl2R0FnYjBWTEhBWmQxaGxhRnlHTzBZSkhMbWhId1pwb1Vl?oc=5",
-   "pub": "Fri, 04 Dec 2026 20:10:41 GMT"
-  },
-  {
-   "t": "\"Deutlich repressiver\": Wie der Krieg mit den USA die Macht in Iran zunehmend verschiebt - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2NzRDdkUVF3WjRCaXRRcVEyX215MmhmamdjajlhM2c3WWNIdE5zZkU4OHhxUXhVaXZDdFlrTm5TWFFiVVh0X3R3Szh0VkpYYkhoX3E5aXJPcnk1a1I1WURwNWlieW1yZUl2d2Ztdk5fWW5JUVRtWGF6YXo4SEpyVm93d3duNTZWeXNQZVdsSk9RaTdpSHRQc1JEdFUtMVIyc0NEanhZRTVHSXct?oc=5",
-   "pub": "Fri, 04 Dec 2026 19:38:00 GMT"
   },
   {
    "t": "Iran will die Seeblockade der USA brechen - es droht eine neue Eskalation - Spiegel",
@@ -94,9 +74,29 @@
    "pub": "Thu, 03 Dec 2026 13:28:31 GMT"
   },
   {
-   "t": "Indien entsendet 20 Kriegsschiffe ins Arabische Meer - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmk5SU04OUpDd0FiMXVVQUw4M2NDN2lYLTA3MTN1ZHIxME9CUDgxaTh2QmpEeDhjRVF3T214U2tEWFZYek5yZE1ZWjZveUlpbDh2XzRuWE9ra3lJdnFueVBGdEZUS21RanZ1UzBfZFlJN1dVdlZrYko3U3Vha2h6dDZSZEh3VFliSElrM2xueGpLSHUwNWNEQWtJUTVRak5mV19TbVBzck1oZ3BGRUxRZm9FdEg2UQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 20:35:57 GMT"
+   "t": "Nvidia, Bitcoin, Fed: Was die Börsenwoche bewegt hat - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmN4akQwM1hVSDY3dkNHblRRbnR5TWRQMVZEeDl6OHVKM3NEa29YQXFnOFdNTmFydWZOczFlNjU2WjlKNEcwTmN5UmNRZGpqdVZsN2dKS21CUkV2X0stRF9TWjF6TG5jLWpRamdVU0RONFRrWFp4eDJLTUx3SUFMOU9naUFkRmo3UWowM1FGY1BGRmltMjZoQnIzaWNGNGNCbFhreQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 17:57:41 GMT"
+  },
+  {
+   "t": "Stuttgarter STELP-Gründer Serkan Eren meldet sich erstmals aus iranischem Gefängnis - SWR",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjFxd1lyeExseldqUHZjM0ZLbEJGaVBGOEFlNjgwLXVzQWxweW5vV3docmVxN3FjX1cybUpTSDRkZDVCS0UyS1U1TG1tRUNFenJwQUN0a09JNHo4SzdlMXN4aHV5bl9DbDBSODdPQl9Fdm55MkpfUHhZeHVwaXBzMjlqS0lGNjdyWGQ0cnQ1dVp0Y0xJTTVSRmFuUWhNWUx2THRyWHNNZ2hFT3REX19qRVBod0xSUTQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 10:55:41 GMT"
+  },
+  {
+   "t": "Strait of Hormuz: Iran reports explosions on tankers again - Logistik Heute",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFJ3TzFLa1RqUFlpRG45eHVHY1k3OHVYUHBWZVRYOElaZjBmUGxSQjg3NTFsYmk3YmZqSlhaQmhRMGh4em9FZUVGVTVpaGt0UG9ZQVVQME5xdUNTMHZpUkJ4akhXOUQyLW5JQkNfa2xxaXdxRkVrV1ZybzU2Z0o0SXhIMnJDYVdPazFYc0VhaXRmN3RpajBDaEYtemJtUQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 18:11:00 GMT"
+  },
+  {
+   "t": "US-Kampfjet stürzt nahe Iran ab - Drohne rettet Pilot - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjg2cEoyZ0V3NkFkNGhNMnlUZWFTaWhfWEdZZV9SZ2lZYlFkbXM4WVNFM1BWLXJuQlF3bExLWkR1Z2dCX1YyYjFCek9ucTB1RTZHcENYS2RYdmlvdlg3eTNMdEUtajFrR0FlbXBJOHpycDE2NnJDeF9STDY0WGxNNzI3cnl6a2dBSXhNUlN2WnZXdw?oc=5",
+   "pub": "Sat, 05 Dec 2026 06:48:47 GMT"
+  },
+  {
+   "t": "\"Deutlich repressiver\": Wie der Krieg mit den USA die Macht in Iran zunehmend verschiebt - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2NzRDdkUVF3WjRCaXRRcVEyX215MmhmamdjajlhM2c3WWNIdE5zZkU4OHhxUXhVaXZDdFlrTm5TWFFiVVh0X3R3Szh0VkpYYkhoX3E5aXJPcnk1a1I1WURwNWlieW1yZUl2d2Ztdk5fWW5JUVRtWGF6YXo4SEpyVm93d3duNTZWeXNQZVdsSk9RaTdpSHRQc1JEdFUtMVIyc0NEanhZRTVHSXct?oc=5",
+   "pub": "Fri, 04 Dec 2026 19:38:00 GMT"
   },
   {
    "t": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben - DIE ZEIT",
@@ -104,9 +104,9 @@
    "pub": "Mon, 30 Nov 2026 13:57:56 GMT"
   },
   {
-   "t": "USD/JPY Price Forecast: Bulls eye 162.00 despite intervention risk - tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1lPVk0tMUVUZ1A5bHhUOUVEaUhfRUtBUjFkM0wzLW1MYXZXbEVRcWxSa1J5V3g2ZTBPS2tKOGc2c3cydFEwY0NTb0RIZ2Z5aWpReU00TTRuNE5SWHl5QWE3N1h6bHNqcWs1VWgyVXMyNExFaG0xaEJXQTZ3aFE1NFY4eEt3c1NKeXU0ZUlWS09odXpMQXljX3JuMkl6Uy1nOU92dXlqV3FKRHdoeHg5MnpUT1RUb0pyekVEQ1I5NFJwTlpmVlVNTTR3?oc=5",
-   "pub": "Fri, 04 Dec 2026 22:54:59 GMT"
+   "t": "Generali-Ökonom Zanghieri: Fed dürfte Leitzins im Dezember um 25 Basispunkte anheben - e-fundresearch.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdm5aX1VOTW03V3BBY2hjYXpNX3JZVnBIaTdpT2ZDbzkyU2s5ZlNNSkI5TXhzMHZOa3hfeWNDX3hxRHNfTWUyd0d2aF90Tk0td3JFYVVpRTlBejZldnlaQ1JhQlpwenphN1kycVNHT2ZpZjJCU3d5WGY1QUlST1pUNVB6YloxOXNsMW5tX3VyOHZrLVgwS2FiaEVOQWNNMlZKbUdmUlB3UGpHVHpVSG5QbHpNc2htSnZEUXVXS2ZCVDlfMXY0N0VYY0xyNmpiNDRsQkl2R0FnYjBWTEhBWmQxaGxhRnlHTzBZSkhMbWhId1pwb1Vl?oc=5",
+   "pub": "Fri, 04 Dec 2026 20:10:41 GMT"
   }
  ]
 }
