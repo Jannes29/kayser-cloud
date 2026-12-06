@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T01:01:03Z",
+ "collected_at": "2026-12-06T08:53:21Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -49,54 +49,14 @@
  },
  "headlines": [
   {
+   "t": "Iran-Krieg: Fünf Öltanker stehen in Flammen – Revolutionsgarden sprechen von „nicht genehmigter Route“ - WELT",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQb3NJTXkwWjdibUZxYWdfNktFTThJOGV2RXJQMzNiRjZHSm5UQ01uZ1FzVlBqTG90dVYzSkhxT0NZYjRNc2RsVkZ2TEE4RUVzbHFUb21JaDdEYWd0NE9YeFMxQm43clhNUHYwX1p6a3NJT2EzZ2htRzNyclVmVUlvNmVfTHJkMnhSUnFyamNLLVUta2NadFA0MVp6NzdScld2YVpZcDdBUDVsYko1aHgxTmNvd28xWGk2dWp6UC1vc1gzRmpqTzVBYkF4SzNldmJfMUlJVkVEWXNySmIyaFZxTFJDcS1HTFE0YnUtVHdJcXA0Z0lSRk1jcTlTUWhYTWZEdlE?oc=5",
+   "pub": "Sun, 06 Dec 2026 01:12:39 GMT"
+  },
+  {
    "t": "Irans Präsident sagt, sein Volk würde eher verhungern, als sich zu beugen - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa2tZNTFNYkd3TDJFN2J2R3duT3ctN2tWQ2tvQXRNY0FUbXZJNUJrUEVIbEZYVXBuMGdpaWc1bTludlFSWG1iTTFwUDROVVZJU3lyM0M4NTRRNUxGUkluRFJJUm1ETFE2S3VxeGVmYTlrV3pJM3B1dmVlRGdtbHpqLWFDcHRQSWxvYUF3RVRMZFVtVEFVa2pyc2Y3Z0xlUTJjd2NwSXhFWl9MNTRLVzJvaWhaRTZ2c1REdW52S2x1U2Y3ekZXeUdTNHBrWFJwOFlJU01z?oc=5",
    "pub": "Sat, 05 Dec 2026 13:14:00 GMT"
-  },
-  {
-   "t": "IrAN-kRIEG: US-Kampfjet nahe Straße von Hormus abgestürzt - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmhwalh6cGhtN3pjdW1ZbFpCc0hLcmgteFItQXRzTDJHZ0gtSHpCNmItcE00QXl3NmJJZURieVQ2UXRhaVU4Ql8yZUw0QnAyWHRtS0VGSkZqdzc1WlRGUFR1MmNMSGsyYjZ4RnBMdEtnZnNhUktGNmYzemJaLTFhT2ljT2ZNWkVDVXkxOThVOUJpUQ?oc=5",
-   "pub": "Sat, 05 Dec 2026 11:53:15 GMT"
-  },
-  {
-   "t": "Mittlerer Osten - Nach Absturz von US-Kampfjet: Iran spricht von Abschuss durch seine Flugabwehr - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlF3TlFzMjJ3ZGV6R2FMSVNxcnhJOU81ZnpqRk4tQ3VRUmNETzVGSmhnX2diaHRPbUktMElSd2dfNHRDVW1nTmJZbmU4Z0hNNUhyZFU4aDJxMWgzaDlOOVdmcHZXZjFVMFluYmVvMDlRMktYeUdUV094MFZ6bE9pXzFGUXdZZkpkakVsMHBrS2c3enI0RjZHTDVadjBTd3JVQ0Z1ZlM1OWxqSkxjM19vRDdLWFhpbzha?oc=5",
-   "pub": "Sat, 05 Dec 2026 08:11:40 GMT"
-  },
-  {
-   "t": "Qatars Energieminister: Iran-Krieg macht 2026 zum Jahr von Milliardenverlusten - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWo1bkFjcEdrMEtndURySV9INzBjVDdzUl9zMjdZdi1QVjVrN2FiY29wcEZOOHUyNE5tZHpEVWF5dXJQeW9CWnlDWHdRRGl1MHlvWnpOUkIwdlE0VDFrZzZyV29LaU1fUUhJVWdNZG1vX2hEWDNEZGw3b2s3Z2tMYm5XZWxseWtzVWl5S2RnemNHcnR0S2Zrd2w4VWxaRmpTbVBpUUVXX0t1TUxTSHhWSjJ3?oc=5",
-   "pub": "Sat, 05 Dec 2026 12:22:14 GMT"
-  },
-  {
-   "t": "Netanjahu drängt auf neuen Iran-Krieg, USA zu Abwehreinsätzen gezwungen - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZl95VGNsQU1XSHcwZjB3WndPa0JQVzZJd1llZ1U3Ynl0aU9qVWJ1RHJyUHBQMzRobS1zWEREWVBIeGtiQ0M4dkNHREMyWG5qdzRzUm9nX19USVJhMDVkREk0dUFfWWcweWh2UGRSUE42bDVUX1RnMnlBU1ZBM21DQW5ySG1mcUpER3d6OEJxSG5nR25GMDFmYTRLdmF5UU1ULTBHbWVjQ2hXWW82V3JFdE9OVlB2TDdD?oc=5",
-   "pub": "Thu, 03 Dec 2026 09:02:00 GMT"
-  },
-  {
-   "t": "US-Kampfjet stürzt nahe der Straße von Hormus ab – das Pentagon prüft jetzt diesen Verdacht - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVi1ZbXY2V2dtMWtuaGlaU3Z2aVM2eW5BYmMtMHFhNVVVb0NSU3JnOXotRUE4TnBHYVdrVS1pVGNmQ2Rpb0hlVl8zWTFDcVVSVk1EblJYOVpIanFqeFlNUzgwT0NTZ1hmZ2dXUjlqeHdMZkh1QlBFRTRwcjhDSEExY0h0OUhyY29NZGVpckszR2lvcFZ1eGtIZzcwSQ?oc=5",
-   "pub": "Sat, 05 Dec 2026 11:38:16 GMT"
-  },
-  {
-   "t": "Farzad Amini: 109 Dollar Lohn: Unterricht mit leeren Händen im Iran - Jungle.World",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEtheHZLU2o2Wno2ejAwS1YwOHktMDZ4OC1CWDRjUmtYSE9xOGoxVDlxQTZ3RWNYNjRWNHFoendlMDBOeER0cmRPamdBU2U0WVFfMG5Qd1poZjk4MHdiSTk4YmRBX21lNWhaVENJeF9taTN6R01uQkZPaU93TDFuTWs3dUdtWEQ5LUN4dGpOMnhnZldkZzI2YThCYWdDTHR3d0ptZHRsTmJFdWlONTlZ?oc=5",
-   "pub": "Sat, 05 Dec 2026 17:38:00 GMT"
-  },
-  {
-   "t": "Iran-Krieg: US-Militär hat offensichtlich eigenen Kampfjet abgeschossen - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdl8xYkgwZFBqdkJLcjhLazAtMWF6cXE4Vm9yX29JNVhlNVNaempjOTl3dWFLRUpqUmM5RVdKRkRYNDc2VWpLVjhubHVyTDVzWnNrWXE3MHplZ0J3ZEt4ckdxVWVHM2w1ZGxOZ3hQSG9qQ1AtQjlXaUF6dk1GZTNkWlRNbWZjcFRIMmotSDBGdWVFZThOdTFZa0xkV1lfQ2NXWmtKeDRYVFVYMWdsM05fb0I1czZTS3VnYUp4WDE4bkdjc01aeHFiZDBud1ZocldMSFRVZVlneTU1TmRr?oc=5",
-   "pub": "Sat, 05 Dec 2026 23:40:49 GMT"
-  },
-  {
-   "t": "Fünf Szenarien für den Iran-Krieg – und die Folgen für die Benzinpreise - Berliner Morgenpost",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUZGQVBvTmk5Y3pLbmw0WUN2VFhtS19YcW1VaGVIY0RxaGc0SkRtMEZ6V2tEUkJWVDhFWlA2MVBPZkI4bm1qS3hwZ0tVWUJsUjdxcVFEbGRwMERRS29VaHN3ZjBFc1BWQWN3ODl4cTEwVDl5enllMGFPcHpxMUdxNEtVZHN5VXM1bEJRQ1ppUlFrRlVybTNJQ2lGUGt6WTFvX0lqOWFUOXRXMHc2VXhXdVd4aHc4RTBucWNRbUcxNUZDMGI3U3Nv?oc=5",
-   "pub": "Thu, 03 Dec 2026 13:28:31 GMT"
-  },
-  {
-   "t": "F-16-Absturz bei der Straße von Hormus: Pentagon prüft iranischen Abschuss - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzRKcFFIVkRWal9QakFYaHRGdy1SdWduclJUWVlYb0RZR3JTSWlTdVpxZW1hUzc1QzY5OTFXNENnMG9XRk1iVzZlZkVlZ1pYalhBOXFEVzZtZ3JkamgxY1RhWXBSWmhMWFpYSzVDR1FVNFFYSEUyTV9sX2cwa2VubG5oWFJNMnBIMDRtMW5KVE8tZ29peEM1MVEwZTZWSVpFaXJmc2N3?oc=5",
-   "pub": "Sat, 05 Dec 2026 07:21:39 GMT"
   },
   {
    "t": "Wie eine kurze Sprachnachricht aus dem Gefängnis tausende Menschen berührt - SWR",
@@ -104,9 +64,49 @@
    "pub": "Sat, 05 Dec 2026 13:15:31 GMT"
   },
   {
+   "t": "Netanjahu drängt auf neuen Iran-Krieg, USA zu Abwehreinsätzen gezwungen - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZl95VGNsQU1XSHcwZjB3WndPa0JQVzZJd1llZ1U3Ynl0aU9qVWJ1RHJyUHBQMzRobS1zWEREWVBIeGtiQ0M4dkNHREMyWG5qdzRzUm9nX19USVJhMDVkREk0dUFfWWcweWh2UGRSUE42bDVUX1RnMnlBU1ZBM21DQW5ySG1mcUpER3d6OEJxSG5nR25GMDFmYTRLdmF5UU1ULTBHbWVjQ2hXWW82V3JFdE9OVlB2TDdD?oc=5",
+   "pub": "Thu, 03 Dec 2026 09:02:00 GMT"
+  },
+  {
+   "t": "Schwefelmangel: Warum der Iran-Krieg Dünger verteuert - focusplus.de",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVdwSHFPYktrUThzdExDQlpORGRQWFhaSEdHY2VjRmdVM1RpZnEzYVRZNmdDby1KdW1Bck5XUEcyRUZtdmpBSm5lSzg0RTBIbHJEbU42QXpqNV96c0NNVjM2WmRya1JBUDJPNHR5RFlkMUhGLWxRQm1sLXFVVFd5ZjRkYl9Dd09UYWs3dlZ3aHF5dl9LTGc?oc=5",
+   "pub": "Sun, 06 Dec 2026 06:04:00 GMT"
+  },
+  {
+   "t": "Iran-Krieg: US-Militär hat offensichtlich eigenen Kampfjet abgeschossen - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdl8xYkgwZFBqdkJLcjhLazAtMWF6cXE4Vm9yX29JNVhlNVNaempjOTl3dWFLRUpqUmM5RVdKRkRYNDc2VWpLVjhubHVyTDVzWnNrWXE3MHplZ0J3ZEt4ckdxVWVHM2w1ZGxOZ3hQSG9qQ1AtQjlXaUF6dk1GZTNkWlRNbWZjcFRIMmotSDBGdWVFZThOdTFZa0xkV1lfQ2NXWmtKeDRYVFVYMWdsM05fb0I1czZTS3VnYUp4WDE4bkdjc01aeHFiZDBud1ZocldMSFRVZVlneTU1TmRr?oc=5",
+   "pub": "Sat, 05 Dec 2026 23:40:49 GMT"
+  },
+  {
+   "t": "US-Kampfjet stürzt nahe der Straße von Hormus ab – das Pentagon prüft jetzt diesen Verdacht - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVi1ZbXY2V2dtMWtuaGlaU3Z2aVM2eW5BYmMtMHFhNVVVb0NSU3JnOXotRUE4TnBHYVdrVS1pVGNmQ2Rpb0hlVl8zWTFDcVVSVk1EblJYOVpIanFqeFlNUzgwT0NTZ1hmZ2dXUjlqeHdMZkh1QlBFRTRwcjhDSEExY0h0OUhyY29NZGVpckszR2lvcFZ1eGtIZzcwSQ?oc=5",
+   "pub": "Sat, 05 Dec 2026 11:38:16 GMT"
+  },
+  {
+   "t": "Mittlerer Osten - Nach Absturz von US-Kampfjet: Iran spricht von Abschuss durch seine Flugabwehr - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlF3TlFzMjJ3ZGV6R2FMSVNxcnhJOU81ZnpqRk4tQ3VRUmNETzVGSmhnX2diaHRPbUktMElSd2dfNHRDVW1nTmJZbmU4Z0hNNUhyZFU4aDJxMWgzaDlOOVdmcHZXZjFVMFluYmVvMDlRMktYeUdUV094MFZ6bE9pXzFGUXdZZkpkakVsMHBrS2c3enI0RjZHTDVadjBTd3JVQ0Z1ZlM1OWxqSkxjM19vRDdLWFhpbzha?oc=5",
+   "pub": "Sat, 05 Dec 2026 08:11:40 GMT"
+  },
+  {
    "t": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGVRZ0s3UER2dGZBakF0RzJqdjNZTnBDSFVzYUM4VWhTREFiYnY1ZS0zeW9yTzE0N19FMHY4VktZck9JNXptMXZheXFXN05udUZWcDRqemFYNDdvenZkQTM5cVBoWXBYUXZNYVNwQUJGdjlsTXVxeWU3MEhxUmtZUENRZks0UEFYQ3JERVlGN21BZnZoV2NjaGFmck9NRmpU?oc=5",
    "pub": "Mon, 30 Nov 2026 13:57:56 GMT"
+  },
+  {
+   "t": "\"Deutlich repressiver\": Wie der Krieg mit den USA die Macht in Iran zunehmend verschiebt - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2NzRDdkUVF3WjRCaXRRcVEyX215MmhmamdjajlhM2c3WWNIdE5zZkU4OHhxUXhVaXZDdFlrTm5TWFFiVVh0X3R3Szh0VkpYYkhoX3E5aXJPcnk1a1I1WURwNWlieW1yZUl2d2Ztdk5fWW5JUVRtWGF6YXo4SEpyVm93d3duNTZWeXNQZVdsSk9RaTdpSHRQc1JEdFUtMVIyc0NEanhZRTVHSXct?oc=5",
+   "pub": "Fri, 04 Dec 2026 19:38:00 GMT"
+  },
+  {
+   "t": "IrAN-kRIEG: US-Kampfjet nahe Straße von Hormus abgestürzt - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmhwalh6cGhtN3pjdW1ZbFpCc0hLcmgteFItQXRzTDJHZ0gtSHpCNmItcE00QXl3NmJJZURieVQ2UXRhaVU4Ql8yZUw0QnAyWHRtS0VGSkZqdzc1WlRGUFR1MmNMSGsyYjZ4RnBMdEtnZnNhUktGNmYzemJaLTFhT2ljT2ZNWkVDVXkxOThVOUJpUQ?oc=5",
+   "pub": "Sat, 05 Dec 2026 11:53:15 GMT"
+  },
+  {
+   "t": "Iran will die Seeblockade der USA brechen - es droht eine neue Eskalation - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTTNEd2lLUUU0X243MThyNkNZNDdKYzJrZVF4VTFlZGdMdHM5ZlJlcXl6M1VESzh1VXgtQ3hSRFBVcmJqRG82WnNod2hRazktWlMtSXJCUXRvMzJfUTRpWGVNMk1sTXZSTjBUNjc3RE5CQjhUSkJ3V0ZGY1plMmhUUFRwcmtKMXB2X0UtRm1GcDNveWxCQkJzdUx5Y1gyYUI1N01lZDg5Y3VrMXFwOWg4MnprZmtiby1velZlNjVKTkhNRzZIN3A3UWdCa2stMmdfbl9Pd3d3YWE?oc=5",
+   "pub": "Wed, 02 Dec 2026 18:38:00 GMT"
   }
  ]
 }
