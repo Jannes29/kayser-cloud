@@ -1,62 +1,77 @@
 {
- "collected_at": "2026-12-06T17:54:17Z",
+ "collected_at": "2026-12-07T00:15:52Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8522,
-   "chg1d_pct": 0.45
+   "price": 0.8529,
+   "chg1d_pct": 0.0
   },
   "USDJPY": {
-   "price": 160.706,
-   "chg1d_pct": 0.08
-  },
-  "GBPCAD": {
-   "price": 1.8484,
-   "chg1d_pct": -0.11
-  },
-  "AUDJPY": {
-   "price": 105.797,
-   "chg1d_pct": -0.71
-  },
-  "EURUSD": {
-   "price": 1.083,
+   "price": 160.732,
    "chg1d_pct": -0.13
   },
+  "GBPCAD": {
+   "price": 1.8468,
+   "chg1d_pct": -0.19
+  },
+  "AUDJPY": {
+   "price": 105.919,
+   "chg1d_pct": -0.55
+  },
+  "EURUSD": {
+   "price": 1.0828,
+   "chg1d_pct": 0.14
+  },
   "GBPCHF": {
-   "price": 1.1071,
-   "chg1d_pct": 0.13
+   "price": 1.1078,
+   "chg1d_pct": 0.19
   },
   "WTI": {
-   "price": 83.15,
-   "chg1d_pct": -1.43
+   "price": 83.16,
+   "chg1d_pct": 0.01
   },
   "BRENT": {
-   "price": 91.63,
-   "chg1d_pct": -1.41
+   "price": 91.6,
+   "chg1d_pct": -0.03
   },
   "GOLD": {
-   "price": 3783.3,
-   "chg1d_pct": 0.33
+   "price": 3843.9,
+   "chg1d_pct": 1.6
   },
   "SPX_FUT": {
-   "price": 7305.0,
-   "chg1d_pct": -1.49
+   "price": 7325.0,
+   "chg1d_pct": 0.27
   },
   "NAS_FUT": {
-   "price": 26937.75,
-   "chg1d_pct": -2.6
+   "price": 27055.5,
+   "chg1d_pct": 0.44
   }
  },
  "headlines": [
+  {
+   "t": "Steinmeier in Golfregion: Iran-Krieg \"unklug und vermeidbar\" - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkRmUi1ZWUtmNWplT0ZtQkxfU2RxaGR2eV90TVhzdVI2OWJrMUFIX3hDWGI3Wi1nQXJsaUlOMWxmRklQZElLaUdMbVFYQ3lIN1RobnhNYVpQSEZCT2RQaUJaMGZ4eEhFZGFySUo3VXRTcC1nZE1vcEJqV0ZzV1hTNDRMY3RZN2ZMYnlUYnBFYWs2QlcwTUxNdTBaaGdPOUFyZ3VpRnFFT1c?oc=5",
+   "pub": "Sun, 06 Dec 2026 10:30:00 GMT"
+  },
   {
    "t": "Führt die eskalierende Inflation im Iran zu einer Ernährungskrise? - DW.com",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRm55QVNpS2xRWkFET0RuNGlHbnNTVkt6YW5FaGlWS1hQeURDcm1Vcjd5a01LU0thUnFmS3FzMHVnZGRHLUVkMThUay01blVZdEN4Y3JGcWxYcHRqcWF1YjlSNEpCLWlHaXpyaFFhc1lHdXhJX3lmcUVKNGp5VDZuMG4tdGVjaU9qWFJLWW81UklOWHRSQUp4TFN0MNIBmwFBVV95cUxNZHdHSTg0alFuSVJpSm84TkxXNHRsLXI1ZDVDbmhkRWpmaFdPbTZZM09MWU9mNVJWS0pfLVVOV0x4SzdmMk1GSzVob3BXT3k2NkxhZXdqTW1ZWjVPZlZQU3llZGdXMnZpSlJNeVFuSDVGcTFnZ0JoTDloLUh5WUI5b2R3LTA5SzMxOHVHTjdqZWhodUdpUGF3ckpYRQ?oc=5",
    "pub": "Sun, 06 Dec 2026 13:45:32 GMT"
   },
   {
+   "t": "Meinung: Fed: Zinserhöhung mit Risiko – droht ein Börsencrash? - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUkybks4Sk8xYVg2QzBsY05fZzZaYlhNdHNuSEFLTS1xcF9qNTJaWmIyd1dsUkNMSnFDZTduNWo0d1V3UUg0eDFuWTBPcmt6U1hzdjJQZEpJajBqVWNOQURrcUl6QzdXVWJUUTVaTUFNWHRobERPeE9Lc3JjTExmR19NQmpLSWEwSzBMRjRDajJqbGZHVHNBX1VOZFJEbGdOeUtvX29CaktBbTRHZnQzdEhjYzFRVWd1UkpQX3F6VmxnYnduT0xGVVJXNjZrTnl4eXc?oc=5",
+   "pub": "Sun, 06 Dec 2026 18:36:00 GMT"
+  },
+  {
    "t": "„Sie suchen einen Hals für ihren Galgenstrick“ – Teheran will nun den nächsten Aufstand verhindern - WELT",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdHZtYnNVZVAyY2hEWlYwc2haLXlYSXdsQXk0TnVKYWtqUk9hRUp0OFk1VkhXN0VqV1ZpaS1LMjJKbmQ4anJxSTRmSDlnVTRDMGEwUkRVRk1HWUZhOG95SGltd3A2UjI4UU9UTTJZSl96S2JUMHRTZ0tkbmRvTmd6TlFQQk93NktWRzRRVXNoUUpTQmJfRkQwM2hzR3ZLbkduVzJ5UVJINWFDQ0ZzbEk3YWJZbTczWHpjYmdfaTVqV3pma0pWWENRSnFPTDNFeFh6WnFQOE05Y1ByXzJ3MmFEVlhoQWxTNG00aFVUY29ZUVlibU1aOHpJSEprUzlJQjJWOEZzakJ3Y2NuZw?oc=5",
    "pub": "Sun, 06 Dec 2026 11:40:11 GMT"
+  },
+  {
+   "t": "Fünf Israelis wegen mutmaßlicher Spionage für den Iran angeklagt - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmJSS2xvQ3d1dUN4bFNQVm5UNzVPa091REdsdkFhdUVWVDdrVFRtRG9GMmphSUY2bWRpT0VVQ0F5NXNuWUZlOElKU09ocG53Y3BvdjZDM19Xa1hkdkxrNnBBVlRoUXM2bTZoZEtuUmRHYXlnTGxWZDY2NmxZSmVMTU54UGptS19ZWDExOE1fWjV5aWlTMGgxaWh2WldONkpHc3ZrM2dxS0RFY1FxcWFyUA?oc=5",
+   "pub": "Sun, 06 Dec 2026 12:33:00 GMT"
   },
   {
    "t": "Steinmeier kritisiert Iran-Krieg - MDR.de",
@@ -69,14 +84,9 @@
    "pub": "Sun, 06 Dec 2026 12:18:16 GMT"
   },
   {
-   "t": "Fünf Israelis wegen mutmaßlicher Spionage für den Iran angeklagt - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmJSS2xvQ3d1dUN4bFNQVm5UNzVPa091REdsdkFhdUVWVDdrVFRtRG9GMmphSUY2bWRpT0VVQ0F5NXNuWUZlOElKU09ocG53Y3BvdjZDM19Xa1hkdkxrNnBBVlRoUXM2bTZoZEtuUmRHYXlnTGxWZDY2NmxZSmVMTU54UGptS19ZWDExOE1fWjV5aWlTMGgxaWh2WldONkpHc3ZrM2dxS0RFY1FxcWFyUA?oc=5",
-   "pub": "Sun, 06 Dec 2026 12:33:00 GMT"
-  },
-  {
-   "t": "Irans Präsident sagt, sein Volk würde eher verhungern, als sich zu beugen - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa2tZNTFNYkd3TDJFN2J2R3duT3ctN2tWQ2tvQXRNY0FUbXZJNUJrUEVIbEZYVXBuMGdpaWc1bTludlFSWG1iTTFwUDROVVZJU3lyM0M4NTRRNUxGUkluRFJJUm1ETFE2S3VxeGVmYTlrV3pJM3B1dmVlRGdtbHpqLWFDcHRQSWxvYUF3RVRMZFVtVEFVa2pyc2Y3Z0xlUTJjd2NwSXhFWl9MNTRLVzJvaWhaRTZ2c1REdW52S2x1U2Y3ekZXeUdTNHBrWFJwOFlJU01z?oc=5",
-   "pub": "Sat, 05 Dec 2026 13:14:00 GMT"
+   "t": "Absturz des US-Kampfjets wohl durch eigene Streitkräfte verursacht - STERN.de",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHc0WENpdGNsaTlkS1pSTFA5ZHZHejF2T2NjN1BWRFliTXBIUHcxYlU3WEpPaWVzLXptVHBCcFBiM2ZBcXZYOU5VVjlBTkRyclRtVlozRUNLVGlnZFZxQkFramQ2eGlRSzFHYWt1RExOamtwZlVMWXRZRHFzQVJId1BmLXI5UGM1aEw1NGdZbGk4TjF6ek1kZ0xEVzNxWHM2Y2tTa3ZFRVVWLXRw?oc=5",
+   "pub": "Sun, 06 Dec 2026 22:41:00 GMT"
   },
   {
    "t": "Wie eine kurze Sprachnachricht aus dem Gefängnis tausende Menschen berührt - SWR",
@@ -84,29 +94,19 @@
    "pub": "Sat, 05 Dec 2026 13:15:31 GMT"
   },
   {
-   "t": "Wadephul in Pakistan: Chance für Diplomatie im Iran-Krieg - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc2J3c2FfWHlxSkwyaGlDSjdmcWJ0VE9uMkZsZzIxQmFOTTdRNE5qanlkdHpUODljVnlkajB6ZGJXN0hiSHpNb08yME8zTm14NmJ6MG9HVE9WNDdwcHFjQU9udHpmTmhLVmRFajg5RWh0WEhaQlUyTkEzZVBzNER6cnpmdWFReHBHSWJ6RW5fM1lXbVpGN3V5c29OTXdDZ0JQQnZUczdweWZVUHc2SkJBbXlINktMb2JnNjVz?oc=5",
-   "pub": "Sun, 06 Dec 2026 08:56:26 GMT"
-  },
-  {
-   "t": "Absturz nahe Iran: Wurde ein F-16 von einem anderen US-Kampfjet abgeschossen? - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMS1zOTR6cGNkQnBuc0RiRElTZWFkZUlVV3FEaTNCWXgwZ2loZjdSajY4dE5iQW5JWjA3RThnMGM2UGJaYUx5T2xVV3dXTWE5QWZ1bGxHQTF3aGtjQUdUME9fMUNoZXpqV180bkt0TUR4UFc4MlVCRExqSW5GTGdYMHg0NGZQUGpWdXBEaEZxRVYxUGJsZks4MUhhbERhRmZTeFdN?oc=5",
-   "pub": "Sun, 06 Dec 2026 16:14:56 GMT"
-  },
-  {
-   "t": "(m+) Meinung: Henrik Müller: Die Fed ist gut für eine Überraschung - Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYVNtdE9IWDg2NDFmY0h1dklMbGxQYXN1VC11dmhEdG5GYVZSdHpJRUVDUGVuYkhuaS02RlllTGRfX0dzWTA0TVdJSGFnR21qZngtNDhJUzNGdUNlbktqbnV0NXotZlY0ZHZDaXRUQUZsZWdTaDUtVGx6OTgyX3V2SFhTVzRyTVlSZm1GdjNGVGxqS2lONWFEcGgwdU9tMXZOZGtySW9vMVQ4SHRtc0p2QTNZc0pjSzVqV0hOaTlIR1VTVm15ekZnZnlIbGdYVm5kd2J4cGVaYmlSU2ttV0FvYQ?oc=5",
-   "pub": "Sun, 06 Dec 2026 09:41:00 GMT"
-  },
-  {
-   "t": "Steinmeier in Golfregion: Iran-Krieg \"unklug und vermeidbar\" - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkRmUi1ZWUtmNWplT0ZtQkxfU2RxaGR2eV90TVhzdVI2OWJrMUFIX3hDWGI3Wi1nQXJsaUlOMWxmRklQZElLaUdMbVFYQ3lIN1RobnhNYVpQSEZCT2RQaUJaMGZ4eEhFZGFySUo3VXRTcC1nZE1vcEJqV0ZzV1hTNDRMY3RZN2ZMYnlUYnBFYWs2QlcwTUxNdTBaaGdPOUFyZ3VpRnFFT1c?oc=5",
-   "pub": "Sun, 06 Dec 2026 10:30:00 GMT"
+   "t": "Irans Präsident sagt, sein Volk würde eher verhungern, als sich zu beugen - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa2tZNTFNYkd3TDJFN2J2R3duT3ctN2tWQ2tvQXRNY0FUbXZJNUJrUEVIbEZYVXBuMGdpaWc1bTludlFSWG1iTTFwUDROVVZJU3lyM0M4NTRRNUxGUkluRFJJUm1ETFE2S3VxeGVmYTlrV3pJM3B1dmVlRGdtbHpqLWFDcHRQSWxvYUF3RVRMZFVtVEFVa2pyc2Y3Z0xlUTJjd2NwSXhFWl9MNTRLVzJvaWhaRTZ2c1REdW52S2x1U2Y3ekZXeUdTNHBrWFJwOFlJU01z?oc=5",
+   "pub": "Sat, 05 Dec 2026 13:14:00 GMT"
   },
   {
    "t": "Iran-Krieg: Fünf Öltanker stehen in Flammen – Revolutionsgarden sprechen von „nicht genehmigter Route“ - WELT",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQb3NJTXkwWjdibUZxYWdfNktFTThJOGV2RXJQMzNiRjZHSm5UQ01uZ1FzVlBqTG90dVYzSkhxT0NZYjRNc2RsVkZ2TEE4RUVzbHFUb21JaDdEYWd0NE9YeFMxQm43clhNUHYwX1p6a3NJT2EzZ2htRzNyclVmVUlvNmVfTHJkMnhSUnFyamNLLVUta2NadFA0MVp6NzdScld2YVpZcDdBUDVsYko1aHgxTmNvd28xWGk2dWp6UC1vc1gzRmpqTzVBYkF4SzNldmJfMUlJVkVEWXNySmIyaFZxTFJDcS1HTFE0YnUtVHdJcXA0Z0lSRk1jcTlTUWhYTWZEdlE?oc=5",
    "pub": "Sun, 06 Dec 2026 01:12:39 GMT"
+  },
+  {
+   "t": "Netanjahu drängt auf neuen Iran-Krieg, USA zu Abwehreinsätzen gezwungen - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZl95VGNsQU1XSHcwZjB3WndPa0JQVzZJd1llZ1U3Ynl0aU9qVWJ1RHJyUHBQMzRobS1zWEREWVBIeGtiQ0M4dkNHREMyWG5qdzRzUm9nX19USVJhMDVkREk0dUFfWWcweWh2UGRSUE42bDVUX1RnMnlBU1ZBM21DQW5ySG1mcUpER3d6OEJxSG5nR25GMDFmYTRLdmF5UU1ULTBHbWVjQ2hXWW82V3JFdE9OVlB2TDdD?oc=5",
+   "pub": "Thu, 03 Dec 2026 09:02:00 GMT"
   }
  ]
 }
