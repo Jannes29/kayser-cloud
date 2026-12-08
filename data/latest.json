@@ -1,112 +1,55 @@
 {
- "collected_at": "2026-12-08T08:13:41Z",
+ "collected_at": "2026-12-08T20:30:07Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8537,
-   "chg1d_pct": 0.01
+   "price": 0.8555,
+   "chg1d_pct": 0.22
   },
   "USDJPY": {
-   "price": 160.5,
-   "chg1d_pct": -0.15
+   "price": 160.778,
+   "chg1d_pct": 0.02
   },
   "GBPCAD": {
-   "price": 1.8511,
-   "chg1d_pct": 0.2
+   "price": 1.8542,
+   "chg1d_pct": 0.37
   },
   "AUDJPY": {
-   "price": 105.566,
-   "chg1d_pct": -0.28
+   "price": 105.828,
+   "chg1d_pct": -0.03
   },
   "EURUSD": {
-   "price": 1.0867,
-   "chg1d_pct": 0.42
+   "price": 1.0871,
+   "chg1d_pct": 0.46
   },
   "GBPCHF": {
-   "price": 1.1095,
-   "chg1d_pct": 0.11
+   "price": 1.1135,
+   "chg1d_pct": 0.47
   },
   "WTI": {
-   "price": 82.24,
-   "chg1d_pct": 0.8
+   "price": 82.08,
+   "chg1d_pct": 0.6
   },
   "BRENT": {
-   "price": 90.66,
-   "chg1d_pct": 0.86
+   "price": 90.57,
+   "chg1d_pct": 0.76
   },
   "GOLD": {
-   "price": 3809.0,
-   "chg1d_pct": 0.64
+   "price": 3789.1,
+   "chg1d_pct": 0.11
   },
   "SPX_FUT": {
-   "price": 7256.25,
-   "chg1d_pct": 0.35
+   "price": 7268.25,
+   "chg1d_pct": 0.51
   },
   "NAS_FUT": {
-   "price": 26669.0,
-   "chg1d_pct": 0.67
+   "price": 26734.5,
+   "chg1d_pct": 0.92
   }
  },
  "headlines": [
   {
-   "t": "Iran: Krieg kostet US-Haushalte im Schnitt 2340 Dollar - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNWM0NzZpaTE1MWJENDhOdTBreUpmZGtkMlI5NGJGbU9WNWVnVkJmTVFZZXh4YUxVY19JZFRSVGV5QTFpWnU0UlU0aUVmN3p3VHh6Z0xTbnRLMWtrLWdLdllTa20xMERhWl9JU2tzdEk3Nmd0MzdfMng0RGxFY1dCczZ0enZVcy1PSzQ5OVdWQmtELVJ3OUZTcWpSZU5uTVZFTVhhVHYtaVRKWjdZcEZPYWYtY19TNkdrR3NVUl9HUDY?oc=5",
-   "pub": "Mon, 07 Dec 2026 20:37:00 GMT"
-  },
-  {
-   "t": "Fed-Zinsentscheid am Mittwoch: Steigt der US-Leitzins? Klare Prognose - Berliner Morgenpost",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnU3NHd1djFvWGJUU3pCdWlpeUVacWdEYl9PbTJnalBhMlNGWHFTaHk2VlpSOGpSNGdZeHpFZjZwTGZPSS1kT0tJQjREWU16NWFnRWpQU1hKTTd2X3ZGdm01Qi1BNFhwY3RUY1VjclZPQ3pZdGZDSjJDZGZQSm1jRTZBTWVxQmVYS3lfNGc3VGtrSVlobGx4SkZOT2dvNHN5SDFMTkY0OUhkWUNFc200WWtLdnd4amZaWHNFN1B0S25ESVZNcE9Sd1QzT00xdw?oc=5",
-   "pub": "Mon, 07 Dec 2026 16:22:41 GMT"
-  },
-  {
-   "t": "Luftqualitätsindex (AQI) für Hamadan und Luftverschmutzung in Iran | IQAir Deutschland - IQAir",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cc2t3Mk5sZ1FkMDlabjJNMGU2QXYweXA3QWdBSUlEX2lfVVNoQnc1RnNtMTctWkROelQ5WFZVSU91YnJWTHVsZ2JVOHZndHJ0ZEhaUW9iTWpVR1JQbDNISmFESDZBdlBN?oc=5",
-   "pub": "Tue, 08 Dec 2026 07:47:46 GMT"
-  },
-  {
-   "t": "Fed unter gewaltigem Druck: Trump mit „riesiger“ Forderung - Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVms0ODMtYjE5RWtSdXFmLVJaNjBWTXNMYmlKSjB2cjRCdzhOS2ZsYjl0REtpMmM0Uk1hS3NOZDlxOE01YTRLRU1DbVVaZFBaNzlsZEZ6VHY0aURrNHkzTGRXZEpNQmNlcDR4bzd4MTZoaWxSUEUtNzNfVUFxWElxdHVIT2VkeUJ5dFhfZVlDaFh5Zmp1bnE2MksxUnprYjltX0F6WlF3R1lZSmVyQXNXZ0tGM0E3Y2JETzdmelNNdVRPZE85?oc=5",
-   "pub": "Tue, 08 Dec 2026 05:21:00 GMT"
-  },
-  {
-   "t": "Droht ein folgenschwerer Fehler? Ackman warnt vor dem Zinskurs der Fed - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeW1PYjNrMUxEaDU0WElMS0hPcDRqZU12TnZ2Y3ppeVRBOW55NDNHLWVKTzV4am1xeGowWDdRaWtjd3hYMHhoRklpakVXbjY5UHRvdVJzX0s2T0tZLVA5NW96Y21jOXQ3ME9HV2Uxc1FOenFLVllsaE1EZ0trcDMwUTY3cDZYNUtndDN5LWxRdEd5aDE3U2JRbnBNaG9QRlY3NjRNRkQwSno3VEFuVzJMWURnWkhXZ1hMZ0Nla1JONTRtUXpLa25RT3BHbGl5aGZvM1lpc1N4OXF4RXFMUlJDc2FZRVQ5cWpJdzl0MFF4akpVZUN4Yl9lczg2OV9JNUx6?oc=5",
-   "pub": "Tue, 08 Dec 2026 07:56:00 GMT"
-  },
-  {
-   "t": "Israel: Eisenkot würde neuen Iran-Angriff Israels und der USA unterstützen - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcV9tQV9feEZXZXZSelk1UmtUbWRydVlDcDMtRFYzMGtuTmd0QjU0VEFSU1liaVdwaVQ2czlJMTVsRkNtdklPbkhPcVAzaU04QklXVlNKcGVqU1hFUkVSdEVsQmF4aklmTng1N09temVlc2J4NkhjRkFWcnVjOVN2ZlotdmJ4eGdPS1NhMmRVejVTWWJaVW9lbzIzODdFa3pwazNEZW1R?oc=5",
-   "pub": "Mon, 07 Dec 2026 11:11:53 GMT"
-  },
-  {
-   "t": "Iran-Krieg: Warum Tanker trotz Gefahren die Hormus-Meerenge durchfahren - Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWRHZGZYRzFTS3pPTjI1RmNZZkNGZWNJZExFdTd4Q1NIcDJWX1lBc0JWSU1CN3lPYTdQUkZhcGVmRDcxQ2VVTUthajJpVzZVWk9CeDRfejhRWW9yT0F2MXZfRkd0Y2RBR1paZURCaEVYY2t0MTR6Z1kxSFZ3dkQwempMSzZBSlptVW1yNTVzVUs1NG9YZjBUNVlWTEJZVkNuMWg4dWQyUDdRYlptWjVKancxVllVSEJIRC1MYVRWQW5KQi1xcVdJMG9VQ18?oc=5",
-   "pub": "Tue, 08 Dec 2026 04:32:51 GMT"
-  },
-  {
-   "t": "Möglicher Iran-Angriff: Israel Katz macht Gadi Eisenkot Vorwürfe - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkJ1N3dCdWQ0QUNBaXJQQ1BPWFdweDBJZDcxSmgya0RRWTZ4cWJ5d255aDR1Z3NfZTZ6Mmk3ZDEtVUVtVU9IaFd4Q2FrNG56VEFYTjI5MXV5bG1CQ1p5UGdHVjBFYndVd3BZVnY3d0w1aXNEYTJXMDdMYS1RZng1dkNrRDNtUl94OExGMl84cXB6czJ2cUxRZVFyQXE5QXRHakxJ?oc=5",
-   "pub": "Mon, 07 Dec 2026 16:19:00 GMT"
-  },
-  {
-   "t": "Bei geschlechtergemischter Party: Polizei prügelt jungen Mann im Iran offenbar zu Tode - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEE2YkRsSzloTkU2aWRWQVF1bk45bDVRX0h4eEhBYXA1Z1FvZ2lfR3l6dDZmZkRTSF9oRFJxYUMzbWN3REtnQjBBOFV0em9LSkRqN3BoZUMwelN1d2FnblMxakluV2wyYi0zLXByblBsam1IUUdqbzBZamt4dmVEbEhBYVdmX0FXSElJME9pSEpvcWx5YndGUGtWNUh4SEk?oc=5",
-   "pub": "Tue, 08 Dec 2026 05:48:20 GMT"
-  },
-  {
-   "t": "Führt die eskalierende Inflation im Iran zu einer Ernährungskrise? - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRm55QVNpS2xRWkFET0RuNGlHbnNTVkt6YW5FaGlWS1hQeURDcm1Vcjd5a01LU0thUnFmS3FzMHVnZGRHLUVkMThUay01blVZdEN4Y3JGcWxYcHRqcWF1YjlSNEpCLWlHaXpyaFFhc1lHdXhJX3lmcUVKNGp5VDZuMG4tdGVjaU9qWFJLWW81UklOWHRSQUp4TFN0MNIBmwFBVV95cUxNZHdHSTg0alFuSVJpSm84TkxXNHRsLXI1ZDVDbmhkRWpmaFdPbTZZM09MWU9mNVJWS0pfLVVOV0x4SzdmMk1GSzVob3BXT3k2NkxhZXdqTW1ZWjVPZlZQU3llZGdXMnZpSlJNeVFuSDVGcTFnZ0JoTDloLUh5WUI5b2R3LTA5SzMxOHVHTjdqZWhodUdpUGF3ckpYRQ?oc=5",
-   "pub": "Sun, 06 Dec 2026 14:36:04 GMT"
-  },
-  {
-   "t": "Börse: DAX-Ausblick, Nvidia, Tesla, Fed - tagesschau.de",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00OElTS2pKYVVpc1FmQ25IZGxyOXlSN19aUFBSVFhHTHUzNk5jSWNuRUZzNDBuMFNvRWx6bkQ4UHE5d1Q4dVM4ZDdfYXVLbUxRTHZmSUNvaHhIUDNNdVVzV0tlMDM2RkpQVkpaZThB?oc=5",
-   "pub": "Tue, 08 Dec 2026 05:16:30 GMT"
-  },
-  {
-   "t": "Fed-Zinsentscheid: Analysten erwarten Erhöhung um 25 Basispunkte - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR3JKN2JiUG1vaWRGVG5sY20tX0pWWVduTUc3U3VxSDRmUmxFWjFaQU9Bd016aDRudGk0TDFJUGhCSWRLdjZNbVZTc083WjJkTGhFck1HaDhncHZzaVpWS3RiMHFWeEh3N1piNTFQZzlPU3dUWFFudjV4QVlnUnM1aE1YOFJTdnF2TlYxMm1VWHYzRlZ2R0hZYkdHYXNQcjhKM2Ffb1laR1lfeXpLN2lQSWRlQ2JBWmtHQ2NuOUR3?oc=5",
-   "pub": "Mon, 07 Dec 2026 13:47:01 GMT"
+   "t": "RSS-Fehler: HTTP Error 429: Too Many Requests"
   }
  ]
 }
