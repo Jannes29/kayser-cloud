@@ -1,55 +1,112 @@
 {
- "collected_at": "2026-12-08T20:30:07Z",
+ "collected_at": "2026-12-09T05:49:22Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
    "price": 0.8555,
-   "chg1d_pct": 0.22
-  },
-  "USDJPY": {
-   "price": 160.778,
-   "chg1d_pct": 0.02
-  },
-  "GBPCAD": {
-   "price": 1.8542,
    "chg1d_pct": 0.37
   },
+  "USDJPY": {
+   "price": 161.046,
+   "chg1d_pct": 0.45
+  },
+  "GBPCAD": {
+   "price": 1.8534,
+   "chg1d_pct": 0.07
+  },
   "AUDJPY": {
-   "price": 105.828,
-   "chg1d_pct": -0.03
+   "price": 106.067,
+   "chg1d_pct": 0.58
   },
   "EURUSD": {
-   "price": 1.0871,
-   "chg1d_pct": 0.46
+   "price": 1.0865,
+   "chg1d_pct": -0.06
   },
   "GBPCHF": {
-   "price": 1.1135,
-   "chg1d_pct": 0.47
+   "price": 1.1132,
+   "chg1d_pct": 0.49
   },
   "WTI": {
-   "price": 82.08,
-   "chg1d_pct": 0.6
+   "price": 82.29,
+   "chg1d_pct": -0.0
   },
   "BRENT": {
-   "price": 90.57,
-   "chg1d_pct": 0.76
+   "price": 88.44,
+   "chg1d_pct": -2.55
   },
   "GOLD": {
-   "price": 3789.1,
-   "chg1d_pct": 0.11
+   "price": 3796.2,
+   "chg1d_pct": -0.02
   },
   "SPX_FUT": {
-   "price": 7268.25,
-   "chg1d_pct": 0.51
+   "price": 7219.75,
+   "chg1d_pct": -0.57
   },
   "NAS_FUT": {
-   "price": 26734.5,
-   "chg1d_pct": 0.92
+   "price": 26439.75,
+   "chg1d_pct": -1.02
   }
  },
  "headlines": [
   {
-   "t": "RSS-Fehler: HTTP Error 429: Too Many Requests"
+   "t": "Fed-Zinsentscheid: Experten rechnen mit Leitzins-Erhöhung der Fed - WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQnM5Z3J4ZTkwY3U0Q185NkZyMkc2S2hGYkV4Y0dTWjkwUTI2Z3VHNk9JbDFCRkh6OWQxYVZCckZKNE05ZHdEdzBnNFluU2lZdmxHY0lTX2xCLVZrcUZtc0NXLV9MOGRybk9SOHNPOElZTUMzN1gyRFdZdWtnZThndkpMcThEd3JFSHNsdTN6U20xb0dpZF9OWlVyVm9udUo3Z2tSeEp3blBkUjNZUzFXVUFGcGNkOUFRNXVBMw?oc=5",
+   "pub": "Tue, 08 Dec 2026 19:10:00 GMT"
+  },
+  {
+   "t": "Iran: Krieg kostet US-Haushalte im Schnitt 2340 Dollar - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNWM0NzZpaTE1MWJENDhOdTBreUpmZGtkMlI5NGJGbU9WNWVnVkJmTVFZZXh4YUxVY19JZFRSVGV5QTFpWnU0UlU0aUVmN3p3VHh6Z0xTbnRLMWtrLWdLdllTa20xMERhWl9JU2tzdEk3Nmd0MzdfMng0RGxFY1dCczZ0enZVcy1PSzQ5OVdWQmtELVJ3OUZTcWpSZU5uTVZFTVhhVHYtaVRKWjdZcEZPYWYtY19TNkdrR3NVUl9HUDY?oc=5",
+   "pub": "Mon, 07 Dec 2026 20:37:00 GMT"
+  },
+  {
+   "t": "Fed Zinsentscheid morgen: Uhrzeit, Ablaufplan und Prognose - LBBW",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczNTZ3N0U3ZVWjM1S2dsVTNzWXFOQ0RfdjNTd1g2ZXEzTGZ1VHBIc2ZTZEFIRFd3SmQ3d3Y5cWpXV1hnU1Jkc05STXY2djYybUozOUd3VGVEd2dwcHh5QmZwLWZPWGgxTjRITnhJMThTdVhtU3czcVZ6TWhPd05lM0owTDQtckVfUHo5WGRzM0VFU0c4MFZZeFRSZEstTjRXc0hFY0hpdVdqYUpoaFhad0RtdE9uY0FG?oc=5",
+   "pub": "Mon, 07 Dec 2026 12:40:26 GMT"
+  },
+  {
+   "t": "Spannung vor Fed-Zinsvotum: Tech-Werte treiben die Wall Street an - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOV9IbGd1YmlzZ2liRTd2OHk1ZHhsZ1lRd1hUYWM2aFVIS19jM0FEcXZBa0ZCS0RpbVdtUWpFMk02dU9hSXFzeTk4OFZ6R3VObmc0QnVMN25xSndmM1oxMFV6dmZWel9IcEJIeG1wZzJnYzlxZkpZbHYtdE9OaGRfcTdsZW95ektTUWdPaw?oc=5",
+   "pub": "Wed, 09 Dec 2026 04:53:10 GMT"
+  },
+  {
+   "t": "Luftqualitätsindex (AQI) für Kuhdasht und Luftverschmutzung in Iran | IQAir Deutschland - IQAir",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KRUI5a2d1dU1tbnZNdFBjRG00N3VqNmNqUEZEWUh3eE0zaV9fUTFRRFlnLTdrYUkzSDZ0RzJaZUZnZUlsZUc3eVBCTVAtZTJkNkhPUDZTekJvTGROMzlRNzlJZEFlU0tJUXBn?oc=5",
+   "pub": "Tue, 08 Dec 2026 20:53:36 GMT"
+  },
+  {
+   "t": "„Mit militärischen Mitteln könnte man den Iran auf Dauer in eine Art gescheiterten Staat verwandeln“ - WELT",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcXg3bHJOLURQUnYyZVZ6OFc5M05sNmVzbjgwUVZZMzFPQ2Jwb3lxbFhPQ1VDcWhHX2dkYVMwY2QyMG5ZV2dIajdZWXM5bkVhQ1ZTU3pIRFhqaXgxN1VvenQtNU0yd2Q5MUltSUpjZkZ3V1BxZTVWVUMyTkZHOWpVazdfdVM3QlVIaGpYcDBSZGswLWZVV3ZVQnozOVhlaWJCQ3dfU3VmSThDdGRlLXJNTEhhVG5NMF9IaEUwejVtc01xSXpHQXJNV3FlbWhEUkxyTmlsLXRIMkJ3RFFkcG9RU1kzV19NYjBTcFBVWWlfUUt1Y1FpQ3NOaFc0cmVRLS1mOUJXdnZ5LXA?oc=5",
+   "pub": "Tue, 08 Dec 2026 08:15:22 GMT"
+  },
+  {
+   "t": "Acht US-Matrosen begingen Suizid – ihre Schiffe waren im Iran-Krieg - STERN.de",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFVxWVhvUzhfZmJ6al9uSkJSdEtjYkZxQ1BaT19vLVVCUk9meGVQNzhiaTJ0VlNjSW4xX1ZtVjUwR2tfSjd2U3FjQ2V4QmhKRzdyZlh5Q05CemhFVUJyenVrWk9qOWs1NmV0dWlkaDRVR29pMVRVTU01bXA1YTQ2MkNOcXpGSTM3YXVOT1ZraE1FdEl4d0RLWjBpUzJ3dlVJYS1MMGlaNA?oc=5",
+   "pub": "Wed, 09 Dec 2026 01:53:00 GMT"
+  },
+  {
+   "t": "Droht ein folgenschwerer Fehler? Ackman warnt vor dem Zinskurs der Fed - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeW1PYjNrMUxEaDU0WElMS0hPcDRqZU12TnZ2Y3ppeVRBOW55NDNHLWVKTzV4am1xeGowWDdRaWtjd3hYMHhoRklpakVXbjY5UHRvdVJzX0s2T0tZLVA5NW96Y21jOXQ3ME9HV2Uxc1FOenFLVllsaE1EZ0trcDMwUTY3cDZYNUtndDN5LWxRdEd5aDE3U2JRbnBNaG9QRlY3NjRNRkQwSno3VEFuVzJMWURnWkhXZ1hMZ0Nla1JONTRtUXpLa25RT3BHbGl5aGZvM1lpc1N4OXF4RXFMUlJDc2FZRVQ5cWpJdzl0MFF4akpVZUN4Yl9lczg2OV9JNUx6?oc=5",
+   "pub": "Tue, 08 Dec 2026 19:14:05 GMT"
+  },
+  {
+   "t": "Totaler Einnahmenstopp für Teheran: CIA-Chef erwartet Ende der iranischen Ölexporte bis Monatsende - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmFINVNVRnFtTE5KNUxpbUpOTkRZV3hoeG1INWRtTWt3VnppbmI2MjkzeS1BM0s3SWlqQk4tZVAxYTJIVmh0Sk15VVAxNnF2WExzTVNKZ1lYa0taYThIZk5URFRCZlllSG1fZUdZTXNlRFZVZnR1LUpJbllaVkZ2Ymp2bnhRUVJ5RjVMREFBX3pHbFAxc2RqdlgzYmh3aEVK?oc=5",
+   "pub": "Wed, 09 Dec 2026 05:12:31 GMT"
+  },
+  {
+   "t": "BURG mit künstlerischer Intervention zu Joseph Beuys - art-in.de",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Hek1QZW9FWE01SUwxOFN1YUFtd2JOQVM0TEdMdTd5N0RLTzM1YmV1bXhDTmdVSUZEV1VSb3ZlekNCUEVNMEtYcUlCYlJoc1RhRFk3SnlGbnN0Zw?oc=5",
+   "pub": "Tue, 08 Dec 2026 17:03:46 GMT"
+  },
+  {
+   "t": "Iran erlaubt Frauen künftig den Motorradführerschein – wenn sie Hidschab tragen - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQXzZuOXBqN3FjQU5FV1MzSVVtWWhCcm5yOFhFZWY3eU9iWk5DbVJ0U0ZlMGpSNnNHWHRoZ0VzRnFmLWNpcnFyNEhnWklXN0s1RzVDMFZwOWRYTGEtckdHdVlmWVlYZ3llNHlRYXhLakxsOWV1b3pselpFZUdYcW0yVVFpeTF5ZTk5dnRkSTYydUNQbTZYX0otQjJuWDNwM3NPVUNBemRsckQzREY5b251dzFBZ1Mtd3VacGluQjJKWHpjYTVmb2tWQm1uc29OUm9SMkFSN202c3o5Q2NaTDJqaDUzMHE?oc=5",
+   "pub": "Mon, 07 Dec 2026 09:35:00 GMT"
+  },
+  {
+   "t": "Steinmeier in Golfregion: Iran-Krieg \"unklug und vermeidbar\" - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkRmUi1ZWUtmNWplT0ZtQkxfU2RxaGR2eV90TVhzdVI2OWJrMUFIX3hDWGI3Wi1nQXJsaUlOMWxmRklQZElLaUdMbVFYQ3lIN1RobnhNYVpQSEZCT2RQaUJaMGZ4eEhFZGFySUo3VXRTcC1nZE1vcEJqV0ZzV1hTNDRMY3RZN2ZMYnlUYnBFYWs2QlcwTUxNdTBaaGdPOUFyZ3VpRnFFT1c?oc=5",
+   "pub": "Sun, 06 Dec 2026 10:30:00 GMT"
   }
  ]
 }
