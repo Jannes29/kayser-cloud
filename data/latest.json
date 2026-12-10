@@ -1,67 +1,102 @@
 {
- "collected_at": "2026-12-09T21:05:02Z",
+ "collected_at": "2026-12-10T09:41:29Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8536,
-   "chg1d_pct": 0.15
+   "price": 0.858,
+   "chg1d_pct": 0.26
   },
   "USDJPY": {
-   "price": 161.129,
-   "chg1d_pct": 0.5
+   "price": 161.117,
+   "chg1d_pct": 0.24
   },
   "GBPCAD": {
-   "price": 1.8656,
-   "chg1d_pct": 0.73
+   "price": 1.8649,
+   "chg1d_pct": 0.57
   },
   "AUDJPY": {
-   "price": 106.287,
-   "chg1d_pct": 0.78
+   "price": 106.0,
+   "chg1d_pct": 0.27
   },
   "EURUSD": {
-   "price": 1.0893,
-   "chg1d_pct": 0.2
+   "price": 1.0868,
+   "chg1d_pct": 0.02
   },
   "GBPCHF": {
-   "price": 1.114,
-   "chg1d_pct": 0.56
+   "price": 1.1179,
+   "chg1d_pct": 0.37
   },
   "WTI": {
-   "price": 82.05,
-   "chg1d_pct": -0.29
+   "price": 82.14,
+   "chg1d_pct": 0.16
   },
   "BRENT": {
-   "price": 87.87,
-   "chg1d_pct": -3.17
+   "price": 89.98,
+   "chg1d_pct": 0.31
   },
   "GOLD": {
-   "price": 3869.7,
-   "chg1d_pct": 1.91
+   "price": 3787.5,
+   "chg1d_pct": -0.38
   },
   "SPX_FUT": {
-   "price": 7251.75,
-   "chg1d_pct": -0.13
+   "price": 7210.25,
+   "chg1d_pct": -0.74
   },
   "NAS_FUT": {
-   "price": 26769.5,
-   "chg1d_pct": 0.21
+   "price": 26557.0,
+   "chg1d_pct": -1.22
   }
  },
  "headlines": [
   {
-   "t": "USA – Notenbank: Fed hebt US-Leitzins um 0,25 Prozent an - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlNLbW5BWjNyamJOQ0Znd1lSa25BMmQ2MVRwY1ZYaEFvOFI0RXBKMS1vazZpdDJxckotRWpQcGJFSndtWlM4YVRHWTZvNTU5Mi1BOGNabDFwd2FRSTIydDNxZkYzQVBLcVhVV0NoU3lFaDZlS1FyaldDbEQ3ZHdlNENWY3plTmFiWmFPSWo5TXNSUUs2Q2dCTlNFaTZ3M1A1QmNabDV5NUhtZmxUaVVlVGJTdzJXcldQUU5Sb2NjNkxvbmhD?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:36:00 GMT"
+   "t": "USA: Centcom soll vor Angriff auf Iran um mehr Planung gebeten haben - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhRb3hnNUt6MGtnSmZlWTc1UDVrbm1YbEZBV20wWU9sTENiTDI4Zm91R091UjdoeEJaYmpPdHJqV2x6RGVaQnZRd3U0RXBycXNMYzBvd3ZSMEZzWGZvZzVYRWRBbFNmNlRvWkVCc0VEMldNazhZeWF3RGI5RW90Ylh6Z0U1S2pKQ01XVVFXcm4tc0ZQZGZEdmtHTDlKYXFhTjZXYy1XdlFReC1EWEpVSzRaMG1Xc2I2c1hGQko5UmMyU0FFT1JGZjRwNlFoQnhsbzRv?oc=5",
+   "pub": "Thu, 10 Dec 2026 06:56:00 GMT"
   },
   {
    "t": "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent trotz Druck von Trump - FAZ",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUNIWVRyUU5QMTFnc1g4SnFyNzZJdExxZEV3U254ZWpPdS04S2VRdEZBaTNfb2V0MFRLQnY1Y3gzZS1VbkNIYjV2WWJWcDlTSzNmdXZRQi1EcFJJNzVlaVNhN05Ja0wtZUVWb2hVLU91OVRvQUhNWndqWWZ1bDJPMlFqNFVHeTRSaVUtcmpsWGNmZGpuVE1ORUY1UVNvbE11c0Rha3BTc1dOX0VGRGxjYlBPandkcGdob0NiSw?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:11:54 GMT"
+   "pub": "Wed, 09 Dec 2026 22:07:39 GMT"
   },
   {
-   "t": "Fed Zinsentscheid: Zinserhöhung eingepreist – Dot Plot und Kevin Warsh entscheiden über den Kurs für 2027 - XTB.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3RaSnhlYmJnZ1ctck5LRklIZmdkQjlyZHZpYWxYbV9kVDZfR3Y4bzVKd2FzM3pRclVaM2dvOFpLcVVOQWtlTUNrcHdxNGlpTXBxQ3ZRcjI4YmU0U0hKeUNoMjl4WFlYcERlWHRmdnp6Rm4zYXczVWljSlRJSzI3djM2eHhzX0hlRXZUSXdackNlU2hYTGJkX2dhMUY5X2p4NVJkV0RoMk1rZEtOLW1HeWN2VkhJelZibzczU1pHLUhLMHdqRFozcXhXbGNMSkd0eG5rYmk5djYtZlBhZDNmRFRqd3BFZF9oZ1Fz?oc=5",
-   "pub": "Wed, 09 Dec 2026 18:45:00 GMT"
+   "t": "Trump kritisiert Zinserhöhung der US-Notenbank scharf - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0lUR2JSOVJyVm54SEw2Q2M2bDBRVTR3X3l0UjFBR0tnMXVqeXFRaG9Sc05NXzZzenNMSWpFVnFmQllYV21pdWpmNWxCV3hxWGpjaktxRVNGc2xTOENzd0RSX045c0t1SDRKOHJOUGxwaEdVa2lrM2VzRkxoSmNGdV9rOEVPQ1VOTENXbG9aaw?oc=5",
+   "pub": "Thu, 10 Dec 2026 06:34:03 GMT"
+  },
+  {
+   "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnIwdnBWelMyeG5KdnUydjlITEdKc2xHaW82SGRwTW1SX1FYMnpFYkRMQUdidGwySEdYV1puSXRXaVc5VHRfT2FUc0ZNSUJGdHdjSzFmTFJpbFZ1Y05JS2FaY3l3aWIteDFPRDd6NVJVRFNQcmVPekhFeV8ySy1PcHduYTZmNzdDYVRRM0ZaLWhReWJE?oc=5",
+   "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
+  },
+  {
+   "t": "Zweite Zinserhöhung binnen drei Monaten: Fed dreht weiter an der Zinsschraube - das kommt auf Anleger zu - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON2NCUWxMU1Q2Z05kbnNNa05UQkxyUUd6bnZqTVdfQld5V0lYOW84U2h3ME9yZ2FlSV9xQWFEakRyU09TOUo1cVBkdjZMSzFPTnFxVnRwb0oyWmx5MEJxaGxvSzliWEgtakhXSldNdG1HWGVKWDY2MFV6dE5SRzZROGc5b3pkSmdPbGRoYXdFQmVTMEstdk1BVk9pOEFjYVhoMnhwX09OQjJTUjRNb25MRG1jYlVzWVdUbWlMNS13cHBIaEQ3WEtxTHdnaHNITWl2cUpQcVBYbmNBbElGN3I5WjVXV29IVEFxaGRYVHBtTlRYVGVpTFNj?oc=5",
+   "pub": "Thu, 10 Dec 2026 06:57:00 GMT"
+  },
+  {
+   "t": "Fed-Zinsentscheid: Fed-Chef Warsh erhöht Leitzins trotz Trumps Druck - Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWtKeW0wMkZjT1VQQlpsNWtObndkQ2xmVURGLVVfMzFGbEJKMzJmZDdEdWRHNDlieG9Fa1lwcU85YUg0dnVkVXhUT0NaSFp6dHltQ09kUnJnb2VSa3VVYy12UURYbl91NTIzd3NXcUFMQjFUS2VLcWZIdEtuNEw0MXZra1YycmxObUo5a3M3aVpxQ2RuYjFPamk3ejVOcDBzV1FHQjhreGhXaWh6RGF2UVpyeHJNMTJnQ1czRXU2Zk8tSTNmTE1aWWl6Q1hFZzRM?oc=5",
+   "pub": "Wed, 09 Dec 2026 19:01:00 GMT"
+  },
+  {
+   "t": "Börse: DAX-Ausblick, Fed-Zinsentscheid, Nvidia - tagesschau.de",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zSEh3U0tIMVpZQU5IN2lmQmxSVmJrbTdHdmJRakh4UnFZNm1ZUjRxRmFDWXhDdmVteURUeUQzRTZudzlxQUk3R29xZ1doS01wQnVRbUtjM19lSE5ONDdpQzRUZENGb1VOdHc1N2N3?oc=5",
+   "pub": "Thu, 10 Dec 2026 05:25:32 GMT"
+  },
+  {
+   "t": "Fed-Zinsentscheid: US‑Notenbank erhöht Leitzins um 0,25 Prozent - WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUtPSkxCT1cteXZzcHUzMlpEbDVucHlSMk9NbHgxMmo3QklmXy1wQVlBY0FqUmw5VGhzQVRXR2s4bU5IbEFtWTRILTZfS2RYQVN1b1UwNnhNbG85QzBtVkZHWUpKeHRpLW0xbEx5dExKMWdOaVFEYTRHUGc0YkI2WmJBOUlTcmhtb282bkdZM1J2eFU3U3J3dnRhbjl1ZVc3WXFEdE1yQ2dVdjFvRF9XODdhWjZDbEE?oc=5",
+   "pub": "Wed, 09 Dec 2026 19:25:00 GMT"
+  },
+  {
+   "t": "Wirtschaft - US-Notenbank Fed erhöht Leitzins zum zweiten Mal in diesem Jahr, Auswirkungen auch auf Europa - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmJrUWQ2Q1pjT255YkgtMTU2YWNFWXh1M0d3YUl4a3hfT2JWVEtHYVNJdmkwNks5OUMxLVgyTkFydHllLXFFdUxyU1l6cktTNWN6Tk1WRmY5RXh1cjBhX3RpNjlscE5uR0FmT0FkTmxIa1FnMDM2T2ZNZnlvU1dsR00yYU94akV1bW9taTdBV0pNQ1FtaVU5S2EtNDhNdkpZbWZmbHpJc1I2VFlybk9oczhiRVhkYkNpY1M4THZWQUg0TFp6b2hVamI3M2kxZw?oc=5",
+   "pub": "Wed, 09 Dec 2026 22:29:11 GMT"
+  },
+  {
+   "t": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVk14M2UxSXptRFhmeEo4YVAzSzMzM1VRRnZac1NBeUliTGRpWjdDY2FjLWdtVFljSlFQVmhydEhWMzlOR09RVW9TWlljS01tVGFsWC1wUFU0Tlo4cklXUXFGLVpHMDlhQ1dkaEpfUjNhV1VpOUY3LUR0V1o0OEIzeThqQjAzMFJzWF9MQ3hlNVZRQXhzU3B0Z3l0a9IBmwFBVV95cUxOX01fd3Y2ZG5wUGRHeWpLenYzVTlReDJOQUVoSlN0YWVCeVJSaUxNSGNnWTFRbWV2TVlRYnBRVzN6NTFKeGZCSlg1ZDBPU1ZGaWp3VVpBeDJ3a0ZYcVE3eDF4UDYxTmlDdXZSLWJpbGd6cUM0MjlveEdzY0s4ZFBZUmZaN3JITUZUaWVJVWs5SFd1MlJfZkI0Ukd1UQ?oc=5",
+   "pub": "Thu, 10 Dec 2026 08:48:37 GMT"
   },
   {
    "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
@@ -69,44 +104,9 @@
    "pub": "Wed, 09 Dec 2026 08:58:25 GMT"
   },
   {
-   "t": "Fed erhöht Leitzins um 0,25 Prozentpunkte - Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWtKeW0wMkZjT1VQQlpsNWtObndkQ2xmVURGLVVfMzFGbEJKMzJmZDdEdWRHNDlieG9Fa1lwcU85YUg0dnVkVXhUT0NaSFp6dHltQ09kUnJnb2VSa3VVYy12UURYbl91NTIzd3NXcUFMQjFUS2VLcWZIdEtuNEw0MXZra1YycmxObUo5a3M3aVpxQ2RuYjFPamk3ejVOcDBzV1FHQjhreGhXaWh6RGF2UVpyeHJNMTJnQ1czRXU2Zk8tSTNmTE1aWWl6Q1hFZzRM?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:01:00 GMT"
-  },
-  {
-   "t": "Fed-Zinsentscheid: US‑Notenbank erhöht Leitzins um 0,25 Prozent - WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUtPSkxCT1cteXZzcHUzMlpEbDVucHlSMk9NbHgxMmo3QklmXy1wQVlBY0FqUmw5VGhzQVRXR2s4bU5IbEFtWTRILTZfS2RYQVN1b1UwNnhNbG85QzBtVkZHWUpKeHRpLW0xbEx5dExKMWdOaVFEYTRHUGc0YkI2WmJBOUlTcmhtb282bkdZM1J2eFU3U3J3dnRhbjl1ZVc3WXFEdE1yQ2dVdjFvRF9XODdhWjZDbEE?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:05:00 GMT"
-  },
-  {
-   "t": "Fed schockt mit Ausblick: Zinsen steigen weiter! US-Aktien fallen - Der Aktionär",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNODZYdmdHT1JHUW9tcHpfTEZIaUJnejM2aHA0NG1qa0loT2lfOC1ib0ZTcEV6Ymo3eFVWOE8tSGxOY3lVTXNYam5hU3BhYTgwcGZNWmJTcmZrUmxkb3dBRk5jODhBX2c1UG9tb1FVNklQelJUR082T2Z6SXZpZ3pQTkVFRHNxMzZqcjlqLU1lQ2xSaVU2YXpHckhVZVJZSGdUNkpGTTFGbHdud3dxUHdDdHI1dHNLaEQ5dHJtT0JFakhldWRWNV9WcTIwNnJUZmc?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:45:57 GMT"
-  },
-  {
-   "t": "Von 4,00 auf 4,25 Prozent: Fed hebt Leitzins im Kampf gegen Inflation abermals an - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZTJIMm9NeVYzUkZTa3RsWDI1US1IRFRtUWpKYjhEYkxtQld4NHc5cXJrRF9ST3VORFBTRi1LSGNJNGNvWkxBVHYtb1I4M0tZMmc3R2FtcEVtUUUtSkw0ZW5SVEdhTzU5cGo5MXo0ZWVGdlg3U1d0NVZqREVyZU5wMExSUzZIbUplcUpnTURyem90Y2VBQjZZenVoQ1FuMy1PUlFNR1VxNkxjeW9sR2dFdjBBSThOTlB4a3BjZm50LVFDTWNNdEVKSEJGbXRLOUhacVVOc3VWM2o2enJITFE1WS1n?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:44:57 GMT"
-  },
-  {
-   "t": "Warum steigt der Bitcoin-Kurs, obwohl die Fed die Zinsen erhöhen will? - Yahoo! Finanzen Deutschland",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMEZQQUpETUNKMFVxaWhER0tpTk9ZRnJZMGtJcDl3Rkh3NllaNzRHdnVsYjRjaU0yN19jU0NlYmZITFBYLXA0a1VOYzV5MDRQTFd3UzBWNERNeGJrc2VOa1dTdm5xbWFoSWdTSlRJaXdiMk9wdEcwdGRpeUhmNF9BenJ2VGZOaXRZZVVMdURYMA?oc=5",
-   "pub": "Wed, 09 Dec 2026 17:41:34 GMT"
-  },
-  {
-   "t": "Fed-Zinsentscheid: Die US-Notenbank erhöht den Leitzins abermals - und gegen Trumps Willen - NZZ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjZnSnlwVkhYeFdrWUZheDNzSk4wbGFpd0dvT3pWQWNGa294ZkpfaU1ydHFiQW9DRGdTb3FQTWl0bV9xSzBBcEg0VmJnTE91T3lvZGxxV2Y0anBNS2dudFBjMTV0YnNLakFZUE96SFFZdkRkaG5LaTdZNmZkLUNvSXZQbFFERy1pMldFZHVaR1lPSG1FWERiVzQtM01QWXhlLWU4?oc=5",
-   "pub": "Wed, 09 Dec 2026 20:37:14 GMT"
-  },
-  {
-   "t": "Bitcoin nach dem Zinsschritt: Droht Anlegern jetzt der nächste Dämpfer? - BTC-ECHO",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjlRYUhJeExVWGlYNXd1bzQ4MU42b1c4dkNua25tSWZNcXZxQ3VCUDRBalB3bTVxSDE4RVRmamtuNkloWnQwQWJXZWFiQjZPYWc0S3NZU3dMXzI2VzNDLXZrQkpSU2NkTWhkdDV0NW1YeDZjeHJYb09GQUptOU1zT2JYV3JUTnRlV0RSNUVwUTV5ekRBd0pPUklWZ0pWTVBhSGhGYTJqczVBYVE?oc=5",
-   "pub": "Wed, 09 Dec 2026 19:09:49 GMT"
-  },
-  {
-   "t": "Fed-Zinsentscheid heute: 95 % erwarten eine Zinserhöhung – doch die eigentliche Gefahr lauert 2027! - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUhHQWxhY1htQy1QTmdqbVItcWlwZUpkZ3RyaTAzakoweWUyUFZJT2hDbmp1cy1PdDZIOTVLNFFRSDZqc1BGcWhoUEwtTEZ5Z0pxZ3c3Z2ZYUzBKc3NMdV9pNV9ldXVQN1U5R1pQMGxJbVVoZi1ua01vT18zN1NndV9KX3JOSzNWRHZWRHJ0bDZORHFQcl9OWDQtQUxhT3JHNkEwUnRMcFlaMkVDamdhN1pBSjhMYTA5U2V5OVZyR1FHTDRlWlB6c1RCXzhPMUNZdi04Q2tYQkp6T1lqemc?oc=5",
-   "pub": "Wed, 09 Dec 2026 15:30:00 GMT"
+   "t": "Außerplanmäßiger Feiertag: Iran steht still – um Grippewelle und Energiekrise einzudämmen - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQlNOS3h4dnJka1VhUE1LZGFUc3FxWTM0ZkpZY0Z1OWZxclZpNUtIZ1JCQzEwYzBPWXBqczhmYjZjZEF0c2JTV1pEOC1QSVRFM21ORkJlajF3UlJ0cUxXcE9jNEN5RTByM2QxM0pQb0NadHBlU1FYcjZTRF96eHBELVZFQkRJcF8xell0N0RSaWl1cGZoVGVoSEJqWEdpcUpkUHVSRVJIMHk0dVZndzFFRmxjNUwzZ1N2TjkyWDUyMGZRTHRfVFU3Q2RqTQ?oc=5",
+   "pub": "Wed, 09 Dec 2026 16:21:00 GMT"
   }
  ]
 }
