@@ -1,57 +1,57 @@
 {
- "collected_at": "2026-12-11T20:56:17Z",
+ "collected_at": "2026-12-12T11:09:36Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.863,
-   "chg1d_pct": 1.12
+   "price": 0.8625,
+   "chg1d_pct": -0.29
   },
   "USDJPY": {
-   "price": 161.392,
-   "chg1d_pct": 0.18
+   "price": 161.37,
+   "chg1d_pct": 0.17
   },
   "GBPCAD": {
-   "price": 1.8566,
-   "chg1d_pct": -0.42
+   "price": 1.8583,
+   "chg1d_pct": -0.05
   },
   "AUDJPY": {
-   "price": 105.274,
-   "chg1d_pct": -0.99
-  },
-  "EURUSD": {
-   "price": 1.0785,
+   "price": 105.286,
    "chg1d_pct": -0.98
   },
+  "EURUSD": {
+   "price": 1.0791,
+   "chg1d_pct": -0.93
+  },
   "GBPCHF": {
-   "price": 1.1143,
-   "chg1d_pct": 0.06
+   "price": 1.1147,
+   "chg1d_pct": -0.16
   },
   "WTI": {
-   "price": 77.13,
-   "chg1d_pct": -5.84
+   "price": 77.2,
+   "chg1d_pct": -5.75
   },
   "BRENT": {
-   "price": 82.94,
-   "chg1d_pct": -8.03
+   "price": 83.04,
+   "chg1d_pct": -7.92
   },
   "GOLD": {
-   "price": 3743.5,
+   "price": 3743.7,
    "chg1d_pct": -0.06
   },
   "SPX_FUT": {
-   "price": 7085.25,
-   "chg1d_pct": 0.46
+   "price": 7068.75,
+   "chg1d_pct": 0.22
   },
   "NAS_FUT": {
-   "price": 26343.25,
-   "chg1d_pct": 1.26
+   "price": 26322.5,
+   "chg1d_pct": 1.18
   }
  },
  "headlines": [
   {
-   "t": "Iran greift mehr Schiffe jenseits der Straße von Hormus an - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3RuSVRWQ1NuNWxxeDlJenZaaUNYZHJ3SVhoSXZPRGFEMHJKTGRmUHVwNlV6QWVacUxsM3AxaXJFeDhCb1ZHUTc1OXVtUGpCWnBTcjktVXZlQldYekJzejFpQng3Skc1clc0U1JTTWU1Y3VNem5hTXJqYnNfdEVvV2x6OHVWRDZvRkVqaUJYNDJqRUszZDNmOHJmeThDQks5NlljdzdxenpaYWI4VWVKTDBDc1ZaQ2xhc1E?oc=5",
-   "pub": "Fri, 11 Dec 2026 13:53:06 GMT"
+   "t": "Iran-Konflikt: Experte warnt vor verheerendem Krieg – „Alle drei Optionen sind schlecht oder extrem schlecht“ - WELT",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR3VZT1VIekctUmNTRFFBNGFlQnZUWmdSWWZxZDNya0J1dVFqZmhBeHIyYlhJOVR2THdQbEtJLVFDSldRRFRsUVp1NEFWWmhhZ0lBeUNDZjdfbHNrdEFXRWJwYkRGLVlxT1hvSXRhMlZQRzcxcmx3cFdyOWRaNnR1TkJZLVoyRnVsWWFMbHdPNExKa0xHYmctbXR4d3JfOS0tQlRNTnZiNWlVV0Y3RkhpdzFXVjBVMGRkemtMTWc1d0tqQkd5elB1Ykl0cnUzU2NyU3UtM0JncEJkd0pqRVhvUHg3dzRkX2dYc3laaWx2dHN6S09GM1M0RGJfN1NLMG9JY0ZMaA?oc=5",
+   "pub": "Sat, 12 Dec 2026 10:17:54 GMT"
   },
   {
    "t": "Schließungen wegen Gasknappheit: Ankündigung aus Teheran entzündet Studentenproteste im Iran - n-tv.de",
@@ -59,9 +59,9 @@
    "pub": "Fri, 11 Dec 2026 19:36:51 GMT"
   },
   {
-   "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanRnXy1FcVZFTk1GZEN5ZlRuY2lyWkc0Zkx4Ui1oNDVoUzBWNXlzbmdCRUJMS0VIWk1WQmYxMG4xYUpOdFRXalpvYlN6RXpsR2lXWkptWFVmZU1PSHpRU2dXRTZ0aEQ4WXpmaXpEN3pWcDZ3TzJkalY2QzVfVFRRMUNkRkdIRVg3ZnpuSGktbUJnX3p6RzlMdTNyc0YtYThzWmYzc2ZhaVp0eUFkU2xVVk9oSjZYU19ycHFIWm03MUk0bnU5b3BpZkZxWld5eWxOcTRXanJQSjRfTzRndlFUUmRB?oc=5",
-   "pub": "Fri, 11 Dec 2026 11:29:42 GMT"
+   "t": "Fed Zinsentscheid morgen: Uhrzeit, Ablaufplan und Prognose - LBBW",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczNTZ3N0U3ZVWjM1S2dsVTNzWXFOQ0RfdjNTd1g2ZXEzTGZ1VHBIc2ZTZEFIRFd3SmQ3d3Y5cWpXV1hnU1Jkc05STXY2djYybUozOUd3VGVEd2dwcHh5QmZwLWZPWGgxTjRITnhJMThTdVhtU3czcVZ6TWhPd05lM0owTDQtckVfUHo5WGRzM0VFU0c4MFZZeFRSZEstTjRXc0hFY0hpdVdqYUpoaFhad0RtdE9uY0FG?oc=5",
+   "pub": "Wed, 09 Dec 2026 08:00:00 GMT"
   },
   {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
@@ -69,14 +69,9 @@
    "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
   },
   {
-   "t": "Iran-Krieg: Bringt Israels Regierungswechsel das Kriegsende? - WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDl6cWNfbzJxVW1JMnVVeFdTenVDRlNBZG52R0VZRjhpblF6UnNhdkhyTWliOEotQW0yeVRiUWE1aW8ySHVDem52N0JpU01JNTBHSkFiNE1lZ0E5VTh4aU91eEk0V2tBSGxYcEowRHNDOVcyXzktVVVSdVpucWZZV1JHOHhaa1BMT1FzNVA0RFVJVmJMT0dfRDlkZkhJVE1BckxhTW04aHA2a1FRVkE?oc=5",
-   "pub": "Fri, 11 Dec 2026 09:38:43 GMT"
-  },
-  {
-   "t": "Tanker brennen, Ölpreis fällt: Warum der Iran-Krieg den Markt nicht mehr schreckt - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNzlFeXhOdXpQX2dtZGhNWVdUN3IwbVhRdnZXMUdfLUhwdkRzMTZnYTR2WkVKTjVfUEtJV1ZVRGpkZi15TmpUVjI2QldOQ0lkSkZ1N1VWb0I0SWN4dXVpZzd0ZVBFYU9aS2F0MUJLdmFLNlBvaGlrNVc0T0NsamhhdXlYSnZTcEpDVGtQbWxDV3VyajQtMFh3ZTY2aEVLQUx0R0wxS3ZSRW9telhTNnpuNkhCSGFISlFDRlVYek5NLUNKZVVSbUJuRTZaaHpGYVNfQ0J6UGI3NGo3cGR4X3ZXQ0VVT0tudGM0MHVj?oc=5",
-   "pub": "Fri, 11 Dec 2026 19:36:00 GMT"
+   "t": "Trump deutet möglichen Angriff auf Iran an - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0FWOWdyQS01WlhEeXhJS294SHFYaXB0YzNvZ0ZhTGFpRmNKRm82X3E5bzRDQmlsenFiWFdVNnlBWDVjMDloaGtWdTkxT1hTaEt0clBnbjhaUHRsZXgzTnBqZ052TjBqbzNlNFRxNHFlUFJrWTZPajY1bThWN2gtdzYtemF1TGRuTUhDWFZtN2JKQQ?oc=5",
+   "pub": "Thu, 10 Dec 2026 10:10:00 GMT"
   },
   {
    "t": "Fed-Zinsentscheid: Donald Trump wütet gegen Kevin Warsh nach Zinserhöhung - Spiegel",
@@ -84,29 +79,34 @@
    "pub": "Thu, 10 Dec 2026 23:31:00 GMT"
   },
   {
-   "t": "Trump wirft Fed „wahnsinnige“ Zinspolitik und Chef Warsh mangelnden Mut vor - Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLWxJTHdBR3lhdlR2MDRNUDNuWVFESFlZdXJaRzJzdXhnNExPY2dZc2dOQkxHbVIxWUlTRVhDdkRqMDhtYl9qTW9taEI4RTRYT2lVZzR6cW8tMDA5UnZpbEQ0cEN4YkJ2akVVbGF4N1JRRjdCaUI1a2ZDX3pPdExtX2pEOEtsOXpfMG5EUmlqQl9lSmxBdTZ6OW0tXzFQNnR0MTNKczZSeG9Id0xQRVdIcEp5QUlnZDBzT1ZrREszQ2hVSy1BRk1UdjVFSXJvSnl1YUhjdVJsekdlX2ZQcHRMdDRsa3J6X2RtZXNyOFdZR1U1YWhwWFR0bmxB?oc=5",
-   "pub": "Fri, 11 Dec 2026 07:45:00 GMT"
+   "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnIwdnBWelMyeG5KdnUydjlITEdKc2xHaW82SGRwTW1SX1FYMnpFYkRMQUdidGwySEdYV1puSXRXaVc5VHRfT2FUc0ZNSUJGdHdjSzFmTFJpbFZ1Y05JS2FaY3l3aWIteDFPRDd6NVJVRFNQcmVPekhFeV8ySy1PcHduYTZmNzdDYVRRM0ZaLWhReWJE?oc=5",
+   "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
+  },
+  {
+   "t": "Tanker brennen, Ölpreis fällt: Warum der Iran-Krieg den Markt nicht mehr schreckt - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNzlFeXhOdXpQX2dtZGhNWVdUN3IwbVhRdnZXMUdfLUhwdkRzMTZnYTR2WkVKTjVfUEtJV1ZVRGpkZi15TmpUVjI2QldOQ0lkSkZ1N1VWb0I0SWN4dXVpZzd0ZVBFYU9aS2F0MUJLdmFLNlBvaGlrNVc0T0NsamhhdXlYSnZTcEpDVGtQbWxDV3VyajQtMFh3ZTY2aEVLQUx0R0wxS3ZSRW9telhTNnpuNkhCSGFISlFDRlVYek5NLUNKZVVSbUJuRTZaaHpGYVNfQ0J6UGI3NGo3cGR4X3ZXQ0VVT0tudGM0MHVj?oc=5",
+   "pub": "Fri, 11 Dec 2026 20:50:00 GMT"
+  },
+  {
+   "t": "Warum kauft Arthur Hayes Altcoins kurz nach einer Zinserhöhung der Fed? - Yahoo! Finanzen Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGV3TDdBV3NkOVFhaFR1Rjk5Rnozd1pqcVdmc1pHM3Rqc2VvcXR1WHBhQzJucS1Ec3B6WmhKMzdzcnZsZTZGNV9aclFOdmlKbHJLdG9naVJKMGVqRFBkMlNDVV9RVi04Q0hOYkRGRm9wejdXQUVteXlTRDc5VDQzY1ZoSW0zbXVKT2dxMDJaaTI2QQ?oc=5",
+   "pub": "Sat, 12 Dec 2026 10:26:45 GMT"
+  },
+  {
+   "t": "Fed-Zinsentscheid: Fed-Chef Warsh erhöht Leitzins trotz Trumps Druck - Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWtKeW0wMkZjT1VQQlpsNWtObndkQ2xmVURGLVVfMzFGbEJKMzJmZDdEdWRHNDlieG9Fa1lwcU85YUg0dnVkVXhUT0NaSFp6dHltQ09kUnJnb2VSa3VVYy12UURYbl91NTIzd3NXcUFMQjFUS2VLcWZIdEtuNEw0MXZra1YycmxObUo5a3M3aVpxQ2RuYjFPamk3ejVOcDBzV1FHQjhreGhXaWh6RGF2UVpyeHJNMTJnQ1czRXU2Zk8tSTNmTE1aWWl6Q1hFZzRM?oc=5",
+   "pub": "Wed, 09 Dec 2026 19:01:00 GMT"
   },
   {
    "t": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps - DW.com",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVk14M2UxSXptRFhmeEo4YVAzSzMzM1VRRnZac1NBeUliTGRpWjdDY2FjLWdtVFljSlFQVmhydEhWMzlOR09RVW9TWlljS01tVGFsWC1wUFU0Tlo4cklXUXFGLVpHMDlhQ1dkaEpfUjNhV1VpOUY3LUR0V1o0OEIzeThqQjAzMFJzWF9MQ3hlNVZRQXhzU3B0Z3l0a9IBmwFBVV95cUxOX01fd3Y2ZG5wUGRHeWpLenYzVTlReDJOQUVoSlN0YWVCeVJSaUxNSGNnWTFRbWV2TVlRYnBRVzN6NTFKeGZCSlg1ZDBPU1ZGaWp3VVpBeDJ3a0ZYcVE3eDF4UDYxTmlDdXZSLWJpbGd6cUM0MjlveEdzY0s4ZFBZUmZaN3JITUZUaWVJVWs5SFd1MlJfZkI0Ukd1UQ?oc=5",
-   "pub": "Fri, 11 Dec 2026 03:50:49 GMT"
+   "pub": "Thu, 10 Dec 2026 08:48:37 GMT"
   },
   {
-   "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGFZbEk0ZEt5UEpxYTdKb2hCU0hhcjdjeklZbUZhUXhqWERwNW82WV9tbWtQTDRqb2V6OU5FS3MwaHhLeWgtcVhuMHJYWGxiMFRXeDNwZ19CeGlhdDh5STExRnE0cW1KaWpqU3JncmQ2c0lyVEppZHN3YlduT0txYUoydE5SaFhDRndZTEpmUGtSUVFXUmtGUEZvRUhZdDlJdVd5U2ZkazVxTVhzamFxLWdkcjY2bW8?oc=5",
-   "pub": "Wed, 09 Dec 2026 08:58:25 GMT"
-  },
-  {
-   "t": "Warum ist dieses Meer blutrot?: Regen sorgt im Iran für irres Naturschauspiel - BILD",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV1l1RDlZcUtBV29GNUc5cERYWDNTZ1ZUaGJvak9XRnRkN3RDQTNRWEstY25KMk1WYml5N0JGY0oxMnIwTXZXYkRjQTU2Y1hXSUlaeC1HS3FjZXdiRnNPdUV0Znp3Mld3QjFkOUdNNVpNVkNONkE3NXlaQ2JjUG0wWlRDMkxPMWVJWE1iMlpwODRkV2ZZYkRXUjl2NTdnYmRMUzNEYlJGS2I0OWtEUDJZT2REWFNvYzZtSDBNdFU3YmZKb3ctM09WbGp0ZE01T3VKYVB2WG9PWGtsLVlMN20yanVheWV6dw?oc=5",
-   "pub": "Fri, 11 Dec 2026 13:51:24 GMT"
-  },
-  {
-   "t": "\"Riskieren eine hässliche Lage\": Admiral zweifelte vor Iran-Angriff an Trumps Plan - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamx0ZWVBb25DSHhvTXlIcE1FS252MlhwTzN0UGkyTkNpY3hWS0k0ek5sWDFpQXZWekIzeGlLeC16Q2ZIeXZMTnYxaGVUY0tNd0dCbE91eWdzY0ZhamlqUURNTVdSRC0xY0pLdGFFZXY5VjE4VzkzeUFEblo0UFo2eS0yT0ZNTHl4OXR1dTdLLXF4OXpHb19kN2JVQkpQeUdmU1FJMV9NNTJWVGdmUEdER1B4dmY0WFhpdk1NSWFReENSNGdDaXE1NlNDLWdVYWdrQ3c?oc=5",
-   "pub": "Fri, 11 Dec 2026 02:13:10 GMT"
+   "t": "Iran greift mehr Schiffe jenseits der Straße von Hormus an - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3RuSVRWQ1NuNWxxeDlJenZaaUNYZHJ3SVhoSXZPRGFEMHJKTGRmUHVwNlV6QWVacUxsM3AxaXJFeDhCb1ZHUTc1OXVtUGpCWnBTcjktVXZlQldYekJzejFpQng3Skc1clc0U1JTTWU1Y3VNem5hTXJqYnNfdEVvV2x6OHVWRDZvRkVqaUJYNDJqRUszZDNmOHJmeThDQks5NlljdzdxenpaYWI4VWVKTDBDc1ZaQ2xhc1E?oc=5",
+   "pub": "Fri, 11 Dec 2026 13:53:06 GMT"
   }
  ]
 }
