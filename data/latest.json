@@ -1,67 +1,72 @@
 {
- "collected_at": "2026-12-13T17:48:59Z",
+ "collected_at": "2026-12-14T07:57:04Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8625,
-   "chg1d_pct": -0.29
+   "price": 0.8642,
+   "chg1d_pct": -0.1
   },
   "USDJPY": {
-   "price": 161.37,
-   "chg1d_pct": 0.17
+   "price": 161.639,
+   "chg1d_pct": 0.05
   },
   "GBPCAD": {
-   "price": 1.8583,
-   "chg1d_pct": -0.05
+   "price": 1.855,
+   "chg1d_pct": -0.23
   },
   "AUDJPY": {
-   "price": 105.286,
-   "chg1d_pct": -0.98
+   "price": 105.155,
+   "chg1d_pct": 0.25
   },
   "EURUSD": {
-   "price": 1.0791,
-   "chg1d_pct": -0.93
+   "price": 1.0774,
+   "chg1d_pct": 0.11
   },
   "GBPCHF": {
-   "price": 1.115,
-   "chg1d_pct": -0.14
+   "price": 1.1144,
+   "chg1d_pct": -0.19
   },
   "WTI": {
-   "price": 77.2,
-   "chg1d_pct": -5.75
+   "price": 77.73,
+   "chg1d_pct": 0.69
   },
   "BRENT": {
-   "price": 83.04,
-   "chg1d_pct": -7.92
+   "price": 83.64,
+   "chg1d_pct": -1.33
   },
   "GOLD": {
-   "price": 3743.7,
-   "chg1d_pct": -0.06
+   "price": 3727.2,
+   "chg1d_pct": -0.44
   },
   "SPX_FUT": {
-   "price": 7068.75,
-   "chg1d_pct": 0.22
+   "price": 7121.5,
+   "chg1d_pct": 0.75
   },
   "NAS_FUT": {
-   "price": 26322.5,
-   "chg1d_pct": 1.18
+   "price": 26502.75,
+   "chg1d_pct": 0.68
   }
  },
  "headlines": [
   {
-   "t": "Straße von Hormus: Iran lässt Trumps 300-Millionen-Deal platzen - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3pSbUs0RGNYU1hWS0FMMURvRWtJOUl4QU1SN1lmVHoydjZSMW5KRWIycFpsbnVJSHJ1MGlpZU83WUxOcFJBWDRkMVY3bFRjYjdMUThSaXhMNGVDc3BLcXN2WFVUbjE0R0xVVTJIRUhuN1hKaXRZYUpmdGt4UDBNbmkwT2JUZ1laM29yQjgyU3h1WjBHT2xJV25WRU1pQ1AyQ2p3RkJzTktrUFpTbEpsRDVtUXNOUjlkS3RFZHZ2U0pIOF9LZXc?oc=5",
-   "pub": "Sun, 13 Dec 2026 14:08:15 GMT"
+   "t": "Irans Atomambitionen: Trumps Krieg könnte genau das bewirken, was er verhindern wollte - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVd5ZjZsdWxzdl8ya2NNQ0RGNDJ2R0pQWXNwOGEybFc1Sjc3bkpobUhPVGxnSThDcnlPcFJMLS1jcnFYYXJSQ1BWUE5ESUZWLU1LWW5zWTZ2cmVUeDc3UGozcjVIUlpGTVZZMkloekg4c09Qaks1U3VZVkpqd3Jfam5PSjVORXhyMUdhZGF6c1NYbnJhbEFzUDBSZFcyMVFXbHZIdGhzUDVfUlVjbV9DQnBRYm4wamNN?oc=5",
+   "pub": "Mon, 14 Dec 2026 05:37:06 GMT"
   },
   {
-   "t": "Gadi Eisenkot statt Benjamin Netanjahu: Wie sich Israels Iran-Politik ändern könnte - Politik - SZ.de - SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2g3RXl4ZnhoNWlhR1ZGcHd3Y3RyVmFhbzZVSGRhandIR2tTS195RU9qY1A0UV9OSW5TNno5cmlBTEM2ZDZqOUtweUkxT1VMd3BiVkh0VDZPNXVYSEdpWmFpRFhmbEJ1T2FIcFh4U0pMR2ZWR0VRY0VmVzBCS29JSUtfcnJXdWxrVTVuVUxOVE52aENqSEJPbUIyN1VMclEtT0M1TUlrSQ?oc=5",
-   "pub": "Sun, 13 Dec 2026 10:03:36 GMT"
+   "t": "Iran meldet Raketen- und Drohnenangriff auf US-Militärbasis - T-Online",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHJEV3BOSi00YU5zd2QzcERsYVJrWXhTdzdFZTZuYXlmNU52Z2dTWF9Ed2x0VHV2R0tzUVFkWEszaVd1dnNQaUh0WUEwRzBXV0hSV3FoOWJSTWl2TmM2LWhUT1REV0FPdU0yX0hXc1FjUVlKWkh4WlIzY0pfWXp6NkdUdzE0MVN5Z2JJRXVVNk5qSlJGdFZOWmVXVUlHVXhFbWR5aWFzYXZsT1MyYS1pb0IzMkZTOXJONmJjMg?oc=5",
+   "pub": "Mon, 14 Dec 2026 07:15:18 GMT"
   },
   {
-   "t": "G20 in Miami: Trumps Gipfel im Schatten des Iran-Kriegs - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGVTS0JQaEtJTTdkNGxxMjNna2ZiUXBqU21PYnNIbnlfancwc3FOVEl5MlVXd29PRlRJUTVCMy14QlJtSF9MV0lRTUV0bUg2X2RPM2FuQzlXZkk0RFVZTjVlV2ROemNidlBYelVWYktJLWlPWmRLTEpvNkpwdzVOc3pQNW1xR1hvLWNIbno2V2RUZ2pD?oc=5",
-   "pub": "Sun, 13 Dec 2026 15:17:00 GMT"
+   "t": "Teheran: Drohnen und Raketen – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbGNNeGtPd1hLLS0yMUd6VFlUVkt1MDVId25GOXVxUHJrY1NEOVVyVTM0cUN5QzRMaU0wOWhiQ2lsQldpRnlkUERpQndHZXU1YXQ5Y2xkeEpaWDM3Umw0OFdoc3Nuc25DYm9BVkJyWWRMd3NPdmVrOTliRHFiUExzRzh4U01RMUlSUVV3OWpTSk10Zks0QXd2YTlZTHAydTh1VHZNbkRWSVFaYmZxNU03cDJVNnF5NHJvWkkxSUNHTW5Jc3BjTEpOZWZRVDlKUDdmT1oyMklhV3UtbUVpZlRxRlRSUVZlQQ?oc=5",
+   "pub": "Mon, 14 Dec 2026 07:07:51 GMT"
+  },
+  {
+   "t": "Angriff mit Drohnen und Raketen: Iran nimmt US-Militär in Kuwait unter Feuer - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXZKcHpsU2dlb1NuMkd2Z3RQYmFoWmlMV25STDlWc3BWM0hIcWZ1MjR5WE9mRnRHck8yMnZsZ1pmSUxTYUF1aGxYZ1lIZkVxMWh6NTFWYl93d2U3RWNoejdKSEZrSHBXVWJtUGgxRm52SVoxYTYxdGltb2dnXzRfbmxMSzM5Yk9GOVBKYVBEblJYQQ?oc=5",
+   "pub": "Mon, 14 Dec 2026 06:57:24 GMT"
   },
   {
    "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
@@ -74,9 +79,19 @@
    "pub": "Fri, 11 Dec 2026 13:53:06 GMT"
   },
   {
-   "t": "Schon zweites Mal in einer Woche: Iran ruft Zwangsfeiertag wegen Gas- und Grippekrise aus - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUtGUjQxTl9OSTAzellvbTd2TG01OHVnRmRjcU1TZWRhZEZFMTRFcEVYOHc2RWdOcXdRbmxHUnQtOTFsUkl0VmJtLVgzZ0g4NjFoazlLUDBVdkVFZHpPaS1HNzViLUZISnlDZDQteDVTeUU3WGo0bWsxLUtRb0pTSWpPVDN0ZjY2Qm1KbEQ0ekFaSUtqZFZnakEzWXFhZlp0ejRubVI3QWJ6UVI1aU0yQXl1OTNjQQ?oc=5",
-   "pub": "Sun, 13 Dec 2026 13:53:29 GMT"
+   "t": "Straße von Hormus: Iran lässt Trumps 300-Millionen-Deal platzen - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3pSbUs0RGNYU1hWS0FMMURvRWtJOUl4QU1SN1lmVHoydjZSMW5KRWIycFpsbnVJSHJ1MGlpZU83WUxOcFJBWDRkMVY3bFRjYjdMUThSaXhMNGVDc3BLcXN2WFVUbjE0R0xVVTJIRUhuN1hKaXRZYUpmdGt4UDBNbmkwT2JUZ1laM29yQjgyU3h1WjBHT2xJV25WRU1pQ1AyQ2p3RkJzTktrUFpTbEpsRDVtUXNOUjlkS3RFZHZ2U0pIOF9LZXc?oc=5",
+   "pub": "Sun, 13 Dec 2026 14:08:15 GMT"
+  },
+  {
+   "t": "Kuwait meldet Abschuss von Drohnen: Iran greift wieder US-Basis an - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzR4N0VKN3NIUzVHTm5LVVpfajF2RmFxcElGMXR5dE5vTS1ySXY1Um9HN1hyX0xtSmNfeG16eTZnbG5wWXlQVElTdmlCLUgxYjBCUlJiY2FJUER0ZDhZUDg2dzRPQlhwMzNjdlpFR0lZbkdQYXkyY21NT1JKSmRTRG5OMEx2S0NOR3VCTm1vbGdZMy1xb0dFZzFtR2p5QWx6MVpvV2laS2Q?oc=5",
+   "pub": "Mon, 14 Dec 2026 07:29:19 GMT"
+  },
+  {
+   "t": "Gadi Eisenkot statt Benjamin Netanjahu: Wie sich Israels Iran-Politik ändern könnte - Politik - SZ.de - SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2g3RXl4ZnhoNWlhR1ZGcHd3Y3RyVmFhbzZVSGRhandIR2tTS195RU9qY1A0UV9OSW5TNno5cmlBTEM2ZDZqOUtweUkxT1VMd3BiVkh0VDZPNXVYSEdpWmFpRFhmbEJ1T2FIcFh4U0pMR2ZWR0VRY0VmVzBCS29JSUtfcnJXdWxrVTVuVUxOVE52aENqSEJPbUIyN1VMclEtT0M1TUlrSQ?oc=5",
+   "pub": "Sun, 13 Dec 2026 10:03:36 GMT"
   },
   {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
@@ -84,29 +99,14 @@
    "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
   },
   {
+   "t": "Yen bei 161: Toyota & Co. – Gewinner der Yen-Schwäche? - AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXpLZnU0TV85amh4aDZXd0ZxNFFtcTNkbkR1Q2cxUXZwTEtJZ19maEVKODI3bVZpNGlBMUh1WVJhR3VTMmhhc3JjYl9mUTUxNXpjcEYwcjU0OUxTYVdwVThqWjh5QzBHeWJweWlUZGpiMDlCVG1KR2drakxtaUcwRFhnb19HQjZaTnF5dkdQaHd4Y1ZES3lCQ29HVQ?oc=5",
+   "pub": "Mon, 14 Dec 2026 05:04:35 GMT"
+  },
+  {
    "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGFZbEk0ZEt5UEpxYTdKb2hCU0hhcjdjeklZbUZhUXhqWERwNW82WV9tbWtQTDRqb2V6OU5FS3MwaHhLeWgtcVhuMHJYWGxiMFRXeDNwZ19CeGlhdDh5STExRnE0cW1KaWpqU3JncmQ2c0lyVEppZHN3YlduT0txYUoydE5SaFhDRndZTEpmUGtSUVFXUmtGUEZvRUhZdDlJdVd5U2ZkazVxTVhzamFxLWdkcjY2bW8?oc=5",
    "pub": "Wed, 09 Dec 2026 08:58:25 GMT"
-  },
-  {
-   "t": "Fed-Zinsentscheid: Donald Trump wütet gegen Kevin Warsh nach Zinserhöhung - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeWdPanNUYjA3N0lOb0lrMTg2V0NCQm13ZWtHWEVUZ24wMXQ0emRnR2lOZUFDaG1yWHhJYUpPTTJnZGJHT18wbmswT1pNU1BUUFF5N04xVUhaYzNKSE5MbS1LT2N2VnZIUi1mMy1yd1RxRWVRNkRCaHhFX3h2Sm9xbUI4MkVzSWN1MEhTNHJwSHVTMGtEeVhBa3JiNUVXNjRrc0F5ekoyNHJrVzhfbzE5TWdkYTFCMW9UZTB6aWFReDY0WVp5YV9UXzNXN0hSeDViaXFHY1N5cWMycW8?oc=5",
-   "pub": "Thu, 10 Dec 2026 23:31:00 GMT"
-  },
-  {
-   "t": "Bank of Japan am Freitag: Der Yen ist nur gegen den Dollar schwach – für Euro-Anleger hat der Nikkei 2026 schon 21 Prozent gebracht - AktienCheck.de",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZG1EeVNMb19FNTJxdUxqbmdWaXQtU1VoelV4bWxfdXN4WDgwYTJBVmYzdTEwRWJSMEZfb3lLVXRpZFJ3bjRSRHg3OGtFNkVGVkUzcmVvcDIzVFdXMUtwR2pvSFpRRUFjckg5dTNFWXJhbTVjTGNPMGxGbFpmczc4eWFWNFd4U2lvQ0VKN3locFRxNTVqdWZ2SWZGRW9tRTk0R3pRQWtB?oc=5",
-   "pub": "Sun, 13 Dec 2026 14:36:35 GMT"
-  },
-  {
-   "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnIwdnBWelMyeG5KdnUydjlITEdKc2xHaW82SGRwTW1SX1FYMnpFYkRMQUdidGwySEdYV1puSXRXaVc5VHRfT2FUc0ZNSUJGdHdjSzFmTFJpbFZ1Y05JS2FaY3l3aWIteDFPRDd6NVJVRFNQcmVPekhFeV8ySy1PcHduYTZmNzdDYVRRM0ZaLWhReWJE?oc=5",
-   "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
-  },
-  {
-   "t": "Iran-Konflikt: Experte warnt vor verheerendem Krieg – „Alle drei Optionen sind schlecht oder extrem schlecht“ - WELT",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR3VZT1VIekctUmNTRFFBNGFlQnZUWmdSWWZxZDNya0J1dVFqZmhBeHIyYlhJOVR2THdQbEtJLVFDSldRRFRsUVp1NEFWWmhhZ0lBeUNDZjdfbHNrdEFXRWJwYkRGLVlxT1hvSXRhMlZQRzcxcmx3cFdyOWRaNnR1TkJZLVoyRnVsWWFMbHdPNExKa0xHYmctbXR4d3JfOS0tQlRNTnZiNWlVV0Y3RkhpdzFXVjBVMGRkemtMTWc1d0tqQkd5elB1Ykl0cnUzU2NyU3UtM0JncEJkd0pqRVhvUHg3dzRkX2dYc3laaWx2dHN6S09GM1M0RGJfN1NLMG9JY0ZMaA?oc=5",
-   "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   }
  ]
 }
