@@ -1,57 +1,62 @@
 {
- "collected_at": "2026-12-16T01:14:22Z",
+ "collected_at": "2026-12-16T12:29:29Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8672,
-   "chg1d_pct": 0.07
+   "price": 0.8714,
+   "chg1d_pct": 0.56
   },
   "USDJPY": {
-   "price": 161.738,
-   "chg1d_pct": -0.01
+   "price": 162.04,
+   "chg1d_pct": 0.17
   },
   "GBPCAD": {
-   "price": 1.8509,
-   "chg1d_pct": -0.14
+   "price": 1.8421,
+   "chg1d_pct": -0.61
   },
   "AUDJPY": {
-   "price": 103.989,
-   "chg1d_pct": -0.39
+   "price": 103.673,
+   "chg1d_pct": -0.69
   },
   "EURUSD": {
-   "price": 1.0765,
-   "chg1d_pct": 0.2
+   "price": 1.0702,
+   "chg1d_pct": -0.38
   },
   "GBPCHF": {
-   "price": 1.1134,
-   "chg1d_pct": 0.01
+   "price": 1.1105,
+   "chg1d_pct": -0.25
   },
   "WTI": {
-   "price": 76.0,
-   "chg1d_pct": -1.96
+   "price": 77.17,
+   "chg1d_pct": 1.43
   },
   "BRENT": {
-   "price": 81.89,
-   "chg1d_pct": -3.41
+   "price": 83.03,
+   "chg1d_pct": -0.17
   },
   "GOLD": {
-   "price": 3715.1,
-   "chg1d_pct": 0.69
+   "price": 3676.2,
+   "chg1d_pct": -1.66
   },
   "SPX_FUT": {
-   "price": 6941.75,
-   "chg1d_pct": -0.72
+   "price": 6994.0,
+   "chg1d_pct": 1.38
   },
   "NAS_FUT": {
-   "price": 25917.75,
-   "chg1d_pct": -0.27
+   "price": 26290.25,
+   "chg1d_pct": 2.1
   }
  },
  "headlines": [
   {
-   "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU0prbGs2c2tuaEQ4LVlaZW1nOHdPQ0YyeVVYc1hpNFBvaW42blJIVFRHdTNkVnN5eG9VNEk0T0YtTjhOeFdMcWpaSGZvLWtHTzJMeXFaWHBOV1RLR2JXdV9aLXA1WnJSSm9EeExIZ0NmVzRuZ0RsbTJVN0R1cWlrcEZaWFA3UDk2dEFFTERWbkR6c3AyTW00XzhEdUlsSWtTUnNLdEpCMkcxMWFwVDlQOXkySGJOb0NWMGNMOHByMUw3Q25Jb3BWak56MnBpNVRUU2dLODZwU3lyVzNpWkhWeHFRUU1DMkJKTUY4?oc=5",
-   "pub": "Tue, 15 Dec 2026 14:20:54 GMT"
+   "t": "Erster Befehl erteilt: Iran will US-Seeblockade brechen - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXE5Z0RrV0k5RlRSandQelRhZVRkVGkwakZaT3BiR09IYklXMWRSVnFOM2FMU2ZpdzhXM3k4LUJXSmtNX3JMUkM5cVp3cElKdjQxT2VMWW1VekJXQU1PUHZ4Vm4zeTlNdV9MbHdwSlVSV2pJcHFnb2VaQUc4ZG1KM2VtV3RXd3FWRmtwVEVDRWdybS1ZLXVUM0JB?oc=5",
+   "pub": "Wed, 16 Dec 2026 10:43:48 GMT"
+  },
+  {
+   "t": "Ölexporte bei null, Lebensmittelpreise plus 114 Prozent: Wie die US-Blockade den Iran unter Druck setzt - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmhTaU1UVEtHT1VxY0l5TTNjMm5oM08zMk9yR2l5ZFJzRGdhczk5aFUzNlVmLWk3dmI2TC1vN1NPOXlic0RXR3hYNm9NVUQ0RGlmZjNIRzhxMVNuQ1FSejF4czlWaEtvTElvYUs5ZllBeG41SWNWMXJBZTBkSnIwQlVkVG5EaVBxOFZNWXlGTFhmWDVPNlU3emZfUElQWXc?oc=5",
+   "pub": "Wed, 16 Dec 2026 08:21:18 GMT"
   },
   {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
@@ -59,14 +64,14 @@
    "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
   },
   {
-   "t": "Trump wollte Irans Atombombe verhindern. Doch sein Krieg könnte Teherans Atomambitionen verstärken. - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjVJcXg1bkd0TV9UcWczYVh0M0lZMDg4Y2JSNDVxZERtY215cFUyaWhJQ1B4QXRnOUQwM0FqdXhWcFd1d29QLTVrQ0tVNmxPMWFSQTV0R09SaUVSQ3dIMEZHS2QzazNtOWIzeEt3UENJMUlScGtyOHY0SkwyZWlHeUJINlJUbVVjWTRLNDVNLXM1SEhaazNEMlJaaTc4TTZq?oc=5",
-   "pub": "Tue, 15 Dec 2026 10:37:53 GMT"
+   "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU0prbGs2c2tuaEQ4LVlaZW1nOHdPQ0YyeVVYc1hpNFBvaW42blJIVFRHdTNkVnN5eG9VNEk0T0YtTjhOeFdMcWpaSGZvLWtHTzJMeXFaWHBOV1RLR2JXdV9aLXA1WnJSSm9EeExIZ0NmVzRuZ0RsbTJVN0R1cWlrcEZaWFA3UDk2dEFFTERWbkR6c3AyTW00XzhEdUlsSWtTUnNLdEpCMkcxMWFwVDlQOXkySGJOb0NWMGNMOHByMUw3Q25Jb3BWak56MnBpNVRUU2dLODZwU3lyVzNpWkhWeHFRUU1DMkJKTUY4?oc=5",
+   "pub": "Tue, 15 Dec 2026 14:20:54 GMT"
   },
   {
-   "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnIwdnBWelMyeG5KdnUydjlITEdKc2xHaW82SGRwTW1SX1FYMnpFYkRMQUdidGwySEdYV1puSXRXaVc5VHRfT2FUc0ZNSUJGdHdjSzFmTFJpbFZ1Y05JS2FaY3l3aWIteDFPRDd6NVJVRFNQcmVPekhFeV8ySy1PcHduYTZmNzdDYVRRM0ZaLWhReWJE?oc=5",
-   "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
+   "t": "Fed erhöht, Märkte fallen: BNP Paribas AM sieht die Ursache nicht bei der Notenbank - e-fundresearch.com",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQmwtRnNIWnNZbktfcGxERTFnMGN1Z2tJQWpZclU1WDMwS09LdVNOZ2VnclFBYm9uRGFVYTFVTWl5UExBQkl0VnBFbWk0cXhuSWZpdlFuVVN4bXdLS0JMaTI3WFdaYUVWR2pkRUZrTjcxb2trc2p2R19IQWhQUi1nOV9lWVpjRFFqLVoxUWZUemQ1Y0ZQV0Z6SU9FSDVibDNSZTFjRzdURWVnSV9sNW1OSmhQc2o5akhqV1laN19UX2g5OC1obW93cGZIN0R3NW9ObmRRU2RPclFyLUIyWlRNZEhObmlpVHNPV0s3SU5NOG5VOVFmVGw0YWpyS2I?oc=5",
+   "pub": "Wed, 16 Dec 2026 08:36:00 GMT"
   },
   {
    "t": "Iran: Ex-Präsident Mohammed Chatami fordert Reformen - Spiegel",
@@ -74,29 +79,24 @@
    "pub": "Mon, 14 Dec 2026 15:25:00 GMT"
   },
   {
-   "t": "Überlebenskampf im Iran: Inflation schon bei 91 Prozent - Euronews.com",
+   "t": "Überlebenskampf im Iran: Inflation schon bei 91 Prozent - Euronews",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWC12U29aclpHSzBzOVkwRDBCdnNKRDdQVUw0X0x5STZETEN6cFRkMVF1YV9wNjJjNkE3b2ZGVVk4b1ZaWnZqc1ZMd3dNU1BtZzVtcFY4YjQtOHB4VDNxUWhxTlVCLWVZRXRvSDRFQjZLNUYwVXN5d1AwUm5QdkpsZ2hNX3JkLW1vWHpUd0wwRmI1Mm41djg1aFBFZi1PQXZibWJoU2h6UnFhc21mN3lrTUtHRkgyc01JU0ZZ?oc=5",
    "pub": "Mon, 14 Dec 2026 19:58:43 GMT"
   },
   {
-   "t": "G20-Gipfel: Trump baut Handelsroute nach Europa aus – an Russland und dem Iran vorbei - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0lOWVRJSE5YV1BBMDZTTmhQTXY3M0hDd3IzblBaVWdreGZQZnRnUmxXT0M0U1FkSjVZbnNIeXR0Qkg1RG91TDhaX0RIM0NEZHhWcGY1U2E0a1Bna3c0aFZfbkNWbDBMMWtXaEltTGx2LXc1RTg3N2o5cl9QYTZ2Y3dJNlIzMjBsNG9kUExkdWV1VXh6WDBHeHZ1UVlOS2JZeHltQw?oc=5",
-   "pub": "Tue, 15 Dec 2026 16:19:30 GMT"
+   "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnIwdnBWelMyeG5KdnUydjlITEdKc2xHaW82SGRwTW1SX1FYMnpFYkRMQUdidGwySEdYV1puSXRXaVc5VHRfT2FUc0ZNSUJGdHdjSzFmTFJpbFZ1Y05JS2FaY3l3aWIteDFPRDd6NVJVRFNQcmVPekhFeV8ySy1PcHduYTZmNzdDYVRRM0ZaLWhReWJE?oc=5",
+   "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
   },
   {
-   "t": "Zweite Zinserhöhung binnen drei Monaten: Fed dreht weiter an der Zinsschraube - das kommt auf Anleger zu - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON2NCUWxMU1Q2Z05kbnNNa05UQkxyUUd6bnZqTVdfQld5V0lYOW84U2h3ME9yZ2FlSV9xQWFEakRyU09TOUo1cVBkdjZMSzFPTnFxVnRwb0oyWmx5MEJxaGxvSzliWEgtakhXSldNdG1HWGVKWDY2MFV6dE5SRzZROGc5b3pkSmdPbGRoYXdFQmVTMEstdk1BVk9pOEFjYVhoMnhwX09OQjJTUjRNb25MRG1jYlVzWVdUbWlMNS13cHBIaEQ3WEtxTHdnaHNITWl2cUpQcVBYbmNBbElGN3I5WjVXV29IVEFxaGRYVHBtTlRYVGVpTFNj?oc=5",
-   "pub": "Thu, 10 Dec 2026 15:18:00 GMT"
+   "t": "\"Riskieren eine hässliche Lage\": Admiral zweifelte vor Iran-Angriff an Trumps Plan - T-Online",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbk5wclBrTHdpbWZudzlZMW8yRmNZMEZFRzk1TUNDM1IzdVlTN2xXRjlvODRwWFJzN3lOY21XeWhRZmxDcFE2VWdCNTViajZRTzVuS01mVTFhaUZsRVpqY3dha0NralJRQjNaNlJsX0hxUTQ3VHExd1dHY2FfNW1PV043cFJodWR2RXp5WnVCVzFseERrMTFSRUNKRlY3TlZTSzZ5Um81NmhXZzFCUGl4dVhtQjVDZURtQXZwejcxeUZpc1FSb2x5MFk4WFlxVUZhSlNSc1ptSQ?oc=5",
+   "pub": "Fri, 11 Dec 2026 02:13:10 GMT"
   },
   {
-   "t": "Trump droht Iran wieder – Ölpreis steigt - Der Aktionär",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVjFkdFgweS1TQzZuTkRvck5pZ201T3hmU0hka1NCOE1GOHJLN3RoRUlEejVKMDJEcmd1dExLbFlVTFBTSlZWckEwOUg5eFo4cURTMDZtcmpYTVU5Q0xGLTg1VUNpaUZPUG9MaWNMaWRSdG9QeDltRW1HN1RpRFYwRGxLVm5MQ0hrX05NYy1zVXg1TjlDbkEyd3pmdGE?oc=5",
-   "pub": "Mon, 14 Dec 2026 10:35:45 GMT"
-  },
-  {
-   "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzRNS29VWEUzV1R2VDJqNm5rQlozMzduMjZHckVCNDV0TFpSTVJseWhFQ2VBSTdGVUNFcXRzWk1TdDBxTDJUSW4xa0x1cXhPTWctcFEtTU9TODY0ZHd3NHFaVHJSbWY0dzFXeEt4bFd3OWRHd0h5a3pvT0tnQnQ0Wm03Tm82bUY0S2REQ0tEUHNwWVFxMHA3Y0U3VkJxYjFOWW9PZFFMUklhZU1zOE9LbEhOV2RVc25CN3RqX01DT3dRU20tRzVZckdnU213Vjl3ZUFWd3U3X21HWDBaZ1N3U2l3?oc=5",
-   "pub": "Fri, 11 Dec 2026 11:29:42 GMT"
+   "t": "iShares STOXX Europe 600 Oil & Gas ETF in Grün - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUk5zUzJuQTFEMnNNS1c4U2JQcWIyOG1NYkxiSGs0cm54cHpiRldqTEpJU0RkbjA3bFRqWERXU1NlS0tlOE0wVU5kbHpnX0FRU0g4eXlVZk5nRVRvMk9GcUhjSzVqSTRfNnBERm1iSGZZTDF1VnVNcHUyb2xCOWw4ZWpfX1RYa3hsbDRadHJ3YnpyYVJYWWx0akhGS1U0Y0gwOUhJNjVmc0lXb3hy?oc=5",
+   "pub": "Wed, 16 Dec 2026 10:09:03 GMT"
   },
   {
    "t": "Gadi Eisenkot statt Benjamin Netanjahu: Wie sich Israels Iran-Politik ändern könnte - Politik - SZ.de - SZ.de",
@@ -104,9 +104,9 @@
    "pub": "Sun, 13 Dec 2026 10:03:36 GMT"
   },
   {
-   "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGFZbEk0ZEt5UEpxYTdKb2hCU0hhcjdjeklZbUZhUXhqWERwNW82WV9tbWtQTDRqb2V6OU5FS3MwaHhLeWgtcVhuMHJYWGxiMFRXeDNwZ19CeGlhdDh5STExRnE0cW1KaWpqU3JncmQ2c0lyVEppZHN3YlduT0txYUoydE5SaFhDRndZTEpmUGtSUVFXUmtGUEZvRUhZdDlJdVd5U2ZkazVxTVhzamFxLWdkcjY2bW8?oc=5",
-   "pub": "Wed, 09 Dec 2026 08:58:25 GMT"
+   "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzRNS29VWEUzV1R2VDJqNm5rQlozMzduMjZHckVCNDV0TFpSTVJseWhFQ2VBSTdGVUNFcXRzWk1TdDBxTDJUSW4xa0x1cXhPTWctcFEtTU9TODY0ZHd3NHFaVHJSbWY0dzFXeEt4bFd3OWRHd0h5a3pvT0tnQnQ0Wm03Tm82bUY0S2REQ0tEUHNwWVFxMHA3Y0U3VkJxYjFOWW9PZFFMUklhZU1zOE9LbEhOV2RVc25CN3RqX01DT3dRU20tRzVZckdnU213Vjl3ZUFWd3U3X21HWDBaZ1N3U2l3?oc=5",
+   "pub": "Fri, 11 Dec 2026 11:29:42 GMT"
   }
  ]
 }
