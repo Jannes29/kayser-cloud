@@ -1,50 +1,50 @@
 {
- "collected_at": "2026-12-16T12:29:29Z",
+ "collected_at": "2026-12-16T21:45:44Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8714,
-   "chg1d_pct": 0.56
+   "price": 0.873,
+   "chg1d_pct": 0.74
   },
   "USDJPY": {
-   "price": 162.04,
-   "chg1d_pct": 0.17
+   "price": 162.195,
+   "chg1d_pct": 0.27
   },
   "GBPCAD": {
-   "price": 1.8421,
-   "chg1d_pct": -0.61
+   "price": 1.8472,
+   "chg1d_pct": -0.34
   },
   "AUDJPY": {
-   "price": 103.673,
-   "chg1d_pct": -0.69
+   "price": 103.592,
+   "chg1d_pct": -0.77
   },
   "EURUSD": {
-   "price": 1.0702,
-   "chg1d_pct": -0.38
+   "price": 1.0672,
+   "chg1d_pct": -0.66
   },
   "GBPCHF": {
-   "price": 1.1105,
-   "chg1d_pct": -0.25
+   "price": 1.1136,
+   "chg1d_pct": 0.03
   },
   "WTI": {
-   "price": 77.17,
-   "chg1d_pct": 1.43
+   "price": 78.78,
+   "chg1d_pct": 3.55
   },
   "BRENT": {
-   "price": 83.03,
-   "chg1d_pct": -0.17
+   "price": 84.95,
+   "chg1d_pct": 2.14
   },
   "GOLD": {
-   "price": 3676.2,
-   "chg1d_pct": -1.66
+   "price": 3679.6,
+   "chg1d_pct": -1.56
   },
   "SPX_FUT": {
-   "price": 6994.0,
-   "chg1d_pct": 1.38
+   "price": 7040.75,
+   "chg1d_pct": 2.05
   },
   "NAS_FUT": {
-   "price": 26290.25,
-   "chg1d_pct": 2.1
+   "price": 26556.0,
+   "chg1d_pct": 3.14
   }
  },
  "headlines": [
@@ -59,19 +59,14 @@
    "pub": "Wed, 16 Dec 2026 08:21:18 GMT"
   },
   {
+   "t": "Fed erhöht, Märkte fallen: BNP Paribas AM sieht die Ursache nicht bei der Notenbank - e-fundresearch.com",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQmwtRnNIWnNZbktfcGxERTFnMGN1Z2tJQWpZclU1WDMwS09LdVNOZ2VnclFBYm9uRGFVYTFVTWl5UExBQkl0VnBFbWk0cXhuSWZpdlFuVVN4bXdLS0JMaTI3WFdaYUVWR2pkRUZrTjcxb2trc2p2R19IQWhQUi1nOV9lWVpjRFFqLVoxUWZUemQ1Y0ZQV0Z6SU9FSDVibDNSZTFjRzdURWVnSV9sNW1OSmhQc2o5akhqV1laN19UX2g5OC1obW93cGZIN0R3NW9ObmRRU2RPclFyLUIyWlRNZEhObmlpVHNPV0s3SU5NOG5VOVFmVGw0YWpyS2I?oc=5",
+   "pub": "Wed, 16 Dec 2026 20:41:52 GMT"
+  },
+  {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
    "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
-  },
-  {
-   "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU0prbGs2c2tuaEQ4LVlaZW1nOHdPQ0YyeVVYc1hpNFBvaW42blJIVFRHdTNkVnN5eG9VNEk0T0YtTjhOeFdMcWpaSGZvLWtHTzJMeXFaWHBOV1RLR2JXdV9aLXA1WnJSSm9EeExIZ0NmVzRuZ0RsbTJVN0R1cWlrcEZaWFA3UDk2dEFFTERWbkR6c3AyTW00XzhEdUlsSWtTUnNLdEpCMkcxMWFwVDlQOXkySGJOb0NWMGNMOHByMUw3Q25Jb3BWak56MnBpNVRUU2dLODZwU3lyVzNpWkhWeHFRUU1DMkJKTUY4?oc=5",
-   "pub": "Tue, 15 Dec 2026 14:20:54 GMT"
-  },
-  {
-   "t": "Fed erhöht, Märkte fallen: BNP Paribas AM sieht die Ursache nicht bei der Notenbank - e-fundresearch.com",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQmwtRnNIWnNZbktfcGxERTFnMGN1Z2tJQWpZclU1WDMwS09LdVNOZ2VnclFBYm9uRGFVYTFVTWl5UExBQkl0VnBFbWk0cXhuSWZpdlFuVVN4bXdLS0JMaTI3WFdaYUVWR2pkRUZrTjcxb2trc2p2R19IQWhQUi1nOV9lWVpjRFFqLVoxUWZUemQ1Y0ZQV0Z6SU9FSDVibDNSZTFjRzdURWVnSV9sNW1OSmhQc2o5akhqV1laN19UX2g5OC1obW93cGZIN0R3NW9ObmRRU2RPclFyLUIyWlRNZEhObmlpVHNPV0s3SU5NOG5VOVFmVGw0YWpyS2I?oc=5",
-   "pub": "Wed, 16 Dec 2026 08:36:00 GMT"
   },
   {
    "t": "Iran: Ex-Präsident Mohammed Chatami fordert Reformen - Spiegel",
@@ -79,9 +74,19 @@
    "pub": "Mon, 14 Dec 2026 15:25:00 GMT"
   },
   {
-   "t": "Überlebenskampf im Iran: Inflation schon bei 91 Prozent - Euronews",
+   "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU0prbGs2c2tuaEQ4LVlaZW1nOHdPQ0YyeVVYc1hpNFBvaW42blJIVFRHdTNkVnN5eG9VNEk0T0YtTjhOeFdMcWpaSGZvLWtHTzJMeXFaWHBOV1RLR2JXdV9aLXA1WnJSSm9EeExIZ0NmVzRuZ0RsbTJVN0R1cWlrcEZaWFA3UDk2dEFFTERWbkR6c3AyTW00XzhEdUlsSWtTUnNLdEpCMkcxMWFwVDlQOXkySGJOb0NWMGNMOHByMUw3Q25Jb3BWak56MnBpNVRUU2dLODZwU3lyVzNpWkhWeHFRUU1DMkJKTUY4?oc=5",
+   "pub": "Tue, 15 Dec 2026 14:20:54 GMT"
+  },
+  {
+   "t": "Überlebenskampf im Iran: Inflation schon bei 91 Prozent - Euronews.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWC12U29aclpHSzBzOVkwRDBCdnNKRDdQVUw0X0x5STZETEN6cFRkMVF1YV9wNjJjNkE3b2ZGVVk4b1ZaWnZqc1ZMd3dNU1BtZzVtcFY4YjQtOHB4VDNxUWhxTlVCLWVZRXRvSDRFQjZLNUYwVXN5d1AwUm5QdkpsZ2hNX3JkLW1vWHpUd0wwRmI1Mm41djg1aFBFZi1PQXZibWJoU2h6UnFhc21mN3lrTUtHRkgyc01JU0ZZ?oc=5",
    "pub": "Mon, 14 Dec 2026 19:58:43 GMT"
+  },
+  {
+   "t": "Dollar erreicht neue Höchststände nach restriktiven Fed-Prognosen und neuen US-Daten - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zc0J4eGFXNlpMd0RMcHVYc1lObVVNQm1JX0JUQzRkOWR3MzZQSkk4WER3QzA2am8xVGFYcmtBUnhkR0U5aTZwOXktMWEwU1p3Y0ZzRVpKeGJ3LW9BNUVqaUxqdjRDTWZNX0wzVk5NcXEyTVRjMUtN?oc=5",
+   "pub": "Wed, 16 Dec 2026 20:36:43 GMT"
   },
   {
    "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
@@ -89,19 +94,14 @@
    "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
   },
   {
-   "t": "\"Riskieren eine hässliche Lage\": Admiral zweifelte vor Iran-Angriff an Trumps Plan - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbk5wclBrTHdpbWZudzlZMW8yRmNZMEZFRzk1TUNDM1IzdVlTN2xXRjlvODRwWFJzN3lOY21XeWhRZmxDcFE2VWdCNTViajZRTzVuS01mVTFhaUZsRVpqY3dha0NralJRQjNaNlJsX0hxUTQ3VHExd1dHY2FfNW1PV043cFJodWR2RXp5WnVCVzFseERrMTFSRUNKRlY3TlZTSzZ5Um81NmhXZzFCUGl4dVhtQjVDZURtQXZwejcxeUZpc1FSb2x5MFk4WFlxVUZhSlNSc1ptSQ?oc=5",
-   "pub": "Fri, 11 Dec 2026 02:13:10 GMT"
-  },
-  {
-   "t": "iShares STOXX Europe 600 Oil & Gas ETF in Grün - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUk5zUzJuQTFEMnNNS1c4U2JQcWIyOG1NYkxiSGs0cm54cHpiRldqTEpJU0RkbjA3bFRqWERXU1NlS0tlOE0wVU5kbHpnX0FRU0g4eXlVZk5nRVRvMk9GcUhjSzVqSTRfNnBERm1iSGZZTDF1VnVNcHUyb2xCOWw4ZWpfX1RYa3hsbDRadHJ3YnpyYVJYWWx0akhGS1U0Y0gwOUhJNjVmc0lXb3hy?oc=5",
-   "pub": "Wed, 16 Dec 2026 10:09:03 GMT"
-  },
-  {
    "t": "Gadi Eisenkot statt Benjamin Netanjahu: Wie sich Israels Iran-Politik ändern könnte - Politik - SZ.de - SZ.de",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2g3RXl4ZnhoNWlhR1ZGcHd3Y3RyVmFhbzZVSGRhandIR2tTS195RU9qY1A0UV9OSW5TNno5cmlBTEM2ZDZqOUtweUkxT1VMd3BiVkh0VDZPNXVYSEdpWmFpRFhmbEJ1T2FIcFh4U0pMR2ZWR0VRY0VmVzBCS29JSUtfcnJXdWxrVTVuVUxOVE52aENqSEJPbUIyN1VMclEtT0M1TUlrSQ?oc=5",
    "pub": "Sun, 13 Dec 2026 10:03:36 GMT"
+  },
+  {
+   "t": "Zweite Zinserhöhung binnen drei Monaten: Fed dreht weiter an der Zinsschraube - das kommt auf Anleger zu - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON2NCUWxMU1Q2Z05kbnNNa05UQkxyUUd6bnZqTVdfQld5V0lYOW84U2h3ME9yZ2FlSV9xQWFEakRyU09TOUo1cVBkdjZMSzFPTnFxVnRwb0oyWmx5MEJxaGxvSzliWEgtakhXSldNdG1HWGVKWDY2MFV6dE5SRzZROGc5b3pkSmdPbGRoYXdFQmVTMEstdk1BVk9pOEFjYVhoMnhwX09OQjJTUjRNb25MRG1jYlVzWVdUbWlMNS13cHBIaEQ3WEtxTHdnaHNITWl2cUpQcVBYbmNBbElGN3I5WjVXV29IVEFxaGRYVHBtTlRYVGVpTFNj?oc=5",
+   "pub": "Thu, 10 Dec 2026 15:18:00 GMT"
   },
   {
    "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
