@@ -1,62 +1,57 @@
 {
- "collected_at": "2026-12-17T09:54:36Z",
+ "collected_at": "2026-12-17T16:37:30Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8696,
-   "chg1d_pct": 0.18
+   "price": 0.8688,
+   "chg1d_pct": 0.09
   },
   "USDJPY": {
-   "price": 161.958,
-   "chg1d_pct": 0.1
+   "price": 161.64,
+   "chg1d_pct": -0.09
   },
   "GBPCAD": {
-   "price": 1.8465,
-   "chg1d_pct": -0.28
+   "price": 1.8446,
+   "chg1d_pct": -0.39
   },
   "AUDJPY": {
-   "price": 103.959,
-   "chg1d_pct": -0.07
+   "price": 103.987,
+   "chg1d_pct": -0.04
   },
   "EURUSD": {
-   "price": 1.0705,
-   "chg1d_pct": -0.51
+   "price": 1.0712,
+   "chg1d_pct": -0.44
   },
   "GBPCHF": {
-   "price": 1.1114,
-   "chg1d_pct": -0.27
+   "price": 1.1096,
+   "chg1d_pct": -0.43
   },
   "WTI": {
-   "price": 79.35,
-   "chg1d_pct": 1.29
+   "price": 80.82,
+   "chg1d_pct": 3.17
   },
   "BRENT": {
-   "price": 85.97,
-   "chg1d_pct": -0.24
+   "price": 87.15,
+   "chg1d_pct": 1.13
   },
   "GOLD": {
-   "price": 3701.7,
-   "chg1d_pct": 1.73
+   "price": 3694.2,
+   "chg1d_pct": 1.52
   },
   "SPX_FUT": {
-   "price": 7119.25,
-   "chg1d_pct": 2.11
+   "price": 7218.75,
+   "chg1d_pct": 3.54
   },
   "NAS_FUT": {
-   "price": 27027.25,
-   "chg1d_pct": 2.96
+   "price": 27475.5,
+   "chg1d_pct": 4.67
   }
  },
  "headlines": [
   {
-   "t": "Kanada: Geheimdienst macht Iran für Angriffe auf jüdische Einrichtungen verantwortlich - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMkZBUTE0WTVtVDZ4UGF4WWNxOHZpX09TdDJ2cnJfdTBrRERzZkttSmxfODlVM3NpeW9uNGtfdzdCcW5KeGtCUG1sY0dLeXVvQmh2X2ppWEtGOE12OW1Xb2Jfb1c3QTJwVEl2UFcxb3FHQ3JuRE1jQmJMSGF6ai1TOE9zaHNqRUVyWElNa3d6dG1faUdsVzNVbXYzMlE2YXVhY25OenZERmlVWnF4RW9mRGdJc2s5bGdnV0FFNXc1MzQyRGdXZU1Nci11UWdKTFlGelVHb3RBR2tIeC1XeXBIOEpsU2xhOU51SXhGdkln?oc=5",
-   "pub": "Thu, 17 Dec 2026 03:45:00 GMT"
-  },
-  {
-   "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
-   "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
+   "t": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORlEyYWh2aUVURUpCUTlBaUJNNHhIVkhuVXplNS01NUxNSWhWX0tWN1hUM3VvaFlIbmFvb2RfV2JyR1V4ZFFUN0xNaktQUDhyQWdtZ3RVcG85NjcwYmIyRjB3cmxSdm1pVFJKYjloOW5vVk9GdkcwejBiSHRQLUtpb2RtWlF1WHlBY1k5T1JYNEc5cDF0QzlKRjAycG5ObDdhSU5fb2lTR1lhTnlxdkhISDZ5QUt0ZXpRSnBNWnNzZ0tnRjZNb1k5VjhEd2V3cEJySHZn?oc=5",
+   "pub": "Thu, 17 Dec 2026 09:31:00 GMT"
   },
   {
    "t": "Eskalation am Golf: Iran weitet Angriffe auf Schiffe aus – und hält Tür für Verhandlungen offen - Frankfurter Rundschau",
@@ -64,9 +59,29 @@
    "pub": "Thu, 17 Dec 2026 09:13:38 GMT"
   },
   {
-   "t": "Angriffe in Toronto: Verdacht auf Beteiligung des Iran - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOGV0aEFNR1ZPMFNEVDhpMzhYT1JPMEYyNGVORGQxemVUU2xyNGNfdEJycHFUVVZ1Yk5WZUNsWTF1dDZwaE90cjZPWU9qaWMyVjByUjhvc2dTYWZjS0ZDSnZXS2FiYXBYLXVYSmZFd2VkSDR2T3dJTVFmTktUdWotZUpYekplZGNseS1rM0xfYU44VUhLVVVXWHhxeXU2S2taNzlfLQ?oc=5",
-   "pub": "Thu, 17 Dec 2026 06:59:03 GMT"
+   "t": "Verliert Trump den Iran-Krieg? Teheran hat einen mächtigen Trumpf in der Hand - der Freitag",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaDdHRUN0Tnl6QXlrVGtISVI2TWZpWTFVRGtMenljTWJ6LTc4S21CdDB0bUZ5WXRyNklaWjExMFpHSkd5bVk0X01PQjRPVWJqZXJ3TEt1Z2NNQWJvVlZrd1UxRVJLb3F0X0JJN3p3c3Nwbm5RUGY2UnRFM3RPS1pocUZDaTZjOHhJRDVMNldpYUxDZEdSb28zc3R1cHhxVGI5aDN0WlAzdjZYY1RLNUcwNmM4SUh3YTQ?oc=5",
+   "pub": "Thu, 17 Dec 2026 11:25:00 GMT"
+  },
+  {
+   "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmxMaGJRT1A1XzFiZElTdnR3TDZFTDRTdXljQWNyZGJWU2FlbTkxQnljalFWY0MxU2hTeHRqUjc0Y0ZYTUNZTWNMZUh0V1NxYjNqUXF3SXJzQk85dzJDRnYyTUJWVXNEdTJEU2ZYc0czZ0V0cU1YV3ZTQ1dJcHgyVnNUWWdpcVFKVFBIX2lWdG1zSWFRdS1Jbjdqd052WXVJVFd4SHlHRFpoQUlKSnlsNg?oc=5",
+   "pub": "Thu, 17 Dec 2026 15:09:00 GMT"
+  },
+  {
+   "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
+   "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
+  },
+  {
+   "t": "Deutsche Börse hält weiter an Iran-Geldern fest - Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkFCenBFRHRKQjRvdHpqMW85bFV5VU5xY1ZVZkNEdTlQWUJHNXE3TDRjWGdxTElLZzhKZlpIRFo2VFY0R2h4RjJLdENfMVgzNHVmX3RxQWNmSWM2WERPYnVlOWxGWDgwR3dmbmF4blJSWFJPanJPYy1fdFpKUUlxdnk2eUtOUXppakVZdkpkbzh1Y29KZmxTTkxBOG8?oc=5",
+   "pub": "Thu, 17 Dec 2026 12:08:00 GMT"
+  },
+  {
+   "t": "Die Welt blickt nach Japan: Droht der nächste Yen-Schock? - HKCM",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fSVdTd3U3RXQwLUE1Tjc1dXdjS1RuTlNoVGdQNk5HUGhqN1UxQUdtNDE1R05Palo2MFZJZ2FkTmE2dUE3d0gwZThvMDVEZnV2TjVkTTg1M28xWTdqeVFja2xveGVzdXdOcmc?oc=5",
+   "pub": "Thu, 17 Dec 2026 11:17:07 GMT"
   },
   {
    "t": "Rechtsstreit in den USA: Deutsche Börse wehrt sich gegen Zugriff auf Iran-Gelder - Tagesspiegel",
@@ -74,9 +89,9 @@
    "pub": "Thu, 17 Dec 2026 09:19:17 GMT"
   },
   {
-   "t": "Fed erhöht, Märkte fallen: BNP Paribas AM sieht die Ursache nicht bei der Notenbank - e-fundresearch.com",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQmwtRnNIWnNZbktfcGxERTFnMGN1Z2tJQWpZclU1WDMwS09LdVNOZ2VnclFBYm9uRGFVYTFVTWl5UExBQkl0VnBFbWk0cXhuSWZpdlFuVVN4bXdLS0JMaTI3WFdaYUVWR2pkRUZrTjcxb2trc2p2R19IQWhQUi1nOV9lWVpjRFFqLVoxUWZUemQ1Y0ZQV0Z6SU9FSDVibDNSZTFjRzdURWVnSV9sNW1OSmhQc2o5akhqV1laN19UX2g5OC1obW93cGZIN0R3NW9ObmRRU2RPclFyLUIyWlRNZEhObmlpVHNPV0s3SU5NOG5VOVFmVGw0YWpyS2I?oc=5",
-   "pub": "Wed, 16 Dec 2026 20:41:52 GMT"
+   "t": "Emissionen: Erneuerbare und Iran-Krieg reduzieren Chinas Ausstoß - Table.Briefings",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU25PTFNEZGNHZGZNZ29FaWZtUDQxNGdzY2RuU1UzRTdiODN1SWQ2TzZQZm0xdmlseW9qNjhyS2hFNURXVDZHSWc2LU5PSUZESTR3bHRRb1JiZFhqa0dJTlNXbGZYOVJ0OTNqOFdUMHNvNENYSnlyS3l2eTVWczVQNmY1bXpyVldHdnI1RmVnMk9xbFN4OFV1M2Rabw?oc=5",
+   "pub": "Thu, 17 Dec 2026 16:14:40 GMT"
   },
   {
    "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
@@ -89,24 +104,9 @@
    "pub": "Mon, 14 Dec 2026 19:58:43 GMT"
   },
   {
-   "t": "Deutsche Börse wehrt sich gegen Zugriff auf Iran-Gelder - Der Patriot",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnVrMzYwcnE4c0Y2bVNEUHZCSEc0V0RCc0h3S2F3dU56Y1JoWTJuTEVJcnNFdHJ1LVhpdWQxREUzWlJuVnV6LTRmMnNpSzJubi13cVNBRGhTdGR6cjdQUzV4RmxfYjliMW5YTW9td0tXeVNxMWFBbUl3Q1VfeFFwQlptdENtRXY2dHpteVgzZGw3dU1mcFN2eGFB?oc=5",
-   "pub": "Thu, 17 Dec 2026 09:18:00 GMT"
-  },
-  {
-   "t": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORlEyYWh2aUVURUpCUTlBaUJNNHhIVkhuVXplNS01NUxNSWhWX0tWN1hUM3VvaFlIbmFvb2RfV2JyR1V4ZFFUN0xNaktQUDhyQWdtZ3RVcG85NjcwYmIyRjB3cmxSdm1pVFJKYjloOW5vVk9GdkcwejBiSHRQLUtpb2RtWlF1WHlBY1k5T1JYNEc5cDF0QzlKRjAycG5ObDdhSU5fb2lTR1lhTnlxdkhISDZ5QUt0ZXpRSnBNWnNzZ0tnRjZNb1k5VjhEd2V3cEJySHZn?oc=5",
-   "pub": "Thu, 17 Dec 2026 09:31:00 GMT"
-  },
-  {
-   "t": "Erster Befehl erteilt: Iran will US-Seeblockade brechen - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXE5Z0RrV0k5RlRSandQelRhZVRkVGkwakZaT3BiR09IYklXMWRSVnFOM2FMU2ZpdzhXM3k4LUJXSmtNX3JMUkM5cVp3cElKdjQxT2VMWW1VekJXQU1PUHZ4Vm4zeTlNdV9MbHdwSlVSV2pJcHFnb2VaQUc4ZG1KM2VtV3RXd3FWRmtwVEVDRWdybS1ZLXVUM0JB?oc=5",
-   "pub": "Wed, 16 Dec 2026 10:43:48 GMT"
-  },
-  {
-   "t": "Ölexporte bei null, Lebensmittelpreise plus 114 Prozent: Wie die US-Blockade den Iran unter Druck setzt - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmhTaU1UVEtHT1VxY0l5TTNjMm5oM08zMk9yR2l5ZFJzRGdhczk5aFUzNlVmLWk3dmI2TC1vN1NPOXlic0RXR3hYNm9NVUQ0RGlmZjNIRzhxMVNuQ1FSejF4czlWaEtvTElvYUs5ZllBeG41SWNWMXJBZTBkSnIwQlVkVG5EaVBxOFZNWXlGTFhmWDVPNlU3emZfUElQWXc?oc=5",
-   "pub": "Wed, 16 Dec 2026 08:21:18 GMT"
+   "t": "Angriffe in Toronto: Verdacht auf Beteiligung des Iran - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOGV0aEFNR1ZPMFNEVDhpMzhYT1JPMEYyNGVORGQxemVUU2xyNGNfdEJycHFUVVZ1Yk5WZUNsWTF1dDZwaE90cjZPWU9qaWMyVjByUjhvc2dTYWZjS0ZDSnZXS2FiYXBYLXVYSmZFd2VkSDR2T3dJTVFmTktUdWotZUpYekplZGNseS1rM0xfYU44VUhLVVVXWHhxeXU2S2taNzlfLQ?oc=5",
+   "pub": "Thu, 17 Dec 2026 06:59:03 GMT"
   }
  ]
 }
