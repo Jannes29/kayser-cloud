@@ -1,53 +1,58 @@
 {
- "collected_at": "2026-12-16T21:45:44Z",
+ "collected_at": "2026-12-17T02:28:00Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.873,
-   "chg1d_pct": 0.74
+   "price": 0.8723,
+   "chg1d_pct": 0.49
   },
   "USDJPY": {
-   "price": 162.195,
-   "chg1d_pct": 0.27
+   "price": 162.111,
+   "chg1d_pct": 0.2
   },
   "GBPCAD": {
-   "price": 1.8472,
-   "chg1d_pct": -0.34
+   "price": 1.8469,
+   "chg1d_pct": -0.26
   },
   "AUDJPY": {
-   "price": 103.592,
-   "chg1d_pct": -0.77
+   "price": 103.947,
+   "chg1d_pct": -0.08
   },
   "EURUSD": {
-   "price": 1.0672,
-   "chg1d_pct": -0.66
+   "price": 1.0684,
+   "chg1d_pct": -0.7
   },
   "GBPCHF": {
-   "price": 1.1136,
-   "chg1d_pct": 0.03
+   "price": 1.1138,
+   "chg1d_pct": -0.06
   },
   "WTI": {
-   "price": 78.78,
-   "chg1d_pct": 3.55
+   "price": 79.3,
+   "chg1d_pct": 1.23
   },
   "BRENT": {
-   "price": 84.95,
-   "chg1d_pct": 2.14
+   "price": 85.51,
+   "chg1d_pct": -0.78
   },
   "GOLD": {
-   "price": 3679.6,
-   "chg1d_pct": -1.56
+   "price": 3699.3,
+   "chg1d_pct": 1.66
   },
   "SPX_FUT": {
-   "price": 7040.75,
-   "chg1d_pct": 2.05
+   "price": 7071.5,
+   "chg1d_pct": 1.42
   },
   "NAS_FUT": {
-   "price": 26556.0,
-   "chg1d_pct": 3.14
+   "price": 26753.25,
+   "chg1d_pct": 1.92
   }
  },
  "headlines": [
+  {
+   "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
+   "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
+  },
   {
    "t": "Erster Befehl erteilt: Iran will US-Seeblockade brechen - Berliner Zeitung",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXE5Z0RrV0k5RlRSandQelRhZVRkVGkwakZaT3BiR09IYklXMWRSVnFOM2FMU2ZpdzhXM3k4LUJXSmtNX3JMUkM5cVp3cElKdjQxT2VMWW1VekJXQU1PUHZ4Vm4zeTlNdV9MbHdwSlVSV2pJcHFnb2VaQUc4ZG1KM2VtV3RXd3FWRmtwVEVDRWdybS1ZLXVUM0JB?oc=5",
@@ -62,11 +67,6 @@
    "t": "Fed erhöht, Märkte fallen: BNP Paribas AM sieht die Ursache nicht bei der Notenbank - e-fundresearch.com",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQmwtRnNIWnNZbktfcGxERTFnMGN1Z2tJQWpZclU1WDMwS09LdVNOZ2VnclFBYm9uRGFVYTFVTWl5UExBQkl0VnBFbWk0cXhuSWZpdlFuVVN4bXdLS0JMaTI3WFdaYUVWR2pkRUZrTjcxb2trc2p2R19IQWhQUi1nOV9lWVpjRFFqLVoxUWZUemQ1Y0ZQV0Z6SU9FSDVibDNSZTFjRzdURWVnSV9sNW1OSmhQc2o5akhqV1laN19UX2g5OC1obW93cGZIN0R3NW9ObmRRU2RPclFyLUIyWlRNZEhObmlpVHNPV0s3SU5NOG5VOVFmVGw0YWpyS2I?oc=5",
    "pub": "Wed, 16 Dec 2026 20:41:52 GMT"
-  },
-  {
-   "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
-   "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
   },
   {
    "t": "Iran: Ex-Präsident Mohammed Chatami fordert Reformen - Spiegel",
@@ -84,14 +84,19 @@
    "pub": "Mon, 14 Dec 2026 19:58:43 GMT"
   },
   {
-   "t": "Dollar erreicht neue Höchststände nach restriktiven Fed-Prognosen und neuen US-Daten - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zc0J4eGFXNlpMd0RMcHVYc1lObVVNQm1JX0JUQzRkOWR3MzZQSkk4WER3QzA2am8xVGFYcmtBUnhkR0U5aTZwOXktMWEwU1p3Y0ZzRVpKeGJ3LW9BNUVqaUxqdjRDTWZNX0wzVk5NcXEyTVRjMUtN?oc=5",
-   "pub": "Wed, 16 Dec 2026 20:36:43 GMT"
-  },
-  {
    "t": "US-Wirtschaft: Fed hebt Leitzins im Kampf gegen Inflation abermals an - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnIwdnBWelMyeG5KdnUydjlITEdKc2xHaW82SGRwTW1SX1FYMnpFYkRMQUdidGwySEdYV1puSXRXaVc5VHRfT2FUc0ZNSUJGdHdjSzFmTFJpbFZ1Y05JS2FaY3l3aWIteDFPRDd6NVJVRFNQcmVPekhFeV8ySy1PcHduYTZmNzdDYVRRM0ZaLWhReWJE?oc=5",
    "pub": "Wed, 09 Dec 2026 21:53:04 GMT"
+  },
+  {
+   "t": "Goldman Sachs legt Prognose für Zinserhöhung der Fed vor - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnhZMW1JeVpvcm5RMkc5Y0pERmdlN1NEdFJsLUFXWUluRGFCRDR6M2NWLWxkM3dRdWN6dEJvRWdoSGdEdG9OY0gyaFV4VGZtYzJKbUlFaURxdW91bExMRFBGUFhKb3FaMkpKS3l2MzYybE16Y3B1c3huSUpTcEF4Nm9LNC1YeU1iS0lHNnc5U1J0dFU3cG45ekVmdzhpOHZmaUQyemllZHB0VnhHekxv?oc=5",
+   "pub": "Thu, 17 Dec 2026 00:20:00 GMT"
+  },
+  {
+   "t": "Australischer Dollar gewinnt gegenüber dem Japanischen Yen aufgrund einer niedrigeren Arbeitslosenquote - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05SERORTJZNTI1SWFnalYtQWVpaWZOY2I3X1J5c1NlVUI5Yk4wM20wOUxsb21fb1d6NFpyUEdvWTQxeXlMUXd1Tld5VmRXTi0zNmpYcFRBR0F2LWxvWERJZ3owbWZFSE9j?oc=5",
+   "pub": "Thu, 17 Dec 2026 01:56:00 GMT"
   },
   {
    "t": "Gadi Eisenkot statt Benjamin Netanjahu: Wie sich Israels Iran-Politik ändern könnte - Politik - SZ.de - SZ.de",
@@ -99,14 +104,9 @@
    "pub": "Sun, 13 Dec 2026 10:03:36 GMT"
   },
   {
-   "t": "Zweite Zinserhöhung binnen drei Monaten: Fed dreht weiter an der Zinsschraube - das kommt auf Anleger zu - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON2NCUWxMU1Q2Z05kbnNNa05UQkxyUUd6bnZqTVdfQld5V0lYOW84U2h3ME9yZ2FlSV9xQWFEakRyU09TOUo1cVBkdjZMSzFPTnFxVnRwb0oyWmx5MEJxaGxvSzliWEgtakhXSldNdG1HWGVKWDY2MFV6dE5SRzZROGc5b3pkSmdPbGRoYXdFQmVTMEstdk1BVk9pOEFjYVhoMnhwX09OQjJTUjRNb25MRG1jYlVzWVdUbWlMNS13cHBIaEQ3WEtxTHdnaHNITWl2cUpQcVBYbmNBbElGN3I5WjVXV29IVEFxaGRYVHBtTlRYVGVpTFNj?oc=5",
-   "pub": "Thu, 10 Dec 2026 15:18:00 GMT"
-  },
-  {
-   "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzRNS29VWEUzV1R2VDJqNm5rQlozMzduMjZHckVCNDV0TFpSTVJseWhFQ2VBSTdGVUNFcXRzWk1TdDBxTDJUSW4xa0x1cXhPTWctcFEtTU9TODY0ZHd3NHFaVHJSbWY0dzFXeEt4bFd3OWRHd0h5a3pvT0tnQnQ0Wm03Tm82bUY0S2REQ0tEUHNwWVFxMHA3Y0U3VkJxYjFOWW9PZFFMUklhZU1zOE9LbEhOV2RVc25CN3RqX01DT3dRU20tRzVZckdnU213Vjl3ZUFWd3U3X21HWDBaZ1N3U2l3?oc=5",
-   "pub": "Fri, 11 Dec 2026 11:29:42 GMT"
+   "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGFZbEk0ZEt5UEpxYTdKb2hCU0hhcjdjeklZbUZhUXhqWERwNW82WV9tbWtQTDRqb2V6OU5FS3MwaHhLeWgtcVhuMHJYWGxiMFRXeDNwZ19CeGlhdDh5STExRnE0cW1KaWpqU3JncmQ2c0lyVEppZHN3YlduT0txYUoydE5SaFhDRndZTEpmUGtSUVFXUmtGUEZvRUhZdDlJdVd5U2ZkazVxTVhzamFxLWdkcjY2bW8?oc=5",
+   "pub": "Wed, 09 Dec 2026 08:58:25 GMT"
   }
  ]
 }
