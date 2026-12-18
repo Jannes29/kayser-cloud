@@ -1,50 +1,50 @@
 {
- "collected_at": "2026-12-18T18:56:54Z",
+ "collected_at": "2026-12-18T22:49:30Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8682,
-   "chg1d_pct": -0.51
+   "price": 0.8693,
+   "chg1d_pct": -0.38
   },
   "USDJPY": {
-   "price": 161.619,
-   "chg1d_pct": -0.32
+   "price": 161.779,
+   "chg1d_pct": -0.23
   },
   "GBPCAD": {
-   "price": 1.842,
+   "price": 1.8419,
    "chg1d_pct": -0.3
   },
   "AUDJPY": {
-   "price": 104.579,
-   "chg1d_pct": 0.91
+   "price": 104.521,
+   "chg1d_pct": 0.85
   },
   "EURUSD": {
-   "price": 1.0687,
-   "chg1d_pct": 0.14
+   "price": 1.0671,
+   "chg1d_pct": -0.01
   },
   "GBPCHF": {
-   "price": 1.1096,
-   "chg1d_pct": -0.34
+   "price": 1.1097,
+   "chg1d_pct": -0.33
   },
   "WTI": {
-   "price": 81.14,
-   "chg1d_pct": -0.45
+   "price": 81.05,
+   "chg1d_pct": -0.56
   },
   "BRENT": {
-   "price": 88.09,
-   "chg1d_pct": -1.75
+   "price": 88.23,
+   "chg1d_pct": -1.59
   },
   "GOLD": {
-   "price": 3673.5,
-   "chg1d_pct": -1.64
+   "price": 3675.1,
+   "chg1d_pct": -1.59
   },
   "SPX_FUT": {
-   "price": 7362.25,
-   "chg1d_pct": 2.31
+   "price": 7373.0,
+   "chg1d_pct": 2.46
   },
   "NAS_FUT": {
-   "price": 28055.75,
-   "chg1d_pct": 2.45
+   "price": 28126.0,
+   "chg1d_pct": 2.7
   }
  },
  "headlines": [
@@ -54,14 +54,19 @@
    "pub": "Fri, 18 Dec 2026 16:26:03 GMT"
   },
   {
+   "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
+   "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
+  },
+  {
    "t": "Iran-Krieg: Iran meldet Wirtschaftseinbruch im ersten Halbjahr - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVloRUJZWWx3dDZpSG5tTFpvbkRZTTFaVDdhZlNPZ2JyNEpVbm1HY3M5WTlvT3d1TXB2R05lTnIyN0ZXVTR1V3BHUjdJeElSTVVBSnJrSGhGUXlnWTZUaktMYjdGUFQtZVB4MFo1VHNGS04tVUo1TXV4azZLa0Eya1VUclNBTm15WWMxZ0F1VQ?oc=5",
    "pub": "Fri, 18 Dec 2026 08:20:23 GMT"
   },
   {
-   "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
-   "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
+   "t": "Kuba: US-Militärs beraten offenbar über mögliche Intervention auf der Insel - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdjBWUjBKaWdrZFBjelJJczNRU2pUQUdrZmRxYW9mOXVsVXJJT0tkeTR1U2NzYzZyNFVRNkh1bnVtSmNaRGlrZXBFZkM2YXUxUUJBWjB2YUtPQXRMT19UcTBzbVRiaDh3bTlKc3B0a1R6TllwXzg1RjR0Rm9WZmNpcTB3Sk96SmdWM3laUU8xS3RsdUh3bWpyTlkxdk9lRGYtLUVUZUFVSXFOdlk4X2NiVG1abFFTdWNHM2hOVVR0QnlhZXNBTmRxMW4xWHFjSURYcWlqODFaMWUxOWZPSE12dA?oc=5",
+   "pub": "Fri, 18 Dec 2026 20:00:00 GMT"
   },
   {
    "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
@@ -74,29 +79,14 @@
    "pub": "Fri, 18 Dec 2026 16:33:05 GMT"
   },
   {
-   "t": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORlEyYWh2aUVURUpCUTlBaUJNNHhIVkhuVXplNS01NUxNSWhWX0tWN1hUM3VvaFlIbmFvb2RfV2JyR1V4ZFFUN0xNaktQUDhyQWdtZ3RVcG85NjcwYmIyRjB3cmxSdm1pVFJKYjloOW5vVk9GdkcwejBiSHRQLUtpb2RtWlF1WHlBY1k5T1JYNEc5cDF0QzlKRjAycG5ObDdhSU5fb2lTR1lhTnlxdkhISDZ5QUt0ZXpRSnBNWnNzZ0tnRjZNb1k5VjhEd2V3cEJySHZn?oc=5",
-   "pub": "Thu, 17 Dec 2026 09:31:00 GMT"
-  },
-  {
    "t": "Iran-Krieg – Versteckt im Hotel - nd-aktuell.de",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVhRNW9VWnZjTm5sZk9EaS1GVVczWENjS0JNc0ZNb3JfN1hQRmdnQWNTaUJVUHpCRjhRNkFHTEd4MHpqV2tOVFZTRlVFX1hiUGt2dlZ2SHltVk16RE1uckNyQ0dydnZVaW00aWw1VV95Y19Ba25IdmVHS3F3MHg5dDJ3?oc=5",
    "pub": "Fri, 18 Dec 2026 16:54:55 GMT"
   },
   {
-   "t": "Fed Zinsausblick 2027: Was Morgan Stanley, Barclays und andere Häuser prognostizieren - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUZBdGFUMkZVbVI3N3g0c01qNUpkcV9yeHR6VzMyLU52WDFVaV93ZnU4RzR4RGNTR0lyMnRhSHhmV1JfMEstcDdGVTVuenc5aC1EcDdVTldVSVkxNTdDY0JmZE1PVzJHWmd0RGxGdml2dXBfaFFlc25oNXlGbDZUUWJmMnNCLUp5dmp4N1JxQS1TbE9EOEZGSklBSmZUVVVORnNHMEVITzdxV2pteHFqU0VIbFdjb0ZnQkktdUR3WGlEWDZ5SVlkV0g4Y0FsSklu?oc=5",
-   "pub": "Fri, 18 Dec 2026 13:14:00 GMT"
-  },
-  {
-   "t": "Goldpreis heute 3.656 $: Zweiter wöchentlicher Verlust durch Fed-Zinserhöhungswetten - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1lXYnlKSnFmM1B5dC00VTNjRlBob05QUkdNQVhwSms2Mm1GOHpyM3E0aWNVMElCdXZ3M0FOdUtrQVdPNTlnTFlVNC0zVmxMcWstSkNyRk5OZDVXZVk0a2JRQjF3VGR6Z1ZWMktrVWlCUVlBS3NZNlFFcUMwR2xwY2NWTzd5TEdDRndn?oc=5",
-   "pub": "Fri, 18 Dec 2026 14:30:06 GMT"
-  },
-  {
-   "t": "Trotz Iran-Krieg: Bundesbank hebt Wachstumsprognose - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1VrYnIxNnFVWllVSzgtNXV6R3FwTGhraWFzTmJoYmJrZ3lRNEZKdHQ3TS11SW9vb3B1a2IxVWJBMDJuaGZyY1Q1OTRnLWxtMUtJSVNvcHMwdTBjcS1SLWJKZHpJSWh4ZGxYQ3Q4VHFYQW9lUU9weHlNd3ZiYXNTeWtxR0dHdGk2Ti1sZWZsYTlkSTVFVGM5OGZaR3VBSTVWbFQyWHhySDlyNW9nLVNaOUxCNnQ?oc=5",
-   "pub": "Fri, 18 Dec 2026 13:14:12 GMT"
+   "t": "STELP-Gründer Eren im Iran in Haft: Ex-Diplomat sieht \"moralische Pflicht\" bei Deutschland - SWR",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzRNS29VWEUzV1R2VDJqNm5rQlozMzduMjZHckVCNDV0TFpSTVJseWhFQ2VBSTdGVUNFcXRzWk1TdDBxTDJUSW4xa0x1cXhPTWctcFEtTU9TODY0ZHd3NHFaVHJSbWY0dzFXeEt4bFd3OWRHd0h5a3pvT0tnQnQ0Wm03Tm82bUY0S2REQ0tEUHNwWVFxMHA3Y0U3VkJxYjFOWW9PZFFMUklhZU1zOE9LbEhOV2RVc25CN3RqX01DT3dRU20tRzVZckdnU213Vjl3ZUFWd3U3X21HWDBaZ1N3U2l3?oc=5",
+   "pub": "Thu, 17 Dec 2026 05:00:00 GMT"
   },
   {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
@@ -104,9 +94,19 @@
    "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
   },
   {
-   "t": "Überlebenskampf im Iran: Inflation schon bei 91 Prozent - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWC12U29aclpHSzBzOVkwRDBCdnNKRDdQVUw0X0x5STZETEN6cFRkMVF1YV9wNjJjNkE3b2ZGVVk4b1ZaWnZqc1ZMd3dNU1BtZzVtcFY4YjQtOHB4VDNxUWhxTlVCLWVZRXRvSDRFQjZLNUYwVXN5d1AwUm5QdkpsZ2hNX3JkLW1vWHpUd0wwRmI1Mm41djg1aFBFZi1PQXZibWJoU2h6UnFhc21mN3lrTUtHRkgyc01JU0ZZ?oc=5",
-   "pub": "Mon, 14 Dec 2026 19:58:43 GMT"
+   "t": "Fed Zinsausblick 2027: Was Morgan Stanley, Barclays und andere Häuser prognostizieren - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUZBdGFUMkZVbVI3N3g0c01qNUpkcV9yeHR6VzMyLU52WDFVaV93ZnU4RzR4RGNTR0lyMnRhSHhmV1JfMEstcDdGVTVuenc5aC1EcDdVTldVSVkxNTdDY0JmZE1PVzJHWmd0RGxGdml2dXBfaFFlc25oNXlGbDZUUWJmMnNCLUp5dmp4N1JxQS1TbE9EOEZGSklBSmZUVVVORnNHMEVITzdxV2pteHFqU0VIbFdjb0ZnQkktdUR3WGlEWDZ5SVlkV0g4Y0FsSklu?oc=5",
+   "pub": "Fri, 18 Dec 2026 13:14:00 GMT"
+  },
+  {
+   "t": "Eskalation am Golf: Iran weitet Angriffe auf Schiffe aus – und hält Tür für Verhandlungen offen - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZU1UbzF4RUw3NlNDakZLOUVrQ1pXTEU4U1dvQWlkUktrcVQtOU9uVHZ3SVBjektrbUU2RmxjZWpCcFk0VWQtLTJBNUFDYTRydldmbmZMbkdGcHQzdmNhOUVKRXpjaXdFbHN0YkxMSnFmODFKQVFwV0VqbThlRzlPbDQ2M2tTbjFYV0QwSXRiTE5MNVQwZlhKNmVlVTZvbnJSaEJFbjZR?oc=5",
+   "pub": "Thu, 17 Dec 2026 09:13:38 GMT"
+  },
+  {
+   "t": "Goldpreis heute 3.656 $: Zweiter wöchentlicher Verlust durch Fed-Zinserhöhungswetten - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1lXYnlKSnFmM1B5dC00VTNjRlBob05QUkdNQVhwSms2Mm1GOHpyM3E0aWNVMElCdXZ3M0FOdUtrQVdPNTlnTFlVNC0zVmxMcWstSkNyRk5OZDVXZVk0a2JRQjF3VGR6Z1ZWMktrVWlCUVlBS3NZNlFFcUMwR2xwY2NWTzd5TEdDRndn?oc=5",
+   "pub": "Fri, 18 Dec 2026 14:30:06 GMT"
   }
  ]
 }
