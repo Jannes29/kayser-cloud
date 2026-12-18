@@ -1,50 +1,50 @@
 {
- "collected_at": "2026-12-17T21:15:37Z",
+ "collected_at": "2026-12-18T00:44:57Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8669,
-   "chg1d_pct": -0.13
+   "price": 0.8672,
+   "chg1d_pct": -0.62
   },
   "USDJPY": {
-   "price": 161.525,
-   "chg1d_pct": -0.17
+   "price": 161.532,
+   "chg1d_pct": -0.38
   },
   "GBPCAD": {
-   "price": 1.8466,
-   "chg1d_pct": -0.28
+   "price": 1.8463,
+   "chg1d_pct": -0.06
   },
   "AUDJPY": {
-   "price": 104.189,
-   "chg1d_pct": 0.16
+   "price": 104.196,
+   "chg1d_pct": 0.54
   },
   "EURUSD": {
    "price": 1.073,
-   "chg1d_pct": -0.28
+   "chg1d_pct": 0.55
   },
   "GBPCHF": {
    "price": 1.1091,
-   "chg1d_pct": -0.48
+   "chg1d_pct": -0.39
   },
   "WTI": {
-   "price": 80.65,
-   "chg1d_pct": 2.95
+   "price": 80.57,
+   "chg1d_pct": 2.85
   },
   "BRENT": {
-   "price": 87.49,
-   "chg1d_pct": 1.52
+   "price": 87.34,
+   "chg1d_pct": 1.35
   },
   "GOLD": {
-   "price": 3722.2,
-   "chg1d_pct": 2.29
+   "price": 3709.5,
+   "chg1d_pct": 1.94
   },
   "SPX_FUT": {
-   "price": 7263.25,
-   "chg1d_pct": 4.17
+   "price": 7236.5,
+   "chg1d_pct": 3.79
   },
   "NAS_FUT": {
-   "price": 27642.0,
-   "chg1d_pct": 5.31
+   "price": 27463.0,
+   "chg1d_pct": 4.62
   }
  },
  "headlines": [
@@ -69,19 +69,9 @@
    "pub": "Thu, 17 Dec 2026 09:13:38 GMT"
   },
   {
-   "t": "Fed und EZB gehen bald getrennte Wege - Börsen-Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVpBSmZQMVhEbzZvZXpKZWN2MWZycVI5TDY3NnVnRUNyZlJIcS1JTzlVNUFhZW1SZjNBWHdHOUVNSXN3a25xX3BQNUVHTXZYaDA0MGxYLXlkRThKaGpqSDVfQ0JKMEt2TXBsZlZHeG92T0ZiLUd1cW1YbzhRUGNmMkJ2TktDWjJYc1JDSA?oc=5",
-   "pub": "Thu, 17 Dec 2026 17:47:00 GMT"
-  },
-  {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
    "pub": "Fri, 11 Dec 2026 04:01:55 GMT"
-  },
-  {
-   "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU0prbGs2c2tuaEQ4LVlaZW1nOHdPQ0YyeVVYc1hpNFBvaW42blJIVFRHdTNkVnN5eG9VNEk0T0YtTjhOeFdMcWpaSGZvLWtHTzJMeXFaWHBOV1RLR2JXdV9aLXA1WnJSSm9EeExIZ0NmVzRuZ0RsbTJVN0R1cWlrcEZaWFA3UDk2dEFFTERWbkR6c3AyTW00XzhEdUlsSWtTUnNLdEpCMkcxMWFwVDlQOXkySGJOb0NWMGNMOHByMUw3Q25Jb3BWak56MnBpNVRUU2dLODZwU3lyVzNpWkhWeHFRUU1DMkJKTUY4?oc=5",
-   "pub": "Tue, 15 Dec 2026 14:20:54 GMT"
   },
   {
    "t": "Die Welt blickt nach Japan: Droht der nächste Yen-Schock? - HKCM",
@@ -89,9 +79,14 @@
    "pub": "Thu, 17 Dec 2026 11:17:07 GMT"
   },
   {
-   "t": "Emissionen: Erneuerbare und Iran-Krieg reduzieren Chinas Ausstoß - Table.Briefings",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU25PTFNEZGNHZGZNZ29FaWZtUDQxNGdzY2RuU1UzRTdiODN1SWQ2TzZQZm0xdmlseW9qNjhyS2hFNURXVDZHSWc2LU5PSUZESTR3bHRRb1JiZFhqa0dJTlNXbGZYOVJ0OTNqOFdUMHNvNENYSnlyS3l2eTVWczVQNmY1bXpyVldHdnI1RmVnMk9xbFN4OFV1M2Rabw?oc=5",
-   "pub": "Thu, 17 Dec 2026 16:14:40 GMT"
+   "t": "Fed und EZB gehen bald getrennte Wege - Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVpBSmZQMVhEbzZvZXpKZWN2MWZycVI5TDY3NnVnRUNyZlJIcS1JTzlVNUFhZW1SZjNBWHdHOUVNSXN3a25xX3BQNUVHTXZYaDA0MGxYLXlkRThKaGpqSDVfQ0JKMEt2TXBsZlZHeG92T0ZiLUd1cW1YbzhRUGNmMkJ2TktDWjJYc1JDSA?oc=5",
+   "pub": "Thu, 17 Dec 2026 09:47:00 GMT"
+  },
+  {
+   "t": "„Gefährliche Eskalation“ – Iran meldet Angriff auf US-Militärbasis in Kuwait - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU0prbGs2c2tuaEQ4LVlaZW1nOHdPQ0YyeVVYc1hpNFBvaW42blJIVFRHdTNkVnN5eG9VNEk0T0YtTjhOeFdMcWpaSGZvLWtHTzJMeXFaWHBOV1RLR2JXdV9aLXA1WnJSSm9EeExIZ0NmVzRuZ0RsbTJVN0R1cWlrcEZaWFA3UDk2dEFFTERWbkR6c3AyTW00XzhEdUlsSWtTUnNLdEpCMkcxMWFwVDlQOXkySGJOb0NWMGNMOHByMUw3Q25Jb3BWak56MnBpNVRUU2dLODZwU3lyVzNpWkhWeHFRUU1DMkJKTUY4?oc=5",
+   "pub": "Tue, 15 Dec 2026 14:20:54 GMT"
   },
   {
    "t": "Überlebenskampf im Iran: Inflation schon bei 91 Prozent - Euronews.com",
@@ -99,14 +94,19 @@
    "pub": "Mon, 14 Dec 2026 19:58:43 GMT"
   },
   {
-   "t": "Rechtsstreit in den USA: Deutsche Börse wehrt sich gegen Zugriff auf Iran-Gelder - Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcExack1uSUhjUE9zdk9KcVFyWjNHR1YxU1UwQ3VGaFlWR2o3VndKb2ZleGdrelJQNGNnVWFiN2puVXMzQ29VMjQyS0dXRlVhQ0JrTjRBTURtQkgtVUpacEtET1hzSnhwSTV3M3NWWFplRnpfTEJtRmFfQ0luMnQwV1NhckNMMHR4RjNVLXJlOU9oeU5tS1pWWWdZckExTVZMTkhseGZmcDFHZDVqY0M5TnQ2UDhzSEpxS3dRajBldFc1RnFIbnNLM0JVSWJnM1dGdlE?oc=5",
-   "pub": "Thu, 17 Dec 2026 09:19:17 GMT"
+   "t": "Emissionen: Erneuerbare und Iran-Krieg reduzieren Chinas Ausstoß - Table.Briefings",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU25PTFNEZGNHZGZNZ29FaWZtUDQxNGdzY2RuU1UzRTdiODN1SWQ2TzZQZm0xdmlseW9qNjhyS2hFNURXVDZHSWc2LU5PSUZESTR3bHRRb1JiZFhqa0dJTlNXbGZYOVJ0OTNqOFdUMHNvNENYSnlyS3l2eTVWczVQNmY1bXpyVldHdnI1RmVnMk9xbFN4OFV1M2Rabw?oc=5",
+   "pub": "Thu, 17 Dec 2026 16:14:40 GMT"
   },
   {
-   "t": "Kanada: Geheimdienst macht Iran für Angriffe auf jüdische Einrichtungen verantwortlich - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMkZBUTE0WTVtVDZ4UGF4WWNxOHZpX09TdDJ2cnJfdTBrRERzZkttSmxfODlVM3NpeW9uNGtfdzdCcW5KeGtCUG1sY0dLeXVvQmh2X2ppWEtGOE12OW1Xb2Jfb1c3QTJwVEl2UFcxb3FHQ3JuRE1jQmJMSGF6ai1TOE9zaHNqRUVyWElNa3d6dG1faUdsVzNVbXYzMlE2YXVhY25OenZERmlVWnF4RW9mRGdJc2s5bGdnV0FFNXc1MzQyRGdXZU1Nci11UWdKTFlGelVHb3RBR2tIeC1XeXBIOEpsU2xhOU51SXhGdkln?oc=5",
-   "pub": "Thu, 17 Dec 2026 03:45:00 GMT"
+   "t": "iShares STOXX Europe 600 Oil & Gas ETF mit grünen Vorzeichen - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWpLSzFsOXRQUFdxYkZheVAyWGRTdDdXRHF3S0pZV0RJdFVYdFB2VzFGdXBPRF9hQUdKU3BvVG02LU1KejV4SzZtVXBlWnpHQXg0dGtCdjBDQTNONjVhM3lsTnVLakhDQmhDVVQxbEVTUXFJNTdWbldMLTd2VV9QRnExQWNXcERNSFhTempsQnZrbzJHOU1qdzJ1RE1peUVpeVV1WHo5ZkNDRlNO?oc=5",
+   "pub": "Thu, 17 Dec 2026 20:54:20 GMT"
+  },
+  {
+   "t": "Moderne iranische Lyrik in deutscher Übersetzung - Iran Journal",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGRhUW11QVdwRFVDYTU4WTdpUTZYcHNCdHFpOVlYR0U5dkhWc0d0c04zbG4xbXZQTDlodkUxQlJKWGlsM1NpU1dqNGhfSzRhYTRPOHRaMk03NEtCdTJPQnd6RVZpRVk5M1IyaFlVczJ6M0VoVFV2SzJjb2lTaXNUQXBORVExNzA?oc=5",
+   "pub": "Thu, 17 Dec 2026 21:10:15 GMT"
   }
  ]
 }
