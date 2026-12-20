@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-20T13:22:19Z",
+ "collected_at": "2026-12-20T18:25:22Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8693,
-   "chg1d_pct": -0.38
+   "price": 0.8684,
+   "chg1d_pct": 0.19
   },
   "USDJPY": {
    "price": 161.779,
@@ -15,16 +15,16 @@
    "chg1d_pct": -0.26
   },
   "AUDJPY": {
-   "price": 104.521,
-   "chg1d_pct": 0.85
+   "price": 104.121,
+   "chg1d_pct": 0.03
   },
   "EURUSD": {
    "price": 1.0669,
    "chg1d_pct": -0.57
   },
   "GBPCHF": {
-   "price": 1.1099,
-   "chg1d_pct": 0.11
+   "price": 1.1101,
+   "chg1d_pct": 0.13
   },
   "WTI": {
    "price": 80.69,
@@ -51,7 +51,7 @@
   {
    "t": "„Gewalt, Nacktheit und Drogenkonsum“: Iran verbietet GTA 6 - Deutschlandfunk",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjZlZFItTktjRDQ3dUZpTkRUYVJJNzRyWGVtQnNmaE5KZjl3RjhwWDFCcTc0WnJSTVBvWEN4b3NPNzRUVExYNW5LLWItOEl1RVlwckl5eWdSS2NndFFVMlhpb1FpUXZ0ZDQxMjlKT253MGtSN0I2dDRGbXdiZzBOZE82Y1FGSC13SXFGRF8xVmw0RXVFREFV?oc=5",
-   "pub": "Sun, 20 Dec 2026 12:28:54 GMT"
+   "pub": "Sun, 20 Dec 2026 16:56:32 GMT"
   },
   {
    "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
@@ -64,9 +64,9 @@
    "pub": "Fri, 18 Dec 2026 16:26:03 GMT"
   },
   {
-   "t": "Iran: Das gefährlichste Regime der Welt. Ein Panel beim Gemeindetag - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON1JxX2N0QzV0NXdoaUJ2R1liaTZ0MDJKaml0TExqSTJqcWRacS04c0ZoYlotamFBOEdaTWh4LVRvaERLMG13dWZxbWpSU0ZGMTBDeDRWUTBLOXFXWTRQbmNOblF1amJLdEhuV3Jkbm5HcktGRkxOejVISUJTNmMwcGpaZ1hlZw?oc=5",
-   "pub": "Sun, 20 Dec 2026 10:52:00 GMT"
+   "t": "Iranischer Technologie-Experte bei Explosion nahe Teheran getötet - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0prSE1NTTFfbFE3akQzX1hUcjdNc0ZoNnExa0dFZndrNVRaWDZFWEQ0QUtFWWpWaURqVGVBcXdNZk1KUm5IS2oyZ2JtRk5ENWJLZW9ReXNNYzZpWi1oT29DbWd2LUREcWhmT2M2ay1ydGNSOEhreWQ1N0RkaVFBNXJqM0ZDMWgzdl92ZC1nSUxxUmxKdEUzM202QVB5M29DZlNZTWlHSXY2TEc5WkE3Mg?oc=5",
+   "pub": "Sun, 20 Dec 2026 16:14:00 GMT"
   },
   {
    "t": "Iran verbietet »GTA 6« – wegen »Gewalt, Nacktheit und Drogenkonsum« - Spiegel",
@@ -79,14 +79,14 @@
    "pub": "Sat, 19 Dec 2026 11:03:08 GMT"
   },
   {
-   "t": "Politischer Widerstand im Iran: Der Westen sieht weg - SWR",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUZLc0J4T01tLTdRZU1TeUlnYlotZGZvLWFNN1JIMmgteENRUEplT1A4WV92a2IyWmJaOW9FWVdYb1NwUWhCRk9VNFRkRk5FTXNQRldHU2NtbXdoU1dyemZkRkZDTXRWTjFHTDlBVFFsVDlwUVBpNlROSEdpR2JiOXBlR2ZCdFhsa2t5V3M3X0lORE00Y3gwQWdLQmc2aUdaVGc?oc=5",
-   "pub": "Thu, 17 Dec 2026 14:05:00 GMT"
-  },
-  {
    "t": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen - n-tv.de",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3ZVb013UzJucU5MMjktcmgtMDQ2UDZWemFnZjVLb3J5ZGxkWmxVN2pHOWQ2azJPODZHOXNBZUZ3cEJrVERjZHQ2c1oybl9aRlZpdmpmTmdncU1DWnBNVHBFWGQ4WFV0YXQtU3o2WGh3dlVHREJIQW13T0t3RFVac051V3YzbGhnenRFUVlRWC0?oc=5",
    "pub": "Sat, 19 Dec 2026 14:00:44 GMT"
+  },
+  {
+   "t": "Politischer Widerstand im Iran: Der Westen sieht weg - SWR",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUZLc0J4T01tLTdRZU1TeUlnYlotZGZvLWFNN1JIMmgteENRUEplT1A4WV92a2IyWmJaOW9FWVdYb1NwUWhCRk9VNFRkRk5FTXNQRldHU2NtbXdoU1dyemZkRkZDTXRWTjFHTDlBVFFsVDlwUVBpNlROSEdpR2JiOXBlR2ZCdFhsa2t5V3M3X0lORE00Y3gwQWdLQmc2aUdaVGc?oc=5",
+   "pub": "Thu, 17 Dec 2026 14:05:00 GMT"
   },
   {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
@@ -99,14 +99,14 @@
    "pub": "Sun, 20 Dec 2026 05:00:00 GMT"
   },
   {
-   "t": "Fed Zinsausblick 2027: Was Morgan Stanley, Barclays und andere Häuser prognostizieren - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUZBdGFUMkZVbVI3N3g0c01qNUpkcV9yeHR6VzMyLU52WDFVaV93ZnU4RzR4RGNTR0lyMnRhSHhmV1JfMEstcDdGVTVuenc5aC1EcDdVTldVSVkxNTdDY0JmZE1PVzJHWmd0RGxGdml2dXBfaFFlc25oNXlGbDZUUWJmMnNCLUp5dmp4N1JxQS1TbE9EOEZGSklBSmZUVVVORnNHMEVITzdxV2pteHFqU0VIbFdjb0ZnQkktdUR3WGlEWDZ5SVlkV0g4Y0FsSklu?oc=5",
-   "pub": "Fri, 18 Dec 2026 13:14:00 GMT"
+   "t": "Irankrieg: AI kritisiert USA. Soldaten in Hotels gefährden Zivile - SRF",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3hEMWZYekRIZ0tCNUxoNWpMZGZpU0ZTTll4OXJSYWFnYmRpbS1Bd1NsUEhUU2R5M1M2d3FCcExXTEd0QVZzUmF4cC1xRzFMU3piUUxKaVctMDJnZE5vSk90cFlXYW1Ib3puNGNVRWNta21kVWY0V3UzN2hBaGRPS1lFNmc2cUJFbXRnYkNtYThwM3FpVjVjVHZuQ0JqNC1VT29xMHp1a1FGTVdBaU1kSUNDbEJ6eHRNQW84bUU3QkQ?oc=5",
+   "pub": "Sun, 20 Dec 2026 13:02:15 GMT"
   },
   {
-   "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmxMaGJRT1A1XzFiZElTdnR3TDZFTDRTdXljQWNyZGJWU2FlbTkxQnljalFWY0MxU2hTeHRqUjc0Y0ZYTUNZTWNMZUh0V1NxYjNqUXF3SXJzQk85dzJDRnYyTUJWVXNEdTJEU2ZYc0czZ0V0cU1YV3ZTQ1dJcHgyVnNUWWdpcVFKVFBIX2lWdG1zSWFRdS1Jbjdqd052WXVJVFd4SHlHRFpoQUlKSnlsNg?oc=5",
-   "pub": "Thu, 17 Dec 2026 15:09:00 GMT"
+   "t": "13-Jährige rennt im Iran in Fußballstadion auf den Platz und wird zur Heldin - Yahoo Nachrichten",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVIzZ19wUFp2cVp0d3NvWFI0MDNCc1ZNQ0ZNOUtMQ3FiQnhyOXJxZWxfTldMS042NFlTY1JGbHJYUVRUZDJmcG1UY3JmUS04Mk9ja2lLUXM2b3Q3WVBITmVCYWl5dERQVDNoTmJoOUl4NHR1UzVJUUlvWWttcjBmMVcyWm94bnlJRDZnRHZGRkNBMXBlYzVXZVhB?oc=5",
+   "pub": "Sun, 20 Dec 2026 17:14:22 GMT"
   }
  ]
 }
