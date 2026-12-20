@@ -1,30 +1,30 @@
 {
- "collected_at": "2026-12-20T18:25:22Z",
+ "collected_at": "2026-12-20T22:25:51Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8684,
-   "chg1d_pct": 0.19
+   "price": 0.8673,
+   "chg1d_pct": 0.06
   },
   "USDJPY": {
-   "price": 161.779,
-   "chg1d_pct": -0.23
+   "price": 161.682,
+   "chg1d_pct": 0.12
   },
   "GBPCAD": {
-   "price": 1.8419,
-   "chg1d_pct": -0.26
+   "price": 1.8409,
+   "chg1d_pct": -0.31
   },
   "AUDJPY": {
-   "price": 104.121,
-   "chg1d_pct": 0.03
+   "price": 104.355,
+   "chg1d_pct": 0.25
   },
   "EURUSD": {
-   "price": 1.0669,
-   "chg1d_pct": -0.57
+   "price": 1.0677,
+   "chg1d_pct": -0.5
   },
   "GBPCHF": {
-   "price": 1.1101,
-   "chg1d_pct": 0.13
+   "price": 1.1087,
+   "chg1d_pct": 0.0
   },
   "WTI": {
    "price": 80.69,
@@ -54,6 +54,11 @@
    "pub": "Sun, 20 Dec 2026 16:56:32 GMT"
   },
   {
+   "t": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2F0emFrNmtOTlNlZ2NWN2NXMWxjamZ0MndqN0owWWpGUUMtOHZ2RzRjbDdmY1RCVGhqRENyOU9EQ1IzRFZXTDB0alhEMG1ndnJhNEpJdWZtTnYtYUdHOWtRUlVVUW1MdTF3Yjk4NVRyOHIxdmREUXpLTHkwdXo2RC1OVE1PMGNLX0xvNDM0eUd2U1EtaXdqR1UxOU5fN1k?oc=5",
+   "pub": "Sun, 20 Dec 2026 22:19:18 GMT"
+  },
+  {
    "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
    "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
@@ -69,6 +74,11 @@
    "pub": "Sun, 20 Dec 2026 16:14:00 GMT"
   },
   {
+   "t": "13-Jährige stürmt ohne Kopftuch aufs Feld – und wird zur Heldin - T-Online",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX0toeW1aTTQzcjVDc3dRWUhmYTIxQmp2cllhZXdWNWhkWUl6LTFhbW5LU1RuMUdYUGxBQ3hFbV9hS2N2ZFBid3lBXzQ1SmUtN3E3N0NKYkdrN0JrTHFHSVFaSkhoekNORUJpZFV5Rkx6SUhQWmtQVW16a29tUzVVakhWMlVqdzhkNGNQQVhpTXZiUHBXTmhHTXFMNEpvZWUyUkUydzNva21mbGJBUHZ4NEM2QXhvM19DRmRCaWpYN0FEcWg5VldYT0VmQnFvSkhxWVZYSTlpNDdIMGctSXV1OHZuejN5aHln?oc=5",
+   "pub": "Sun, 20 Dec 2026 18:34:09 GMT"
+  },
+  {
    "t": "Iran verbietet »GTA 6« – wegen »Gewalt, Nacktheit und Drogenkonsum« - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUJyYjVYbFNaOXZoeXBzM3V4VHliNVEydkNPNmFYN3BtLW96X1ZlQ2hqNzIyTThWdFZRNXdFVnViRVNRT3J3Y3RJWGEtYlhzRkJtV25zVV92aHEta2NweXhIQmtSV2Q4ZkRVVmdraDNMWTBVLUU0TUtneldBcFhfOVAwNDJYZG9wQWpnNjhvTkwtdXBNdGJmNHg5RnYxMlZpVW02M0FMbGJBeGxZTVBsZzMzY0M2azUxSnh0OWkwZzV0QjRwZWJ5YlhhZTBlLXNDbFhiYWo3ZnlKaDBPbEE?oc=5",
    "pub": "Sun, 20 Dec 2026 10:36:00 GMT"
@@ -77,11 +87,6 @@
    "t": "„In Geiselhaft“: Deutschland verbündet sich mit Partnern gegen Bedrohung durch Russland und Iran - Frankfurter Rundschau",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3cyaXA0TkZTY0xpNUJURkE2OEVRdkRmYlQxNk5Nd2lzTUxoNFRtMGJfSFRVcEZRQVowYWUxVkMtOUZfTkJsWXlUb2JKS1FOX1ZzY1psRHRXNlVzN2E5R3A1TUhfa0xzcjUxaVlpX1NSaExvQUpuLXhYVExSXzlmbEVWQ1NXanZMM3VzQ18yS2RWSHQzWTdZakRNZmpFbHJyOG5RTXB0SQ?oc=5",
    "pub": "Sat, 19 Dec 2026 11:03:08 GMT"
-  },
-  {
-   "t": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3ZVb013UzJucU5MMjktcmgtMDQ2UDZWemFnZjVLb3J5ZGxkWmxVN2pHOWQ2azJPODZHOXNBZUZ3cEJrVERjZHQ2c1oybl9aRlZpdmpmTmdncU1DWnBNVHBFWGQ4WFV0YXQtU3o2WGh3dlVHREJIQW13T0t3RFVac051V3YzbGhnenRFUVlRWC0?oc=5",
-   "pub": "Sat, 19 Dec 2026 14:00:44 GMT"
   },
   {
    "t": "Politischer Widerstand im Iran: Der Westen sieht weg - SWR",
@@ -94,19 +99,14 @@
    "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
-   "t": "Kein Interesse: Reporter und die verzweifelte Lage des Iran - Mena-Watch",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwX0lBSjhzQ183dFloM09yX1JpX09mUTc5SFJOYUZhcmJGWGxCYzN3cno5dmFWYVlweU54MHRieVJQbHJBQXEzRG9UdzhKd3QyNlprTWJ0TVNWTS1DY1QxbUFiNjl1cUZMNTdTcUlVVkdlWGY0ZVphSVRPaEdyLXc?oc=5",
-   "pub": "Sun, 20 Dec 2026 05:00:00 GMT"
+   "t": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3ZVb013UzJucU5MMjktcmgtMDQ2UDZWemFnZjVLb3J5ZGxkWmxVN2pHOWQ2azJPODZHOXNBZUZ3cEJrVERjZHQ2c1oybl9aRlZpdmpmTmdncU1DWnBNVHBFWGQ4WFV0YXQtU3o2WGh3dlVHREJIQW13T0t3RFVac051V3YzbGhnenRFUVlRWC0?oc=5",
+   "pub": "Sat, 19 Dec 2026 14:00:44 GMT"
   },
   {
-   "t": "Irankrieg: AI kritisiert USA. Soldaten in Hotels gefährden Zivile - SRF",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3hEMWZYekRIZ0tCNUxoNWpMZGZpU0ZTTll4OXJSYWFnYmRpbS1Bd1NsUEhUU2R5M1M2d3FCcExXTEd0QVZzUmF4cC1xRzFMU3piUUxKaVctMDJnZE5vSk90cFlXYW1Ib3puNGNVRWNta21kVWY0V3UzN2hBaGRPS1lFNmc2cUJFbXRnYkNtYThwM3FpVjVjVHZuQ0JqNC1VT29xMHp1a1FGTVdBaU1kSUNDbEJ6eHRNQW84bUU3QkQ?oc=5",
-   "pub": "Sun, 20 Dec 2026 13:02:15 GMT"
-  },
-  {
-   "t": "13-Jährige rennt im Iran in Fußballstadion auf den Platz und wird zur Heldin - Yahoo Nachrichten",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVIzZ19wUFp2cVp0d3NvWFI0MDNCc1ZNQ0ZNOUtMQ3FiQnhyOXJxZWxfTldMS042NFlTY1JGbHJYUVRUZDJmcG1UY3JmUS04Mk9ja2lLUXM2b3Q3WVBITmVCYWl5dERQVDNoTmJoOUl4NHR1UzVJUUlvWWttcjBmMVcyWm94bnlJRDZnRHZGRkNBMXBlYzVXZVhB?oc=5",
-   "pub": "Sun, 20 Dec 2026 17:14:22 GMT"
+   "t": "Nextenco LLC: Caine Wild, Managing Director of Wild Intervention, Recognized by Best CEO Awards in 2026 - FinanzNachrichten.de",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemRGbDdzbFRKTE51STV1Zm5OVjc1S01RMnZVanZwSmRkODB6dUVVaTF2Z1F4UmpYcmh5Z0x4Zm11THRWN0NXd1hSZXRMTU02Z2JGZWFMUXVfQml1MUhFVEVSZjI2WGtXbGxlQldGbG5odkpkYW5VcnlBZmdsNEprVTlNeThLLWlmdy1XUWM5ZjdBcF90ZDFYRlFqcTdQdUJsTzA0R1FfcWVqcHRpSWhrSEJCd0hsVmZNZVBsNlFQU051LWxSNE9ubnd6YXl0Mm9kZm9FaS1EeElaX0lnLTZncGxDQ08waU4zVHF5WUQyeldpRXVrekRkR0plSzE0Uk0?oc=5",
+   "pub": "Sun, 20 Dec 2026 20:26:00 GMT"
   }
  ]
 }
