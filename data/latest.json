@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T06:22:39Z",
+ "collected_at": "2026-12-20T13:22:19Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -49,6 +49,11 @@
  },
  "headlines": [
   {
+   "t": "„Gewalt, Nacktheit und Drogenkonsum“: Iran verbietet GTA 6 - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjZlZFItTktjRDQ3dUZpTkRUYVJJNzRyWGVtQnNmaE5KZjl3RjhwWDFCcTc0WnJSTVBvWEN4b3NPNzRUVExYNW5LLWItOEl1RVlwckl5eWdSS2NndFFVMlhpb1FpUXZ0ZDQxMjlKT253MGtSN0I2dDRGbXdiZzBOZE82Y1FGSC13SXFGRF8xVmw0RXVFREFV?oc=5",
+   "pub": "Sun, 20 Dec 2026 12:28:54 GMT"
+  },
+  {
    "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
    "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
@@ -59,9 +64,24 @@
    "pub": "Fri, 18 Dec 2026 16:26:03 GMT"
   },
   {
+   "t": "Iran: Das gefährlichste Regime der Welt. Ein Panel beim Gemeindetag - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON1JxX2N0QzV0NXdoaUJ2R1liaTZ0MDJKaml0TExqSTJqcWRacS04c0ZoYlotamFBOEdaTWh4LVRvaERLMG13dWZxbWpSU0ZGMTBDeDRWUTBLOXFXWTRQbmNOblF1amJLdEhuV3Jkbm5HcktGRkxOejVISUJTNmMwcGpaZ1hlZw?oc=5",
+   "pub": "Sun, 20 Dec 2026 10:52:00 GMT"
+  },
+  {
+   "t": "Iran verbietet »GTA 6« – wegen »Gewalt, Nacktheit und Drogenkonsum« - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUJyYjVYbFNaOXZoeXBzM3V4VHliNVEydkNPNmFYN3BtLW96X1ZlQ2hqNzIyTThWdFZRNXdFVnViRVNRT3J3Y3RJWGEtYlhzRkJtV25zVV92aHEta2NweXhIQmtSV2Q4ZkRVVmdraDNMWTBVLUU0TUtneldBcFhfOVAwNDJYZG9wQWpnNjhvTkwtdXBNdGJmNHg5RnYxMlZpVW02M0FMbGJBeGxZTVBsZzMzY0M2azUxSnh0OWkwZzV0QjRwZWJ5YlhhZTBlLXNDbFhiYWo3ZnlKaDBPbEE?oc=5",
+   "pub": "Sun, 20 Dec 2026 10:36:00 GMT"
+  },
+  {
    "t": "„In Geiselhaft“: Deutschland verbündet sich mit Partnern gegen Bedrohung durch Russland und Iran - Frankfurter Rundschau",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3cyaXA0TkZTY0xpNUJURkE2OEVRdkRmYlQxNk5Nd2lzTUxoNFRtMGJfSFRVcEZRQVowYWUxVkMtOUZfTkJsWXlUb2JKS1FOX1ZzY1psRHRXNlVzN2E5R3A1TUhfa0xzcjUxaVlpX1NSaExvQUpuLXhYVExSXzlmbEVWQ1NXanZMM3VzQ18yS2RWSHQzWTdZakRNZmpFbHJyOG5RTXB0SQ?oc=5",
    "pub": "Sat, 19 Dec 2026 11:03:08 GMT"
+  },
+  {
+   "t": "Politischer Widerstand im Iran: Der Westen sieht weg - SWR",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUZLc0J4T01tLTdRZU1TeUlnYlotZGZvLWFNN1JIMmgteENRUEplT1A4WV92a2IyWmJaOW9FWVdYb1NwUWhCRk9VNFRkRk5FTXNQRldHU2NtbXdoU1dyemZkRkZDTXRWTjFHTDlBVFFsVDlwUVBpNlROSEdpR2JiOXBlR2ZCdFhsa2t5V3M3X0lORE00Y3gwQWdLQmc2aUdaVGc?oc=5",
+   "pub": "Thu, 17 Dec 2026 14:05:00 GMT"
   },
   {
    "t": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen - n-tv.de",
@@ -69,14 +89,9 @@
    "pub": "Sat, 19 Dec 2026 14:00:44 GMT"
   },
   {
-   "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmxMaGJRT1A1XzFiZElTdnR3TDZFTDRTdXljQWNyZGJWU2FlbTkxQnljalFWY0MxU2hTeHRqUjc0Y0ZYTUNZTWNMZUh0V1NxYjNqUXF3SXJzQk85dzJDRnYyTUJWVXNEdTJEU2ZYc0czZ0V0cU1YV3ZTQ1dJcHgyVnNUWWdpcVFKVFBIX2lWdG1zSWFRdS1Jbjdqd052WXVJVFd4SHlHRFpoQUlKSnlsNg?oc=5",
-   "pub": "Thu, 17 Dec 2026 15:09:00 GMT"
-  },
-  {
-   "t": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORlEyYWh2aUVURUpCUTlBaUJNNHhIVkhuVXplNS01NUxNSWhWX0tWN1hUM3VvaFlIbmFvb2RfV2JyR1V4ZFFUN0xNaktQUDhyQWdtZ3RVcG85NjcwYmIyRjB3cmxSdm1pVFJKYjloOW5vVk9GdkcwejBiSHRQLUtpb2RtWlF1WHlBY1k5T1JYNEc5cDF0QzlKRjAycG5ObDdhSU5fb2lTR1lhTnlxdkhISDZ5QUt0ZXpRSnBNWnNzZ0tnRjZNb1k5VjhEd2V3cEJySHZn?oc=5",
-   "pub": "Thu, 17 Dec 2026 09:31:00 GMT"
+   "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
+   "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
    "t": "Kein Interesse: Reporter und die verzweifelte Lage des Iran - Mena-Watch",
@@ -84,29 +99,14 @@
    "pub": "Sun, 20 Dec 2026 05:00:00 GMT"
   },
   {
-   "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
-   "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "t": "Neue Fed-Strategie: Das unhaltbare Zinsversprechen - WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXRMWTU1Q1JuVUozUkxuRjJIWVJKNUUyeThwSV96OVRidExoRHVSRHFPUmxwRS1YTXhrTFlWMFlRd0xZaXZMdWNJMlZGcWNaQ282SlBRR0FOX1g2b0FrQnVPSE80aF82Y29reHB1VDNqNWp5bXA5NHp6NklwQUpWYThqbW8wSnFXd1VFdm9tOUt2WUdURXlaNG9hUFRIYTRfMVE?oc=5",
-   "pub": "Sat, 19 Dec 2026 10:18:01 GMT"
-  },
-  {
    "t": "Fed Zinsausblick 2027: Was Morgan Stanley, Barclays und andere Häuser prognostizieren - Finanzen.net",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUZBdGFUMkZVbVI3N3g0c01qNUpkcV9yeHR6VzMyLU52WDFVaV93ZnU4RzR4RGNTR0lyMnRhSHhmV1JfMEstcDdGVTVuenc5aC1EcDdVTldVSVkxNTdDY0JmZE1PVzJHWmd0RGxGdml2dXBfaFFlc25oNXlGbDZUUWJmMnNCLUp5dmp4N1JxQS1TbE9EOEZGSklBSmZUVVVORnNHMEVITzdxV2pteHFqU0VIbFdjb0ZnQkktdUR3WGlEWDZ5SVlkV0g4Y0FsSklu?oc=5",
    "pub": "Fri, 18 Dec 2026 13:14:00 GMT"
   },
   {
-   "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGFZbEk0ZEt5UEpxYTdKb2hCU0hhcjdjeklZbUZhUXhqWERwNW82WV9tbWtQTDRqb2V6OU5FS3MwaHhLeWgtcVhuMHJYWGxiMFRXeDNwZ19CeGlhdDh5STExRnE0cW1KaWpqU3JncmQ2c0lyVEppZHN3YlduT0txYUoydE5SaFhDRndZTEpmUGtSUVFXUmtGUEZvRUhZdDlJdVd5U2ZkazVxTVhzamFxLWdkcjY2bW8?oc=5",
-   "pub": "Wed, 09 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "t": "Donald Trump liebäugelt mit einem Schlag gegen Kuba – so gefährlich wäre ein Angriff - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS0JyZE1jUW5meG14a0E3V3hJdkxLVElBZXAxdi1xTXZCeWljQ1hOVTR3cldNLTFfLThEc0pQN0dEZ1BRdTdYWVZKZ1dlcG1heUFhNU5XSzluVlFzYlNka3dNb2M4NkVGZTVKdEI4NXZEWXBzc0l2ZUVmaDVla0hTU0FLYzhrdC1PZkdwZVFzUmdXeGdVeHJyU2JWaVVLaVkyWlBlVmdqMG4tclM4RWppNVlGTlFKeVg1UUltZkg3emloRWRtOUJEcW5pM3RYN0VIUVR2TlB4cTNzLVNVUEczNkR2TjAtYkNNOFh3?oc=5",
-   "pub": "Sat, 19 Dec 2026 20:29:00 GMT"
+   "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmxMaGJRT1A1XzFiZElTdnR3TDZFTDRTdXljQWNyZGJWU2FlbTkxQnljalFWY0MxU2hTeHRqUjc0Y0ZYTUNZTWNMZUh0V1NxYjNqUXF3SXJzQk85dzJDRnYyTUJWVXNEdTJEU2ZYc0czZ0V0cU1YV3ZTQ1dJcHgyVnNUWWdpcVFKVFBIX2lWdG1zSWFRdS1Jbjdqd052WXVJVFd4SHlHRFpoQUlKSnlsNg?oc=5",
+   "pub": "Thu, 17 Dec 2026 15:09:00 GMT"
   }
  ]
 }
