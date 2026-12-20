@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T00:59:31Z",
+ "collected_at": "2026-12-20T06:22:39Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -49,11 +49,6 @@
  },
  "headlines": [
   {
-   "t": "„In Geiselhaft“: Deutschland verbündet sich mit Partnern gegen Bedrohung durch Russland und Iran - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3cyaXA0TkZTY0xpNUJURkE2OEVRdkRmYlQxNk5Nd2lzTUxoNFRtMGJfSFRVcEZRQVowYWUxVkMtOUZfTkJsWXlUb2JKS1FOX1ZzY1psRHRXNlVzN2E5R3A1TUhfa0xzcjUxaVlpX1NSaExvQUpuLXhYVExSXzlmbEVWQ1NXanZMM3VzQ18yS2RWSHQzWTdZakRNZmpFbHJyOG5RTXB0SQ?oc=5",
-   "pub": "Sat, 19 Dec 2026 11:03:08 GMT"
-  },
-  {
    "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
    "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
@@ -62,6 +57,11 @@
    "t": "Iran-Krieg: Außenminister drängen auf baldige Deeskalation - ZDFheute",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWE81SExKVTlJNlJxTTMtamtYNWp4dUd1aGxuWmpYWkpSYl9EY0Zoa0QzYnRtMnlFbTJYU21TYUdGQTNOZWlpa3VXQTRaN3FjNlNhS3lNdE11elFvM09DOXJJS0d4ajNnUVFxZFg5a0ozOE1FS1JLWXVEUnY3cEtYYzJ5QmhJRk54WE9fMy14VjMtd0k?oc=5",
    "pub": "Fri, 18 Dec 2026 16:26:03 GMT"
+  },
+  {
+   "t": "„In Geiselhaft“: Deutschland verbündet sich mit Partnern gegen Bedrohung durch Russland und Iran - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3cyaXA0TkZTY0xpNUJURkE2OEVRdkRmYlQxNk5Nd2lzTUxoNFRtMGJfSFRVcEZRQVowYWUxVkMtOUZfTkJsWXlUb2JKS1FOX1ZzY1psRHRXNlVzN2E5R3A1TUhfa0xzcjUxaVlpX1NSaExvQUpuLXhYVExSXzlmbEVWQ1NXanZMM3VzQ18yS2RWSHQzWTdZakRNZmpFbHJyOG5RTXB0SQ?oc=5",
+   "pub": "Sat, 19 Dec 2026 11:03:08 GMT"
   },
   {
    "t": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen - n-tv.de",
@@ -79,19 +79,24 @@
    "pub": "Thu, 17 Dec 2026 09:31:00 GMT"
   },
   {
+   "t": "Kein Interesse: Reporter und die verzweifelte Lage des Iran - Mena-Watch",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwX0lBSjhzQ183dFloM09yX1JpX09mUTc5SFJOYUZhcmJGWGxCYzN3cno5dmFWYVlweU54MHRieVJQbHJBQXEzRG9UdzhKd3QyNlprTWJ0TVNWTS1DY1QxbUFiNjl1cUZMNTdTcUlVVkdlWGY0ZVphSVRPaEdyLXc?oc=5",
+   "pub": "Sun, 20 Dec 2026 05:00:00 GMT"
+  },
+  {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
    "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
+   "t": "Neue Fed-Strategie: Das unhaltbare Zinsversprechen - WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXRMWTU1Q1JuVUozUkxuRjJIWVJKNUUyeThwSV96OVRidExoRHVSRHFPUmxwRS1YTXhrTFlWMFlRd0xZaXZMdWNJMlZGcWNaQ282SlBRR0FOX1g2b0FrQnVPSE80aF82Y29reHB1VDNqNWp5bXA5NHp6NklwQUpWYThqbW8wSnFXd1VFdm9tOUt2WUdURXlaNG9hUFRIYTRfMVE?oc=5",
+   "pub": "Sat, 19 Dec 2026 10:18:01 GMT"
+  },
+  {
    "t": "Fed Zinsausblick 2027: Was Morgan Stanley, Barclays und andere Häuser prognostizieren - Finanzen.net",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUZBdGFUMkZVbVI3N3g0c01qNUpkcV9yeHR6VzMyLU52WDFVaV93ZnU4RzR4RGNTR0lyMnRhSHhmV1JfMEstcDdGVTVuenc5aC1EcDdVTldVSVkxNTdDY0JmZE1PVzJHWmd0RGxGdml2dXBfaFFlc25oNXlGbDZUUWJmMnNCLUp5dmp4N1JxQS1TbE9EOEZGSklBSmZUVVVORnNHMEVITzdxV2pteHFqU0VIbFdjb0ZnQkktdUR3WGlEWDZ5SVlkV0g4Y0FsSklu?oc=5",
    "pub": "Fri, 18 Dec 2026 13:14:00 GMT"
-  },
-  {
-   "t": "Iran: Die Frau ohne Schleier - DiePresse.com",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fc1VVaHVBVHYtSXFpdktuZVRHYzc0cE9PZnpKN1JXdjFITXoza0xFaUdsY2VtallBYURZejdBcXAtRVg2WnB1bWhEOVRheXVJYkMybnRBZUoxTlRtLXBRR3VYLVRUUkZLWXMwMXdEYw?oc=5",
-   "pub": "Sat, 19 Dec 2026 18:09:18 GMT"
   },
   {
    "t": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
@@ -102,11 +107,6 @@
    "t": "Donald Trump liebäugelt mit einem Schlag gegen Kuba – so gefährlich wäre ein Angriff - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS0JyZE1jUW5meG14a0E3V3hJdkxLVElBZXAxdi1xTXZCeWljQ1hOVTR3cldNLTFfLThEc0pQN0dEZ1BRdTdYWVZKZ1dlcG1heUFhNU5XSzluVlFzYlNka3dNb2M4NkVGZTVKdEI4NXZEWXBzc0l2ZUVmaDVla0hTU0FLYzhrdC1PZkdwZVFzUmdXeGdVeHJyU2JWaVVLaVkyWlBlVmdqMG4tclM4RWppNVlGTlFKeVg1UUltZkg3emloRWRtOUJEcW5pM3RYN0VIUVR2TlB4cTNzLVNVUEczNkR2TjAtYkNNOFh3?oc=5",
    "pub": "Sat, 19 Dec 2026 20:29:00 GMT"
-  },
-  {
-   "t": "Eskalation am Golf: Iran weitet Angriffe auf Schiffe aus – und hält Tür für Verhandlungen offen - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZU1UbzF4RUw3NlNDakZLOUVrQ1pXTEU4U1dvQWlkUktrcVQtOU9uVHZ3SVBjektrbUU2RmxjZWpCcFk0VWQtLTJBNUFDYTRydldmbmZMbkdGcHQzdmNhOUVKRXpjaXdFbHN0YkxMSnFmODFKQVFwV0VqbThlRzlPbDQ2M2tTbjFYV0QwSXRiTE5MNVQwZlhKNmVlVTZvbnJSaEJFbjZR?oc=5",
-   "pub": "Thu, 17 Dec 2026 09:13:38 GMT"
   }
  ]
 }
