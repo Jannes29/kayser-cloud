@@ -1,62 +1,67 @@
 {
- "collected_at": "2026-12-20T22:25:51Z",
+ "collected_at": "2026-12-21T02:08:49Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8673,
-   "chg1d_pct": 0.06
+   "price": 0.8672,
+   "chg1d_pct": 0.05
   },
   "USDJPY": {
-   "price": 161.682,
+   "price": 161.686,
    "chg1d_pct": 0.12
   },
   "GBPCAD": {
-   "price": 1.8409,
-   "chg1d_pct": -0.31
+   "price": 1.8415,
+   "chg1d_pct": -0.28
   },
   "AUDJPY": {
-   "price": 104.355,
-   "chg1d_pct": 0.25
+   "price": 104.703,
+   "chg1d_pct": 0.59
   },
   "EURUSD": {
-   "price": 1.0677,
-   "chg1d_pct": -0.5
+   "price": 1.0691,
+   "chg1d_pct": -0.37
   },
   "GBPCHF": {
-   "price": 1.1087,
-   "chg1d_pct": 0.0
+   "price": 1.1088,
+   "chg1d_pct": 0.01
   },
   "WTI": {
-   "price": 80.69,
-   "chg1d_pct": -1.01
+   "price": 81.27,
+   "chg1d_pct": 0.02
   },
   "BRENT": {
-   "price": 87.8,
-   "chg1d_pct": -2.07
+   "price": 88.33,
+   "chg1d_pct": -1.88
   },
   "GOLD": {
-   "price": 3677.9,
-   "chg1d_pct": -1.52
+   "price": 3688.1,
+   "chg1d_pct": 0.28
   },
   "SPX_FUT": {
-   "price": 7372.0,
-   "chg1d_pct": 2.44
+   "price": 7360.5,
+   "chg1d_pct": 2.02
   },
   "NAS_FUT": {
-   "price": 28118.25,
-   "chg1d_pct": 2.67
+   "price": 28059.5,
+   "chg1d_pct": 2.52
   }
  },
  "headlines": [
   {
-   "t": "„Gewalt, Nacktheit und Drogenkonsum“: Iran verbietet GTA 6 - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjZlZFItTktjRDQ3dUZpTkRUYVJJNzRyWGVtQnNmaE5KZjl3RjhwWDFCcTc0WnJSTVBvWEN4b3NPNzRUVExYNW5LLWItOEl1RVlwckl5eWdSS2NndFFVMlhpb1FpUXZ0ZDQxMjlKT253MGtSN0I2dDRGbXdiZzBOZE82Y1FGSC13SXFGRF8xVmw0RXVFREFV?oc=5",
-   "pub": "Sun, 20 Dec 2026 16:56:32 GMT"
+   "t": "Engpässe bei der Energieversorgung: Iran schließt erneut für einen Tag alle Behörden und Schulen - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZQblJzTTAwQTFqOExXQUUtelFrYTZicldQLWNVSElwOHpyREsyX3EzYk80ekh2bElVN1pkLTVJVXhNbUlwSTV5VThKQ3BiWERGUU80RUlqWjJNUkJDajFxVEtCX3Zrc25jeGpkTHJlN3daMGF1ajJuTU42S2lVeE9EZ0lxeHo2UVRXZEl0Z3AzTnZSU2d4dENDS2E1QzN3TmxYZzhTQ3hReXhSdDEwQmFIWnlLSklfMnZtbUhoVWlHTjFWNU1lUlZKX3ljR2w2REd4RUZnR19tTldpd1Vv?oc=5",
+   "pub": "Sun, 20 Dec 2026 23:51:00 GMT"
   },
   {
    "t": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2F0emFrNmtOTlNlZ2NWN2NXMWxjamZ0MndqN0owWWpGUUMtOHZ2RzRjbDdmY1RCVGhqRENyOU9EQ1IzRFZXTDB0alhEMG1ndnJhNEpJdWZtTnYtYUdHOWtRUlVVUW1MdTF3Yjk4NVRyOHIxdmREUXpLTHkwdXo2RC1OVE1PMGNLX0xvNDM0eUd2U1EtaXdqR1UxOU5fN1k?oc=5",
    "pub": "Sun, 20 Dec 2026 22:19:18 GMT"
+  },
+  {
+   "t": "„Gewalt, Nacktheit und Drogenkonsum“: Iran verbietet GTA 6 - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHpGcXJVUGhTZ1Vka3VjRm9McW1weTBYYUZncy11UWVfVWx5b1hZWDVObERzbTI1dGJUS1JYbWtTekF3dUpyTy1Ta1pwMndDWU56X3Y0dDZMWG1XUXFscl9CdnRtRjY3czY4SG91cWd6ZGF3VnlGdlFXMmVnal9qNTdKOUV3a3dJZjJqZGRhb2RVQmxOMDJv?oc=5",
+   "pub": "Sun, 20 Dec 2026 20:32:32 GMT"
   },
   {
    "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
@@ -69,9 +74,9 @@
    "pub": "Fri, 18 Dec 2026 16:26:03 GMT"
   },
   {
-   "t": "Iranischer Technologie-Experte bei Explosion nahe Teheran getötet - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0prSE1NTTFfbFE3akQzX1hUcjdNc0ZoNnExa0dFZndrNVRaWDZFWEQ0QUtFWWpWaURqVGVBcXdNZk1KUm5IS2oyZ2JtRk5ENWJLZW9ReXNNYzZpWi1oT29DbWd2LUREcWhmT2M2ay1ydGNSOEhreWQ1N0RkaVFBNXJqM0ZDMWgzdl92ZC1nSUxxUmxKdEUzM202QVB5M29DZlNZTWlHSXY2TEc5WkE3Mg?oc=5",
-   "pub": "Sun, 20 Dec 2026 16:14:00 GMT"
+   "t": "Brennstoffkrise im Iran: Gasmangel: Teheran schickt Behörden und Schulen in Zwangspause - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0ZrUVdtZ3hFcDVDd1NBV3pBQ2NkMmlLa0NrTFpDT2dMU2NOVDlSa2xPYW5Rd1htbmhhYkoydGRCampvemFNTzFaR1ljWG1Db1UzazRhdDlMeGN4emctVktMVF9nM2RoQmt3bldUOFZic3diamUtcm9qNy1SakZJSHYzSHlSMzFFM2llQ2VGbWY0bVJ5bUlLMXh0ZEQtUnBRWHlURzdrcm53UQ?oc=5",
+   "pub": "Sun, 20 Dec 2026 23:11:50 GMT"
   },
   {
    "t": "13-Jährige stürmt ohne Kopftuch aufs Feld – und wird zur Heldin - T-Online",
@@ -79,9 +84,9 @@
    "pub": "Sun, 20 Dec 2026 18:34:09 GMT"
   },
   {
-   "t": "Iran verbietet »GTA 6« – wegen »Gewalt, Nacktheit und Drogenkonsum« - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUJyYjVYbFNaOXZoeXBzM3V4VHliNVEydkNPNmFYN3BtLW96X1ZlQ2hqNzIyTThWdFZRNXdFVnViRVNRT3J3Y3RJWGEtYlhzRkJtV25zVV92aHEta2NweXhIQmtSV2Q4ZkRVVmdraDNMWTBVLUU0TUtneldBcFhfOVAwNDJYZG9wQWpnNjhvTkwtdXBNdGJmNHg5RnYxMlZpVW02M0FMbGJBeGxZTVBsZzMzY0M2azUxSnh0OWkwZzV0QjRwZWJ5YlhhZTBlLXNDbFhiYWo3ZnlKaDBPbEE?oc=5",
-   "pub": "Sun, 20 Dec 2026 10:36:00 GMT"
+   "t": "Iranischer Technologie-Experte bei Explosion nahe Teheran getötet - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0prSE1NTTFfbFE3akQzX1hUcjdNc0ZoNnExa0dFZndrNVRaWDZFWEQ0QUtFWWpWaURqVGVBcXdNZk1KUm5IS2oyZ2JtRk5ENWJLZW9ReXNNYzZpWi1oT29DbWd2LUREcWhmT2M2ay1ydGNSOEhreWQ1N0RkaVFBNXJqM0ZDMWgzdl92ZC1nSUxxUmxKdEUzM202QVB5M29DZlNZTWlHSXY2TEc5WkE3Mg?oc=5",
+   "pub": "Sun, 20 Dec 2026 16:14:00 GMT"
   },
   {
    "t": "„In Geiselhaft“: Deutschland verbündet sich mit Partnern gegen Bedrohung durch Russland und Iran - Frankfurter Rundschau",
@@ -89,24 +94,19 @@
    "pub": "Sat, 19 Dec 2026 11:03:08 GMT"
   },
   {
-   "t": "Politischer Widerstand im Iran: Der Westen sieht weg - SWR",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUZLc0J4T01tLTdRZU1TeUlnYlotZGZvLWFNN1JIMmgteENRUEplT1A4WV92a2IyWmJaOW9FWVdYb1NwUWhCRk9VNFRkRk5FTXNQRldHU2NtbXdoU1dyemZkRkZDTXRWTjFHTDlBVFFsVDlwUVBpNlROSEdpR2JiOXBlR2ZCdFhsa2t5V3M3X0lORE00Y3gwQWdLQmc2aUdaVGc?oc=5",
-   "pub": "Thu, 17 Dec 2026 14:05:00 GMT"
-  },
-  {
    "t": "E10 für 1,75 Euro trotz Iran-Krieg: Warum ist Tanken plötzlich wieder günstiger? - MDR.de",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkRiRVMzdWhmdDcxaVk5NDFwRGNqVVZGSVB2OUZmaW1vQVEzMzNDUHM1UFlremt1QzhmS09VVkdqOG9PMXh4bm5MaGdRLXd1a1EwdVhlVUdrNjlaS2wxNm5KZmpVVVo1X3JPb0YxZTVHeEtTMVpScFBWSVdmYUYxR0dLZ1BTcTM0cWJKTS1vcXllWVp5TEoySHhQNW9FQlYyLW9xQS1PRl9nR05wOVh2YTJzR0g?oc=5",
    "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
-   "t": "Verbündete nicht konsultiert: US-Demokraten wollen Iran-Krieg untersuchen - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3ZVb013UzJucU5MMjktcmgtMDQ2UDZWemFnZjVLb3J5ZGxkWmxVN2pHOWQ2azJPODZHOXNBZUZ3cEJrVERjZHQ2c1oybl9aRlZpdmpmTmdncU1DWnBNVHBFWGQ4WFV0YXQtU3o2WGh3dlVHREJIQW13T0t3RFVac051V3YzbGhnenRFUVlRWC0?oc=5",
-   "pub": "Sat, 19 Dec 2026 14:00:44 GMT"
+   "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmxMaGJRT1A1XzFiZElTdnR3TDZFTDRTdXljQWNyZGJWU2FlbTkxQnljalFWY0MxU2hTeHRqUjc0Y0ZYTUNZTWNMZUh0V1NxYjNqUXF3SXJzQk85dzJDRnYyTUJWVXNEdTJEU2ZYc0czZ0V0cU1YV3ZTQ1dJcHgyVnNUWWdpcVFKVFBIX2lWdG1zSWFRdS1Jbjdqd052WXVJVFd4SHlHRFpoQUlKSnlsNg?oc=5",
+   "pub": "Thu, 17 Dec 2026 15:09:00 GMT"
   },
   {
-   "t": "Nextenco LLC: Caine Wild, Managing Director of Wild Intervention, Recognized by Best CEO Awards in 2026 - FinanzNachrichten.de",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemRGbDdzbFRKTE51STV1Zm5OVjc1S01RMnZVanZwSmRkODB6dUVVaTF2Z1F4UmpYcmh5Z0x4Zm11THRWN0NXd1hSZXRMTU02Z2JGZWFMUXVfQml1MUhFVEVSZjI2WGtXbGxlQldGbG5odkpkYW5VcnlBZmdsNEprVTlNeThLLWlmdy1XUWM5ZjdBcF90ZDFYRlFqcTdQdUJsTzA0R1FfcWVqcHRpSWhrSEJCd0hsVmZNZVBsNlFQU051LWxSNE9ubnd6YXl0Mm9kZm9FaS1EeElaX0lnLTZncGxDQ08waU4zVHF5WUQyeldpRXVrekRkR0plSzE0Uk0?oc=5",
-   "pub": "Sun, 20 Dec 2026 20:26:00 GMT"
+   "t": "Iran verbietet »GTA 6« – wegen »Gewalt, Nacktheit und Drogenkonsum« - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUJyYjVYbFNaOXZoeXBzM3V4VHliNVEydkNPNmFYN3BtLW96X1ZlQ2hqNzIyTThWdFZRNXdFVnViRVNRT3J3Y3RJWGEtYlhzRkJtV25zVV92aHEta2NweXhIQmtSV2Q4ZkRVVmdraDNMWTBVLUU0TUtneldBcFhfOVAwNDJYZG9wQWpnNjhvTkwtdXBNdGJmNHg5RnYxMlZpVW02M0FMbGJBeGxZTVBsZzMzY0M2azUxSnh0OWkwZzV0QjRwZWJ5YlhhZTBlLXNDbFhiYWo3ZnlKaDBPbEE?oc=5",
+   "pub": "Sun, 20 Dec 2026 10:36:00 GMT"
   }
  ]
 }
