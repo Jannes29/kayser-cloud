@@ -1,82 +1,67 @@
 {
- "collected_at": "2026-12-21T08:57:41Z",
+ "collected_at": "2026-12-21T18:59:56Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8682,
-   "chg1d_pct": 0.16
+   "price": 0.8662,
+   "chg1d_pct": -0.07
   },
   "USDJPY": {
-   "price": 161.522,
-   "chg1d_pct": 0.02
+   "price": 161.653,
+   "chg1d_pct": 0.1
   },
   "GBPCAD": {
-   "price": 1.8411,
-   "chg1d_pct": -0.3
+   "price": 1.8372,
+   "chg1d_pct": -0.51
   },
   "AUDJPY": {
-   "price": 104.691,
-   "chg1d_pct": 0.58
+   "price": 104.889,
+   "chg1d_pct": 0.77
   },
   "EURUSD": {
-   "price": 1.0691,
-   "chg1d_pct": -0.37
+   "price": 1.0702,
+   "chg1d_pct": -0.27
   },
   "GBPCHF": {
-   "price": 1.1087,
-   "chg1d_pct": 0.0
+   "price": 1.1066,
+   "chg1d_pct": -0.19
   },
   "WTI": {
-   "price": 80.38,
-   "chg1d_pct": -1.07
+   "price": 81.45,
+   "chg1d_pct": 0.25
   },
   "BRENT": {
-   "price": 87.39,
-   "chg1d_pct": -2.92
+   "price": 88.34,
+   "chg1d_pct": -1.87
   },
   "GOLD": {
-   "price": 3658.9,
-   "chg1d_pct": -0.52
+   "price": 3639.7,
+   "chg1d_pct": -1.04
   },
   "SPX_FUT": {
-   "price": 7398.5,
-   "chg1d_pct": 2.54
+   "price": 7408.0,
+   "chg1d_pct": 2.67
   },
   "NAS_FUT": {
-   "price": 28295.5,
-   "chg1d_pct": 3.38
+   "price": 28119.5,
+   "chg1d_pct": 2.74
   }
  },
  "headlines": [
   {
-   "t": "Engpässe bei der Energieversorgung: Iran schließt erneut für einen Tag alle Behörden und Schulen - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZQblJzTTAwQTFqOExXQUUtelFrYTZicldQLWNVSElwOHpyREsyX3EzYk80ekh2bElVN1pkLTVJVXhNbUlwSTV5VThKQ3BiWERGUU80RUlqWjJNUkJDajFxVEtCX3Zrc25jeGpkTHJlN3daMGF1ajJuTU42S2lVeE9EZ0lxeHo2UVRXZEl0Z3AzTnZSU2d4dENDS2E1QzN3TmxYZzhTQ3hReXhSdDEwQmFIWnlLSklfMnZtbUhoVWlHTjFWNU1lUlZKX3ljR2w2REd4RUZnR19tTldpd1Vv?oc=5",
-   "pub": "Sun, 20 Dec 2026 23:51:00 GMT"
+   "t": "Arefeh Azimi - Iran: 13-Jährige stürmt ohne Kopftuch auf Fußballplatz - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR0dzQXhTdG1oenRnLTdBMFFpdTR2NW50MVlzeVZXaDFyalhnTC0xOWVUUDM0amQ0WE9ZR0F6Ujk3UkhLRGZIWllXdnI1X3Z5UkI5UzlTazhSMm92WHFYTy1jT1hjcmxvR0VIYWduaXJid2h5S2FaZlpLOUhfcG16RFR6T0pPZ2FBSGRyeTI2Vi1tMXVQSVBLemxNdjM?oc=5",
+   "pub": "Mon, 21 Dec 2026 15:05:08 GMT"
   },
   {
-   "t": "„Gewalt, Nacktheit und Drogenkonsum“: Iran verbietet GTA 6 - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHpGcXJVUGhTZ1Vka3VjRm9McW1weTBYYUZncy11UWVfVWx5b1hZWDVObERzbTI1dGJUS1JYbWtTekF3dUpyTy1Ta1pwMndDWU56X3Y0dDZMWG1XUXFscl9CdnRtRjY3czY4SG91cWd6ZGF3VnlGdlFXMmVnal9qNTdKOUV3a3dJZjJqZGRhb2RVQmxOMDJv?oc=5",
-   "pub": "Mon, 21 Dec 2026 06:42:46 GMT"
+   "t": "Explosion nahe Teheran: Ein Attentat in Iran gibt Rätsel auf - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblFZcEJ1Tm02YWJ1cmd6b0ExX0xQNVVhZHRXMF83WlVZQjhRY1h5VUpqS3F1VnVNbXJ3RGxqSW9OS2lXVHRocHE4SVlCZnctNUliUGFGSDJfNUg1QTZvY0NUZVNrS3VnaGlJQklmMGNHcXZsSjB0Tm10QXNtdGdoUFBmV0ViNFZJSk5JZUkxVWtJNDZsd0ZMZXBuR3VfaDNrX01tNnNaZl9sZm5JS2hOTGlyaEdycHpoNmRfdlZjWFB4UQ?oc=5",
+   "pub": "Mon, 21 Dec 2026 10:25:38 GMT"
   },
   {
-   "t": "Brennstoffkrise im Iran: Gasmangel: Teheran schickt Behörden und Schulen in Zwangspause - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0ZrUVdtZ3hFcDVDd1NBV3pBQ2NkMmlLa0NrTFpDT2dMU2NOVDlSa2xPYW5Rd1htbmhhYkoydGRCampvemFNTzFaR1ljWG1Db1UzazRhdDlMeGN4emctVktMVF9nM2RoQmt3bldUOFZic3diamUtcm9qNy1SakZJSHYzSHlSMzFFM2llQ2VGbWY0bVJ5bUlLMXh0ZEQtUnBRWHlURzdrcm53UQ?oc=5",
-   "pub": "Sun, 20 Dec 2026 23:11:50 GMT"
-  },
-  {
-   "t": "Energieversorgung im Iran: Iran schließt Behörden und Schulen wegen Stromknappheit für einen Tag - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2F0emFrNmtOTlNlZ2NWN2NXMWxjamZ0MndqN0owWWpGUUMtOHZ2RzRjbDdmY1RCVGhqRENyOU9EQ1IzRFZXTDB0alhEMG1ndnJhNEpJdWZtTnYtYUdHOWtRUlVVUW1MdTF3Yjk4NVRyOHIxdmREUXpLTHkwdXo2RC1OVE1PMGNLX0xvNDM0eUd2U1EtaXdqR1UxOU5fN1k?oc=5",
-   "pub": "Sun, 20 Dec 2026 22:19:18 GMT"
-  },
-  {
-   "t": "Zinspläne der Fed für 2027: Warum die US-Anleihemärkte vor einem geldpolitischen Fehler warnen - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUVaNVZoUlZVS0dFalhKUEZGUnFKc1NxN3ZzZDJSNTdMLWlNRnFscTFCcWtSd3AwQkc0Z3ZTTF9DLW1SbXhVaFZLaFdfQkFSd3pldDRCT1hYSTl3QkRkU1cwLVFZYjJ5VmpKeUg5RGgyeXU4SUVKMDQxYjJRVE9pRlhOMEFkWXEwM2xLcDVtODB6alV1VFAtV1VGTDRxbmZDb0lybm9MTVpLLXM?oc=5",
-   "pub": "Mon, 21 Dec 2026 07:30:56 GMT"
-  },
-  {
-   "t": "Iran-Krieg: Außenminister drängen auf baldige Deeskalation - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWE81SExKVTlJNlJxTTMtamtYNWp4dUd1aGxuWmpYWkpSYl9EY0Zoa0QzYnRtMnlFbTJYU21TYUdGQTNOZWlpa3VXQTRaN3FjNlNhS3lNdE11elFvM09DOXJJS0d4ajNnUVFxZFg5a0ozOE1FS1JLWXVEUnY3cEtYYzJ5QmhJRk54WE9fMy14VjMtd0k?oc=5",
-   "pub": "Fri, 18 Dec 2026 16:26:03 GMT"
+   "t": "Iran hat Gas ohne Ende – und friert trotzdem: Warum dem Land mitten im Winter der Brennstoff ausgeht - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeTRpY0h3LWh1NEswam15dWxRQVVoZG9sLUNCYl96dlE4dWxIT0R3aEl0OUNsSzM0RTVtSXJMdjhnQVRCY2tNekFEMXpjd0tqSHJlTC1QQ0JtdlJZVkRyaUZfZnQ3TUVudm0zWnRYd0VfNkxjT3FtSk9WTmNSRTRDWDc3NU9TeUc4aXJsazl6bWpYeGI3cURLRXFUS2pka3c?oc=5",
+   "pub": "Mon, 21 Dec 2026 08:30:46 GMT"
   },
   {
    "t": "Energie-Knappheit: Iran schließt Schulen und Behörden - T-Online",
@@ -84,29 +69,44 @@
    "pub": "Mon, 21 Dec 2026 07:20:25 GMT"
   },
   {
+   "t": "Ihr Platzsturm begeistert Millionen: 13-Jährige wird im Iran zur Heldin! - BILD",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTThHUUYwUG9JNjUzbWl3ZFM1TlowU01FUEhSeGRTd2RETG12elBPdExnUU1VeUlCV2c0aGRPR0lKQk9EWUZUUnJBcFRsMWVEeGtzUVRsbE9oNWFiRENDUWpIakN4cTNVWFlpZFRhLXJENEhOR0c3V3NvMlRCelJ4OFdGeUtYaXNDOE5zcHFDRm9TMzM3RVpxZ25ob3V6MmpFUjdLWVotMllja3JnLUVtNnJIcXdNcnV2UHE4SXA3NmhMQ1E1LUI2dDFyaw?oc=5",
+   "pub": "Mon, 21 Dec 2026 13:21:56 GMT"
+  },
+  {
+   "t": "13-Jährige stürmt im Iran ohne Kopftuch aufs Spielfeld – und wird zur Heldin - WEB.DE",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1k0Z0Q1MjM3cEpoa0VmUGxhbHdKNmpwcDRHOGE2V1BUREVzaWx6Ri1jNE1Yb3FfRjZXV3lWdnQ5QThybnYxelFWcUVoaVRLUnMzS1l1cUVUUHh4NjIxNjhmdDhWd0RCclotSFJVay1KOWx3czVhb04wRE00LUVycnVEbXpfeXdVMFA1Vm1KRXpyeHVwbnNBQTlrUjE5bTc5ZTNlOE1yT3RFZ3ZMdEJkeENtSU45aHdW?oc=5",
+   "pub": "Mon, 21 Dec 2026 08:22:12 GMT"
+  },
+  {
+   "t": "\"Fasst mich nicht an\": 13-Jährige stürmt Fußballspiel im Iran - und wird zur Heldin - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXgwZ3IzUDk5NDJQcEhfUzZic3lrQUdmMWhEeklIN1pMQ3d2aWNoNlJ3TXlQb1VtaFVnbm9oelVTeEx1d01MeURwVVpjd2N5S1FnWDVjNk1xWVhicUhON0dndjljMEpfX1pmTzU2NFdVOVgxLXpJNnhqTVVrNmpYMjBpdGhDNHU3RXg4QTRmNlhXcEhiLW1jVnBkR2NJWldVN0hkNElxYzd4Z1FGSEV4QU5B?oc=5",
+   "pub": "Mon, 21 Dec 2026 06:05:00 GMT"
+  },
+  {
+   "t": "Engpässe bei der Energieversorgung: Iran schließt erneut für einen Tag alle Behörden und Schulen - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONlpZRUMzSTdDWUJZemZFM0w3NHhlU1VYdXlPS2UtOVNVUGFvOFlUN1lDMEY2d0VRLUh3YXpUSXhXU0VyTVpLSzF3UG16OUNNRWhUWUFZZDNSbDNselNTUV8zV0Zub0E4WHBfdElqM3hTNnJUdC0tb2ZiWlVVQVR1RDl6NE0wWlhtWDlyTVdYTWR3b0hnOVNSdmUybWRrMmxIbVpfcllJbDl4SjVzQkE5R1hlWDBEVmxtRWpsVlQ1SzI2dHA0MmZBaTIwRTBSbzJyWGZseGdISjRFZXdad2ZUUkMtTm9pcWMzVnhDQW14TmtRUDhhRU5SQQ?oc=5",
+   "pub": "Sun, 20 Dec 2026 23:51:00 GMT"
+  },
+  {
    "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
    "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
   },
   {
-   "t": "Jahresendrally: Die Börsen hoffen auf den Weihnachtsmann – die Fed steht im Weg | News | Aktuell - investrends.ch",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWo2QlA1UVBfZkZDbG4wcGUzU1Q4LTBIdkZhdDFnYjdKYzhoa09xSUo2amsxZW9WWnlPNy02eURIcU12Rm9DVVIzdzN6TWQta0cwZ3R6SjczSm92S19jZlZwVF9zTjE1MTRzYU5aTWllMXhmYURMZHNUbFh4S3NfbEJCVUlmWWFkMkJIcURzX2JPTlVNNFJNV1VGWEdXRThjZHpaclVMbmNrY0Z1d05Nb29oM1U?oc=5",
-   "pub": "Mon, 21 Dec 2026 07:00:00 GMT"
+   "t": "Iran-Krieg: Iran meldet Wirtschaftseinbruch im ersten Halbjahr - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVloRUJZWWx3dDZpSG5tTFpvbkRZTTFaVDdhZlNPZ2JyNEpVbm1HY3M5WTlvT3d1TXB2R05lTnIyN0ZXVTR1V3BHUjdJeElSTVVBSnJrSGhGUXlnWTZUaktMYjdGUFQtZVB4MFo1VHNGS04tVUo1TXV4azZLa0Eya1VUclNBTm15WWMxZ0F1VQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 08:20:23 GMT"
   },
   {
-   "t": "13-Jährige stürmt im Iran ohne Kopftuch aufs Spielfeld – und wird zur Heldin - WEB.DE",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFVTc3ZsM3VLSVNrM3owQWFXUENUWmFWOTFpNGZ2SXhGeDRIbEIwdWFaZ2s3MTlWTWtFTEljMnZONF90bnhfX3RucWpiSkttSmh6OFdNUHVMZldXeEJoMVZOaVAzUHJqYjZwSWZGSWdBUUYzUGNRWV8zbUNRTVhFMWhKVnVFcjhBa1pERmpQN2JwZGlwTDNPTkxyeUNyVGQxYWZXUC15UXZCQmxCOW80cnR3?oc=5",
-   "pub": "Mon, 21 Dec 2026 07:47:45 GMT"
+   "t": "Iranischer Technologie-Experte bei Explosion nahe Teheran getötet - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0prSE1NTTFfbFE3akQzX1hUcjdNc0ZoNnExa0dFZndrNVRaWDZFWEQ0QUtFWWpWaURqVGVBcXdNZk1KUm5IS2oyZ2JtRk5ENWJLZW9ReXNNYzZpWi1oT29DbWd2LUREcWhmT2M2ay1ydGNSOEhreWQ1N0RkaVFBNXJqM0ZDMWgzdl92ZC1nSUxxUmxKdEUzM202QVB5M29DZlNZTWlHSXY2TEc5WkE3Mg?oc=5",
+   "pub": "Sun, 20 Dec 2026 16:14:00 GMT"
   },
   {
-   "t": "Senator will Trump wegen des Iran-Krieges zur Verantwortung ziehen - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmxMaGJRT1A1XzFiZElTdnR3TDZFTDRTdXljQWNyZGJWU2FlbTkxQnljalFWY0MxU2hTeHRqUjc0Y0ZYTUNZTWNMZUh0V1NxYjNqUXF3SXJzQk85dzJDRnYyTUJWVXNEdTJEU2ZYc0czZ0V0cU1YV3ZTQ1dJcHgyVnNUWWdpcVFKVFBIX2lWdG1zSWFRdS1Jbjdqd052WXVJVFd4SHlHRFpoQUlKSnlsNg?oc=5",
-   "pub": "Thu, 17 Dec 2026 15:09:00 GMT"
-  },
-  {
-   "t": "Iran greift in der Strasse von Hormuz so viele Schiffe an wie noch nie seit Kriegsbeginn - NZZ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1llQUJsUUxRdVByREN0QkJNZE85VjhKZFRJRldPbGNZODYycnZIRHRVOUZZZUdBZVBWbGtXQWZyRmNJY1h4LWRjOEFCOHRwOTlYWFdUWWlBcEg4Q3dFNmh6enVqSTlNdmFaQXdydzRaekh3bVFlbnJTMjVRc0xkbExBYTRMZ1Jpdl9hQmd0NXkxVGs5bnFhMXBWeUlvUkJlbWczTU5QNEtpdw?oc=5",
-   "pub": "Mon, 21 Dec 2026 04:30:00 GMT"
+   "t": "„Historischer Fehler“: Netanjahu wirft neuer Regierung Stopp von Angriffsplänen auf Iran vor - RND.de",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGRkcEo3RE9UZnMyNlBQdG5mb3hDVzRPM3VTeHRVMnhXX2RDdVcxUWgwRkRkeFQtTHRGVE1qS1R3UkZGbkw1WUhzdDFQc2JKc0pmaFdEWW83WDZweFFoRUtkeHZLSWRyY09xZ2FscXV5RFZXYmR2TkZVZkpCZG5OQXBlWXNiN3R6aWhoOVVRV1lPX3dRd3V0eWE4REk0cDBIOGFhU1prMWVkNkJJeE9NbXc3aHd3RHRQUS1NTExOdFkwZExK?oc=5",
+   "pub": "Mon, 21 Dec 2026 14:14:50 GMT"
   }
  ]
 }
