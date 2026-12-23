@@ -1,57 +1,62 @@
 {
- "collected_at": "2026-12-22T21:59:18Z",
+ "collected_at": "2026-12-23T02:23:57Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8654,
-   "chg1d_pct": -0.33
+   "price": 0.8648,
+   "chg1d_pct": -0.11
   },
   "USDJPY": {
-   "price": 161.671,
-   "chg1d_pct": -0.01
+   "price": 161.633,
+   "chg1d_pct": -0.04
   },
   "GBPCAD": {
-   "price": 1.8358,
-   "chg1d_pct": -0.41
+   "price": 1.8341,
+   "chg1d_pct": -0.06
   },
   "AUDJPY": {
-   "price": 105.148,
-   "chg1d_pct": 0.6
+   "price": 105.089,
+   "chg1d_pct": 0.09
   },
   "EURUSD": {
-   "price": 1.0703,
-   "chg1d_pct": 0.21
+   "price": 1.0699,
+   "chg1d_pct": -0.07
   },
   "GBPCHF": {
-   "price": 1.1072,
-   "chg1d_pct": -0.24
+   "price": 1.1057,
+   "chg1d_pct": -0.03
   },
   "WTI": {
-   "price": 84.49,
-   "chg1d_pct": 3.11
+   "price": 84.08,
+   "chg1d_pct": -0.31
   },
   "BRENT": {
-   "price": 91.43,
-   "chg1d_pct": 0.9
+   "price": 90.85,
+   "chg1d_pct": -3.25
   },
   "GOLD": {
-   "price": 3614.0,
-   "chg1d_pct": -0.6
+   "price": 3621.2,
+   "chg1d_pct": 0.39
   },
   "SPX_FUT": {
-   "price": 7389.0,
-   "chg1d_pct": -0.35
+   "price": 7365.25,
+   "chg1d_pct": -0.25
   },
   "NAS_FUT": {
-   "price": 27868.25,
-   "chg1d_pct": -1.1
+   "price": 27676.75,
+   "chg1d_pct": -0.5
   }
  },
  "headlines": [
   {
-   "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache« - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnhNd3Q5alEtQ1UwU1JMVjJPdEVJeWpjMkRWSmV3ZmpQYjVYdmRUSTFka0szRUtPbUE0OHdLb3RvMUp1TXBVQ0ppS3dpbktFZUNQMks5VVgxOGVLbUQwT0JGTW5sVWpjMGljbGl1S2JIRFJkaUZBUGRmOFZqT3BVUGlnN25CdjliY1VJenBaN1NCOUllbjI2SnFFWHF1d0d4QmcxallkZVh0RFN4M2c?oc=5",
-   "pub": "Tue, 22 Dec 2026 07:32:44 GMT"
+   "t": "Trump: Haben \"keinen unmittelbaren Plan\" zu Iran - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS3d1TGwwNk5sQzhMcUxmNFF0NGFJU1E2SzJSa1Z6ODMxMW10aFV4T0N6Y3pJS19xd2gyYXhGdENGdVFvcTVwd2RKVHloWTlHZkJBS05QZzRWMlFYUGR0NEt6NmYtRk5XTkxNQUNqMUM0emhUNzdVeVJBeGVILWR6WnJXczdEVzhka2c?oc=5",
+   "pub": "Wed, 23 Dec 2026 01:46:00 GMT"
+  },
+  {
+   "t": "USA und Israel: Trump und Eisenkot haben keinen »unmittelbaren Plan« für Iran - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
+   "pub": "Wed, 23 Dec 2026 01:36:27 GMT"
   },
   {
    "t": "Netanjahu wirft Eisenkot vor, geplanten Angriff auf Iran gestoppt zu haben - Jüdische Allgemeine",
@@ -59,14 +64,29 @@
    "pub": "Tue, 22 Dec 2026 10:51:00 GMT"
   },
   {
-   "t": "„Fasst mich nicht an!“ – Der mutige Auftritt einer 13-Jährigen ohne Kopftuch - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc1JMX2hXMzNxZzFvUFZlQXBtUWxSRmMta0lVTEdIQ2RjaWdHTGlWS19iUHMwYmlrV0tkaGtSRFpROW92WGZ3NDU3S1Vqa2tNam5TWVhmVlVIOHJOb19Sc0VjTnl1XzhyUVozZG9uMXI4M09PMGwxYS1HQ2ZGNU00RWhRZlFCRlJYZ0Q0Wmtoc1BHeXdWTzVDVzA2TDJHcmI1TjNVSWJZT01McTFkVXNIbXkxYXJvc2l2bEhoS1lwOHVpRGNSNVlCUGpjckMzVkxnTWhrUU1wRmJHUTlmYUlUVWt1NA?oc=5",
-   "pub": "Tue, 22 Dec 2026 20:50:39 GMT"
+   "t": "Iran: Spitzenforschung \"auf Eis gelegt\" - dw.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnRJOEdFaGk5eUhsM24tNkl6eTVqVjk0RE40enVqT0lvLVRFT0hMbkJQV3FuOTdFMnZPNVlTdnFpRGREOG4zX3FZTEdXX2d5Qk5kaWtkNjRUcXZnZl91RGxBd2RSbk5fdXV3clF1b2F3ZU9MbmdtbWR1bmRaTkdHY1k2eTVVVnJfMmtuLU1ycTUzcUNEM0HSAZYBQVVfeXFMTWYzcERxYkJsS2ZUazBselM3TC1YZnBxWkNRMXdkX2oxSmJSM082amlzRFRZRG9qOGoxb1puNTFVei1PWDN4SHlhcGtCZU5IcVdBcTIyeEhGeGVwTGFubDhha1F5MlJXbWNMMWZaUnA4WUE1VTVxRXB0MnViWHpNOWFZbzlxT1RtcnVRUHpGNHBDOGdPX2FB?oc=5",
+   "pub": "Tue, 22 Dec 2026 18:36:46 GMT"
   },
   {
    "t": "Iran droht mit „schmerzhafter Rache“ nach mutmaßlichem US-Angriff im Irak - Berliner Zeitung",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnRIeDhPWXJNQkFONXFvb2ZfZ1d4WHEtSzdsMlQ1MXV6eHNmTFk0YU4yWXFYTjR0RDhrRTVxTG9NREJuWDFIUnA2TXYzM2hJd25rWkZaVjNNZjBpUzRIZk5BUEdkYW55OGp4Y1BXaEJtRHhjSzQ5SXZqeE02NWhDOGF0UGpUb2Z5REpLck9PRWFEOWFOTkhqcDZB?oc=5",
    "pub": "Tue, 22 Dec 2026 13:04:37 GMT"
+  },
+  {
+   "t": "USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran - Der Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTGJyQlgwNHNWa3hYOXVsTFQ4czVCRXFPS0JITzVVSmxSWHdNSVMtdHJTRFlGRk9DZy1uRXZRanZEaWo2TkQySnE5RVZpQWVBbHRjbmU2dzAtVFo5VEV6WDRZMDh3U2dmTVRrSmVPN3FaVWlJYXMxZE1aRVV4MG9PSERpcUVmelFkX3dYSHluV29KaDZOcTdhdEJwR0NpRDN4b3BoNDBTMXhhUHdjYmpPc1Q4Smo4bnVtMWZUZENSWVZUQ1ctOVlCbmRRTGVLdw?oc=5",
+   "pub": "Wed, 23 Dec 2026 00:24:38 GMT"
+  },
+  {
+   "t": "Treffen mit Eisenkot: Trump hat es beim Thema Iran nicht eilig - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTVCeU9sLXo0emxMUVZSMjVVNktxSm5QdjRENkZMRUpYRjFyaS1sY0d1LWhsT1A1bWJickhLNEhiRGhuS2F3UkJtdlptYzlsT2FYRnNxcTFQMjRCTE9YWDdpT1lJSnlsRUZfOGQtNm1QU2xFWl9RN0ppUmdqZTlBbG0tMldCRXBzWWcyMg?oc=5",
+   "pub": "Wed, 23 Dec 2026 00:21:05 GMT"
+  },
+  {
+   "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
+   "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
   },
   {
    "t": "KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe - springermedizin.de",
@@ -79,34 +99,14 @@
    "pub": "Tue, 22 Dec 2026 19:16:02 GMT"
   },
   {
-   "t": "Iran: Gasmangel trifft Haushalte und Arbeitsplätze - Vatican News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0kxWjhzTnRIS3NBbWh4M1RJX1V5N0I2ckRYNE5PdDBIN1F6Nmx4QzNDNHpRUkl5R3U2UE9ydkJLVVJ4UWtZY0dIQ05nSUx4Vzd6MnBpSnZMNlNxNEJ5c3BVYVppN1UzVDdaM1RfUmZkWmpGOEhiQ05vbHpySFNxSmVEb28zeFIwSS04Tnk0SXM3MG5WMFhwdmVtRU1WM19MYllleA?oc=5",
-   "pub": "Fri, 18 Dec 2026 11:53:51 GMT"
+   "t": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache« - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnhNd3Q5alEtQ1UwU1JMVjJPdEVJeWpjMkRWSmV3ZmpQYjVYdmRUSTFka0szRUtPbUE0OHdLb3RvMUp1TXBVQ0ppS3dpbktFZUNQMks5VVgxOGVLbUQwT0JGTW5sVWpjMGljbGl1S2JIRFJkaUZBUGRmOFZqT3BVUGlnN25CdjliY1VJenBaN1NCOUllbjI2SnFFWHF1d0d4QmcxallkZVh0RFN4M2c?oc=5",
+   "pub": "Tue, 22 Dec 2026 07:32:44 GMT"
   },
   {
-   "t": "Iran: Spitzenforschung \"auf Eis gelegt\" - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVElBdUh4c2NYQVEyd05HMy1KckZKTUtJQXllRjJsUmQ3ZnladHdJMHNLWC1HaGRHNlMwd0Q0RUVhelhXeWpVS2xFSlNlUkNZSXA2ZUF0RHgwY0h0c2xhSTBlVzlrU3BBbVRyNDhpQUxfLWZRY2E0a3o3NUhtWlNZbFJFdHdfSTdSdlFR0gGLAUFVX3lxTE5PODR4TWV1eTNQN09ERzRHcU1EdXY0UEMxTlRCVVZLbDJBR3lHQ1NEcjhhRGNsM3ZTZTVxM25acXNwQ2ZSdTB5YkxJVVdOa2RQX3BRcUVMUFR0UXQ1RENCUmFhSmRxTFFESS1fMjB2WTNuMnFBQkhjTDRNNDc3Y3MzU1pwN1hPQk5ZSDQ?oc=5",
-   "pub": "Tue, 22 Dec 2026 08:33:56 GMT"
-  },
-  {
-   "t": "Streit um Iran-Krieg: Pentagon bekommt Etat nicht durch – Trump wütet gegen Demokraten - Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOanZleHFsVkltMDNJM2h3N282WXZNbUNMekMxaXhXbmh5d000Y2hvV3dGUnVGZ2FUekhFRkFTaGQ5QjNaTm9HMVBuUzZuU2J4anV5VDhDRnZoLVIwbmZQSGs2WUNDR0VrNGJQU2gyX19hS0xOWlh1YWpyaDRmWXhnZ01yNkM1bFkzWnJMNy1zMFNEMTh4X1lqb2NTMHpvazFlS0VSTl9tZHlWbkprRkNkTlNKZmtBbWxjMjI5SzE1bm14Q2NJRVd3MDVNV0xubllJa1NtWlFvdVlJOVVOSEQ5d040MVJSZTJLWkxRNzdveE5fcDk3TVZTUGRB?oc=5",
-   "pub": "Mon, 21 Dec 2026 19:27:00 GMT"
-  },
-  {
-   "t": "Repressionen im Iran: Regime verstärkt Folter und Hinrichtungen - ORF",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45TjhwYV9vZk1VRHhkeWRKRjVmY202TVdLaEUwaXY0Mkl2ZHZpWTNmYmh6ZHpaT2NDblBpNFZtcWtNMjFEU0E?oc=5",
-   "pub": "Tue, 22 Dec 2026 19:33:14 GMT"
-  },
-  {
-   "t": "Yen-Intervention: Dollar bei 161,65 Yen, Tokio droht mit „entschlossenem Handeln“ – Was heißt das für die Toyota Aktie? - AktienCheck.de",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWxyUGJFUHRMQURHZ1hRcEhzT0hoSUMyRnhWNDVoX0NFT0NtaWRoM3pOdFlzUEhYQzNRMVJWYndrWWVlRk93VDcwZnNPUkF1SEVRc3ctNGxsNWJyZGg0bHlCMFljaTJwWEZVN0cydGt4anVTTnEzWWQ2SlRhVm1jay1jNFpaMXA3Y09hZ1BYUQ?oc=5",
-   "pub": "Tue, 22 Dec 2026 20:16:37 GMT"
-  },
-  {
-   "t": "Israels neuer Regierungschef: Gadi Eisenkot sieht Iran als Hauptthema bei US-Antrittsbesuch - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0dGZ0xHcjFhLUItS2l3dE15VzliU1I2Nlpua3JEbUJTYi1JRlRBZHlJcElNSzlpOG1oQ3lXZU0zQU8zczVlLUFaWV90M0NJZERBRE0ta29CMGJtME1VSFdiLU1DeTF5b3ZKUzVDR1A2TWRWNkFlZGQ3eWNmenBidndVMW1GNThLVXp5alpZQVlSZmJSVTBN?oc=5",
-   "pub": "Tue, 22 Dec 2026 04:56:12 GMT"
+   "t": "Iran und Gaza: Das erwartet Donald Trump von Israels Ministerpräsident Gadi Eisenkot - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTlhVUzJnVF9MaWRKTnBvVjVOUFBsOExaLW9Id2ZfQ0VBSHFGVHRYaUNFeHV5Q0RsaGJLTURZc0gxTVZ4UWJmTElLdUhTVFhxR0lVTWUtYmNCYnZQTHZkMWhXTTVKZm91VzJXbzVfMVE2dm1tQnd3engxV2NLTkJYdC1fYzBFbTZSeUc1ejVTMFhscHFSRUtTRjMxWlF4YUV2Q19OdjFxdUU4WnRIUThYWlJZc0hPWnBIc2NMZDgzOUNrSzJ4aWduLXdIcm9ia2k2Y2hhcnBGbVFQeTFXZlQwRV8wUkNFMGo1bmFiMw?oc=5",
+   "pub": "Tue, 22 Dec 2026 06:47:49 GMT"
   }
  ]
 }
