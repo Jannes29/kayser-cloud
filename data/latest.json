@@ -1,72 +1,57 @@
 {
- "collected_at": "2026-12-24T11:30:06Z",
+ "collected_at": "2026-12-24T18:45:54Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8652,
-   "chg1d_pct": 0.04
+   "price": 0.8622,
+   "chg1d_pct": -0.31
   },
   "USDJPY": {
-   "price": 161.958,
-   "chg1d_pct": 0.22
+   "price": 161.871,
+   "chg1d_pct": 0.16
   },
   "GBPCAD": {
-   "price": 1.8345,
-   "chg1d_pct": -0.04
+   "price": 1.8364,
+   "chg1d_pct": 0.07
   },
   "AUDJPY": {
-   "price": 105.489,
+   "price": 105.495,
    "chg1d_pct": 0.36
   },
   "EURUSD": {
-   "price": 1.0689,
-   "chg1d_pct": -0.13
+   "price": 1.0711,
+   "chg1d_pct": 0.08
   },
   "GBPCHF": {
-   "price": 1.105,
-   "chg1d_pct": -0.14
+   "price": 1.1034,
+   "chg1d_pct": -0.28
   },
   "WTI": {
-   "price": 81.24,
-   "chg1d_pct": -0.06
+   "price": 80.93,
+   "chg1d_pct": -0.44
   },
   "BRENT": {
-   "price": 88.44,
-   "chg1d_pct": -2.44
+   "price": 88.07,
+   "chg1d_pct": -2.85
   },
   "GOLD": {
-   "price": 3661.0,
-   "chg1d_pct": 1.17
+   "price": 3646.7,
+   "chg1d_pct": 0.78
   },
   "SPX_FUT": {
-   "price": 7459.0,
-   "chg1d_pct": 0.24
+   "price": 7494.25,
+   "chg1d_pct": 0.71
   },
   "NAS_FUT": {
-   "price": 28230.5,
-   "chg1d_pct": 0.31
+   "price": 28272.5,
+   "chg1d_pct": 0.46
   }
  },
  "headlines": [
   {
-   "t": "Politische Hinrichtungen im Iran: Das Regime tötet, um zu beweisen, dass es lebt - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJFWnVUekFzOGV2Z0xwUG40MDNMVUphVGdaWWJSMm0tZ3dUSFBZREtIcWUyZ1d3ckVRV19FTklXTmxkajg4Z3lPa1RNcHFlZ0dZU0xVeXVTZ1VTTmxYQS1PWWR2NzZKNndoNmR3Ti1BRTRIZFhXc3VuTG1BdkdlMy12SFowMXNKdW5tUE04b0pxWmJHNFFIYmFqUjZ3aTVVbUE?oc=5",
-   "pub": "Wed, 23 Dec 2026 19:38:59 GMT"
-  },
-  {
-   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
-   "pub": "Wed, 23 Dec 2026 22:26:52 GMT"
-  },
-  {
    "t": "Iran hat offenbar Drohnen mit Nvidia-Chips gegen US-Armee eingesetzt - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMmR5SGI0aEtlYXlaMlp5dnNCR1ZmOTlOc0l0ZlN1U3hiRmRHQUtmWk5YUC1PWFpKSm1oZmdFcGY0dDZLQmZDYV8yUFpUSlNZQUVNU1IxbllrMElqUDkwNzh2QjJTU1l5ZVd2VVRNejVQTE43WlBubHdBdHo2SjZVRWJBMGFJU3drVXIxVWN6dVhXWFVjSUd0eW1CVU9xckxadU5LcDNWYmg2OWgtMDlfM1FQUS00ZTgwT19YN3BsN0F4enNJbWt0Q2ZMc0F3N3A4MlpoUUg3QkhranYyLVE?oc=5",
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
-  },
-  {
-   "t": "Ölpreis fällt: Keine konkreten Pläne für neue Angriffe auf Iran - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaXNlYzJ3bnJ2N2FxUGg1Q3RFenQ0YTdGajB4TmEtRFl4UW44NF9yYW9za0JVOFRZZ1BEb1FHbTItT0lpS2ZWc1EtVEV0RjZkNjQ4cEtLZUpFcXlIeXQ3V05rTGN3dlJ1dEJUd3Zwdk5zVXhhUC1IbVowZ0FaS29pQWl5ZXgwRk1hTGcxZ2h5ZTlmeWxFMl9WQ2dpT0ZTdnY4TFpfT1NsM3dBNGkwd1A2VXNENHRXdXpYY0dUX1MzeExBSDhmc1A2WGhzMzhRUjk5dGxkRDU5LXA0NWZXN05rU0haNk8?oc=5",
-   "pub": "Wed, 23 Dec 2026 15:12:15 GMT"
   },
   {
    "t": "Trends im Nahen Osten 2027: Der Iran-Krieg ist keinesfalls vorüber - n-tv.de",
@@ -74,9 +59,24 @@
    "pub": "Thu, 24 Dec 2026 10:36:58 GMT"
   },
   {
-   "t": "Explosion nahe Teheran: Ein Attentat in Iran gibt Rätsel auf - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblFZcEJ1Tm02YWJ1cmd6b0ExX0xQNVVhZHRXMF83WlVZQjhRY1h5VUpqS3F1VnVNbXJ3RGxqSW9OS2lXVHRocHE4SVlCZnctNUliUGFGSDJfNUg1QTZvY0NUZVNrS3VnaGlJQklmMGNHcXZsSjB0Tm10QXNtdGdoUFBmV0ViNFZJSk5JZUkxVWtJNDZsd0ZMZXBuR3VfaDNrX01tNnNaZl9sZm5JS2hOTGlyaEdycHpoNmRfdlZjWFB4UQ?oc=5",
-   "pub": "Mon, 21 Dec 2026 10:25:38 GMT"
+   "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
+   "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
+  },
+  {
+   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
+   "pub": "Wed, 23 Dec 2026 22:26:52 GMT"
+  },
+  {
+   "t": "Iran und USA: Wie geht der Konflikt 2027 weiter? - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0JKU0xENlZhMk9PQ0wyU2NINDRqQWhlYk16aUhCSWhVb0RBUDE3d0VqcTBfSUpVM1ZJYVNfelVyZTQzdzFBNDJvdGZwSFhfSUMyYmc4S090VFpIQUNjc1hyRGlMU2M0cW5wa01NRDR1R3Y5S1hxclZGd2ZMQVZZUnphOGY3d9IBhgFBVV95cUxNVnE3VERQOExLUXYwNmZfWUFrbzc0WkZkZTZMeGFxN2N3dWxISWlmcFFfUjVkTmhQajBWWjZoTHpaY2NJYkwwWHpNWTN3cFZlSHM3LXRwRVpTSlplTjRNSVVJang1dVJnMC02NUoxLUxMSkJ6Z1FEX0hBcmg2UnNVaDRqX3k3QQ?oc=5",
+   "pub": "Wed, 23 Dec 2026 08:33:19 GMT"
+  },
+  {
+   "t": "Macron droht dem Iran: Frankreich wirft Teheran \"feindselige Handlungen\" vor - T-Online",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQkFNZVFJTG43SXpTT3VGVzhTWTBMZVhHZGNIR05faVMwYlZMS05VMUZleTIzemVwZGljVEpIQ2gtZXEtLXZlVVhZUUZxMHMwdm9Md0pVQ19BV2NVZW9sSmdzbHNLby1zUDl0RW9NLVNmMW11T3JvMjJMM1FFY0U3ZHhvOGVSMTlnWng0ZVhrV2NtR3l5NGZyN0pyYlBuWnpaREhlTVBRQjlsZkM0WnZHMm1ONUdSRExYWEo3b2lYUnFUdHJ3d25qeWNsVXNYenhkVEtDNmp5RzlyRDh3MjlINk9MQVFYZjJW?oc=5",
+   "pub": "Thu, 24 Dec 2026 16:34:03 GMT"
   },
   {
    "t": "USA und Israel: Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot - WELT",
@@ -94,9 +94,9 @@
    "pub": "Wed, 23 Dec 2026 07:16:00 GMT"
   },
   {
-   "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
-   "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
+   "t": "Politische Hinrichtungen im Iran: Das Regime tötet, um zu beweisen, dass es lebt - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJFWnVUekFzOGV2Z0xwUG40MDNMVUphVGdaWWJSMm0tZ3dUSFBZREtIcWUyZ1d3ckVRV19FTklXTmxkajg4Z3lPa1RNcHFlZ0dZU0xVeXVTZ1VTTmxYQS1PWWR2NzZKNndoNmR3Ti1BRTRIZFhXc3VuTG1BdkdlMy12SFowMXNKdW5tUE04b0pxWmJHNFFIYmFqUjZ3aTVVbUE?oc=5",
+   "pub": "Wed, 23 Dec 2026 19:38:59 GMT"
   },
   {
    "t": "Engpässe bei der Energieversorgung: Iran schließt erneut für einen Tag alle Behörden und Schulen - Spiegel",
@@ -104,9 +104,9 @@
    "pub": "Sun, 20 Dec 2026 23:51:00 GMT"
   },
   {
-   "t": "Arefeh Azimi - Iran: 13-Jährige stürmt ohne Kopftuch auf Fußballplatz - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR0dzQXhTdG1oenRnLTdBMFFpdTR2NW50MVlzeVZXaDFyalhnTC0xOWVUUDM0amQ0WE9ZR0F6Ujk3UkhLRGZIWllXdnI1X3Z5UkI5UzlTazhSMm92WHFYTy1jT1hjcmxvR0VIYWduaXJid2h5S2FaZlpLOUhfcG16RFR6T0pPZ2FBSGRyeTI2Vi1tMXVQSVBLemxNdjM?oc=5",
-   "pub": "Mon, 21 Dec 2026 22:51:30 GMT"
+   "t": "Explosion nahe Teheran: Ein Attentat in Iran gibt Rätsel auf - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblFZcEJ1Tm02YWJ1cmd6b0ExX0xQNVVhZHRXMF83WlVZQjhRY1h5VUpqS3F1VnVNbXJ3RGxqSW9OS2lXVHRocHE4SVlCZnctNUliUGFGSDJfNUg1QTZvY0NUZVNrS3VnaGlJQklmMGNHcXZsSjB0Tm10QXNtdGdoUFBmV0ViNFZJSk5JZUkxVWtJNDZsd0ZMZXBuR3VfaDNrX01tNnNaZl9sZm5JS2hOTGlyaEdycHpoNmRfdlZjWFB4UQ?oc=5",
+   "pub": "Mon, 21 Dec 2026 10:25:38 GMT"
   }
  ]
 }
