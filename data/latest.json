@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-24T18:45:54Z",
+ "collected_at": "2026-12-24T23:28:13Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -7,32 +7,32 @@
    "chg1d_pct": -0.31
   },
   "USDJPY": {
-   "price": 161.871,
-   "chg1d_pct": 0.16
+   "price": 161.938,
+   "chg1d_pct": 0.2
   },
   "GBPCAD": {
-   "price": 1.8364,
-   "chg1d_pct": 0.07
+   "price": 1.834,
+   "chg1d_pct": -0.06
   },
   "AUDJPY": {
-   "price": 105.495,
-   "chg1d_pct": 0.36
+   "price": 105.544,
+   "chg1d_pct": 0.41
   },
   "EURUSD": {
-   "price": 1.0711,
-   "chg1d_pct": 0.08
+   "price": 1.07,
+   "chg1d_pct": -0.03
   },
   "GBPCHF": {
-   "price": 1.1034,
-   "chg1d_pct": -0.28
+   "price": 1.1031,
+   "chg1d_pct": -0.31
   },
   "WTI": {
    "price": 80.93,
    "chg1d_pct": -0.44
   },
   "BRENT": {
-   "price": 88.07,
-   "chg1d_pct": -2.85
+   "price": 88.22,
+   "chg1d_pct": -2.68
   },
   "GOLD": {
    "price": 3646.7,
@@ -54,6 +54,11 @@
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
+   "t": "Macron droht dem Iran: Frankreich wirft Teheran \"feindselige Handlungen\" vor - T-Online",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQkFNZVFJTG43SXpTT3VGVzhTWTBMZVhHZGNIR05faVMwYlZMS05VMUZleTIzemVwZGljVEpIQ2gtZXEtLXZlVVhZUUZxMHMwdm9Md0pVQ19BV2NVZW9sSmdzbHNLby1zUDl0RW9NLVNmMW11T3JvMjJMM1FFY0U3ZHhvOGVSMTlnWng0ZVhrV2NtR3l5NGZyN0pyYlBuWnpaREhlTVBRQjlsZkM0WnZHMm1ONUdSRExYWEo3b2lYUnFUdHJ3d25qeWNsVXNYenhkVEtDNmp5RzlyRDh3MjlINk9MQVFYZjJW?oc=5",
+   "pub": "Thu, 24 Dec 2026 16:34:03 GMT"
+  },
+  {
    "t": "Trends im Nahen Osten 2027: Der Iran-Krieg ist keinesfalls vorüber - n-tv.de",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFZpYjd3aElLcllpY0NsWmljYk0xdmYxcUpSV2NlU18tNnZ6U3JpMHNpbkd3MnBEd1pvZGd1cFV0WEdoejFsa3NyVWhVTjJKWEdOREF5RjVDUTV3alhpdi04bjlXMWpDSXcwMFJOeUFEUlJDZ3hqTHh1djk0QzBJaFIxNkQ5cWhJamYw?oc=5",
    "pub": "Thu, 24 Dec 2026 10:36:58 GMT"
@@ -64,9 +69,9 @@
    "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
   },
   {
-   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
-   "pub": "Wed, 23 Dec 2026 22:26:52 GMT"
+   "t": "Trump und Eisenkot: Warum Iran ihre Pläne als Schwäche sieht - SWR",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnZCVFYxSzVYcDJoVnhvMnB4WnExNWlGOVppdFpaWTA2SjdBaElMcWk4NnZ3WUVDNWdwV3FBTmJhMTJVUzlHWUc5dHdxcHZRRXNQUENQeEdLaS1CQ1VYcHJCbzdyWVF1cm95ZzQ2QkNMWTJWQVlsLXQ1ZlRSc2h2SVRhMXVodEdxdG5GejBCTm8?oc=5",
+   "pub": "Wed, 23 Dec 2026 08:13:48 GMT"
   },
   {
    "t": "Iran und USA: Wie geht der Konflikt 2027 weiter? - DW.com",
@@ -74,9 +79,9 @@
    "pub": "Wed, 23 Dec 2026 08:33:19 GMT"
   },
   {
-   "t": "Macron droht dem Iran: Frankreich wirft Teheran \"feindselige Handlungen\" vor - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQkFNZVFJTG43SXpTT3VGVzhTWTBMZVhHZGNIR05faVMwYlZMS05VMUZleTIzemVwZGljVEpIQ2gtZXEtLXZlVVhZUUZxMHMwdm9Md0pVQ19BV2NVZW9sSmdzbHNLby1zUDl0RW9NLVNmMW11T3JvMjJMM1FFY0U3ZHhvOGVSMTlnWng0ZVhrV2NtR3l5NGZyN0pyYlBuWnpaREhlTVBRQjlsZkM0WnZHMm1ONUdSRExYWEo3b2lYUnFUdHJ3d25qeWNsVXNYenhkVEtDNmp5RzlyRDh3MjlINk9MQVFYZjJW?oc=5",
-   "pub": "Thu, 24 Dec 2026 16:34:03 GMT"
+   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
+   "pub": "Wed, 23 Dec 2026 22:26:52 GMT"
   },
   {
    "t": "USA und Israel: Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot - WELT",
@@ -102,11 +107,6 @@
    "t": "Engpässe bei der Energieversorgung: Iran schließt erneut für einen Tag alle Behörden und Schulen - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZQblJzTTAwQTFqOExXQUUtelFrYTZicldQLWNVSElwOHpyREsyX3EzYk80ekh2bElVN1pkLTVJVXhNbUlwSTV5VThKQ3BiWERGUU80RUlqWjJNUkJDajFxVEtCX3Zrc25jeGpkTHJlN3daMGF1ajJuTU42S2lVeE9EZ0lxeHo2UVRXZEl0Z3AzTnZSU2d4dENDS2E1QzN3TmxYZzhTQ3hReXhSdDEwQmFIWnlLSklfMnZtbUhoVWlHTjFWNU1lUlZKX3ljR2w2REd4RUZnR19tTldpd1Vv?oc=5",
    "pub": "Sun, 20 Dec 2026 23:51:00 GMT"
-  },
-  {
-   "t": "Explosion nahe Teheran: Ein Attentat in Iran gibt Rätsel auf - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblFZcEJ1Tm02YWJ1cmd6b0ExX0xQNVVhZHRXMF83WlVZQjhRY1h5VUpqS3F1VnVNbXJ3RGxqSW9OS2lXVHRocHE4SVlCZnctNUliUGFGSDJfNUg1QTZvY0NUZVNrS3VnaGlJQklmMGNHcXZsSjB0Tm10QXNtdGdoUFBmV0ViNFZJSk5JZUkxVWtJNDZsd0ZMZXBuR3VfaDNrX01tNnNaZl9sZm5JS2hOTGlyaEdycHpoNmRfdlZjWFB4UQ?oc=5",
-   "pub": "Mon, 21 Dec 2026 10:25:38 GMT"
   }
  ]
 }
