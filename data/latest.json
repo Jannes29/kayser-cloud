@@ -1,30 +1,30 @@
 {
- "collected_at": "2026-12-24T23:28:13Z",
+ "collected_at": "2026-12-25T06:04:22Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8622,
-   "chg1d_pct": -0.31
+   "price": 0.862,
+   "chg1d_pct": -0.4
   },
   "USDJPY": {
-   "price": 161.938,
-   "chg1d_pct": 0.2
+   "price": 161.941,
+   "chg1d_pct": 0.08
   },
   "GBPCAD": {
-   "price": 1.834,
-   "chg1d_pct": -0.06
+   "price": 1.8336,
+   "chg1d_pct": 0.11
   },
   "AUDJPY": {
-   "price": 105.544,
-   "chg1d_pct": 0.41
+   "price": 105.495,
+   "chg1d_pct": 0.28
   },
   "EURUSD": {
-   "price": 1.07,
-   "chg1d_pct": -0.03
+   "price": 1.0711,
+   "chg1d_pct": 0.34
   },
   "GBPCHF": {
-   "price": 1.1031,
-   "chg1d_pct": -0.31
+   "price": 1.1029,
+   "chg1d_pct": -0.03
   },
   "WTI": {
    "price": 80.93,
@@ -54,19 +54,14 @@
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
-   "t": "Macron droht dem Iran: Frankreich wirft Teheran \"feindselige Handlungen\" vor - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQkFNZVFJTG43SXpTT3VGVzhTWTBMZVhHZGNIR05faVMwYlZMS05VMUZleTIzemVwZGljVEpIQ2gtZXEtLXZlVVhZUUZxMHMwdm9Md0pVQ19BV2NVZW9sSmdzbHNLby1zUDl0RW9NLVNmMW11T3JvMjJMM1FFY0U3ZHhvOGVSMTlnWng0ZVhrV2NtR3l5NGZyN0pyYlBuWnpaREhlTVBRQjlsZkM0WnZHMm1ONUdSRExYWEo3b2lYUnFUdHJ3d25qeWNsVXNYenhkVEtDNmp5RzlyRDh3MjlINk9MQVFYZjJW?oc=5",
-   "pub": "Thu, 24 Dec 2026 16:34:03 GMT"
+   "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
+   "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
   },
   {
    "t": "Trends im Nahen Osten 2027: Der Iran-Krieg ist keinesfalls vorüber - n-tv.de",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFZpYjd3aElLcllpY0NsWmljYk0xdmYxcUpSV2NlU18tNnZ6U3JpMHNpbkd3MnBEd1pvZGd1cFV0WEdoejFsa3NyVWhVTjJKWEdOREF5RjVDUTV3alhpdi04bjlXMWpDSXcwMFJOeUFEUlJDZ3hqTHh1djk0QzBJaFIxNkQ5cWhJamYw?oc=5",
    "pub": "Thu, 24 Dec 2026 10:36:58 GMT"
-  },
-  {
-   "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
-   "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
   },
   {
    "t": "Trump und Eisenkot: Warum Iran ihre Pläne als Schwäche sieht - SWR",
@@ -79,19 +74,24 @@
    "pub": "Wed, 23 Dec 2026 08:33:19 GMT"
   },
   {
-   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
-   "pub": "Wed, 23 Dec 2026 22:26:52 GMT"
-  },
-  {
    "t": "USA und Israel: Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot - WELT",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNU3NmeldJUlpOcm9RdFM1d1hobFZnMER2MU5rQVBHYU1aV25YUFZwSjNNUnc2SWRtSDVjX3JVX21ybXRxTlU3a3ZiTUdGa1ZaSl9QbExtanM5bDVqbFJKaldmWjRXTEhKREV6c0l1ZXVubV9XV3F6VHRGbWQ0enl6QzM0ODdZZUlQT0RZUDZvVk5XMUhxczkwQ2pGbC1sY2VRZ2dVazcySWRaVVdreGxmdTBRLXJYck00SU84Vy1vNVBLUktxdzdHa2xqcV9JeXZfTmJyUzRyUWJSUVVjVDBpbG4zUjUzWnFmSVo2TWdQeWw4QzNzc0dwUWZZZjJKYWczN3ExRFQ1VQ?oc=5",
    "pub": "Wed, 23 Dec 2026 03:24:32 GMT"
   },
   {
+   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
+   "pub": "Wed, 23 Dec 2026 22:26:52 GMT"
+  },
+  {
    "t": "Erstes Treffen mit Trump: Eisenkot schweigt – US-Präsident redet über Iran, Syrien und Geld - Frankfurter Rundschau",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFJmOHJGS2NqR05aUWxpWmtINzd4UnptdDc5LTZhU3B3bjY5RlRySVBvc0hOQm5nek41VFYzZTFSUDZGT2cxaFpCaXpIQVhhWjFMTDR0RjBUNnp1TlAtWTJIQ29TbVBQWGxjSlJkODlkaW03eXRwVTJyeDl3a0k5b0t5SmpESzFHV080ZEhJMXBkQVIxcUJXR2l4UnhUclFxVXNMeW9lSGxsQQ?oc=5",
    "pub": "Wed, 23 Dec 2026 05:41:37 GMT"
+  },
+  {
+   "t": "Ölpreis fällt: Keine konkreten Pläne für neue Angriffe auf Iran - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaXNlYzJ3bnJ2N2FxUGg1Q3RFenQ0YTdGajB4TmEtRFl4UW44NF9yYW9za0JVOFRZZ1BEb1FHbTItT0lpS2ZWc1EtVEV0RjZkNjQ4cEtLZUpFcXlIeXQ3V05rTGN3dlJ1dEJUd3Zwdk5zVXhhUC1IbVowZ0FaS29pQWl5ZXgwRk1hTGcxZ2h5ZTlmeWxFMl9WQ2dpT0ZTdnY4TFpfT1NsM3dBNGkwd1A2VXNENHRXdXpYY0dUX1MzeExBSDhmc1A2WGhzMzhRUjk5dGxkRDU5LXA0NWZXN05rU0haNk8?oc=5",
+   "pub": "Wed, 23 Dec 2026 15:12:15 GMT"
   },
   {
    "t": "Iran: Trump und Eisenkot sehen keinen Handlungszwang - ZDFheute",
@@ -104,9 +104,9 @@
    "pub": "Wed, 23 Dec 2026 19:38:59 GMT"
   },
   {
-   "t": "Engpässe bei der Energieversorgung: Iran schließt erneut für einen Tag alle Behörden und Schulen - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZQblJzTTAwQTFqOExXQUUtelFrYTZicldQLWNVSElwOHpyREsyX3EzYk80ekh2bElVN1pkLTVJVXhNbUlwSTV5VThKQ3BiWERGUU80RUlqWjJNUkJDajFxVEtCX3Zrc25jeGpkTHJlN3daMGF1ajJuTU42S2lVeE9EZ0lxeHo2UVRXZEl0Z3AzTnZSU2d4dENDS2E1QzN3TmxYZzhTQ3hReXhSdDEwQmFIWnlLSklfMnZtbUhoVWlHTjFWNU1lUlZKX3ljR2w2REd4RUZnR19tTldpd1Vv?oc=5",
-   "pub": "Sun, 20 Dec 2026 23:51:00 GMT"
+   "t": "Explosion nahe Teheran: Ein Attentat in Iran gibt Rätsel auf - FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblFZcEJ1Tm02YWJ1cmd6b0ExX0xQNVVhZHRXMF83WlVZQjhRY1h5VUpqS3F1VnVNbXJ3RGxqSW9OS2lXVHRocHE4SVlCZnctNUliUGFGSDJfNUg1QTZvY0NUZVNrS3VnaGlJQklmMGNHcXZsSjB0Tm10QXNtdGdoUFBmV0ViNFZJSk5JZUkxVWtJNDZsd0ZMZXBuR3VfaDNrX01tNnNaZl9sZm5JS2hOTGlyaEdycHpoNmRfdlZjWFB4UQ?oc=5",
+   "pub": "Mon, 21 Dec 2026 10:25:38 GMT"
   }
  ]
 }
