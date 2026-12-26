@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-26T05:56:15Z",
+ "collected_at": "2026-12-26T13:08:56Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -49,29 +49,14 @@
  },
  "headlines": [
   {
-   "t": "\"Die Hilferufe von Seeleuten reißen nicht ab\" - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDAxOGxEV2ZzR3VJOUpUamdwbFBNZld4NlFqb253OFBGTW1RNDFWZXJCTHd6dVk4RjByY2hFREdJV0FIbncwbEYtM3BCZnBXUy1JN2QzZEwwQ3NqTGctRTZTaG0yNzh0VGZlTmhGMTdlSmZvS3NpamtMa3Uxd1FDbW9tbEdmT3h3LVB2SHBLLTgzR3JQSlE?oc=5",
-   "pub": "Fri, 25 Dec 2026 14:32:28 GMT"
-  },
-  {
-   "t": "Forward Guidance der Fed: Warum das Zinsversprechen scheitert - WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY1BtRWJhelc2aUlsaUV1NlhRTmc0SEplcERQMXV0NjNuRUtieGdEU1phSW5vT21CRnpLWXBmMVFjUURYanVHcEpxU2dDdVBvd2FKQll3N0ljX280QnRDV0dnYzVUc1hMMk1hLVhxZ2dVMGc4Z0NWUFkySzVYMjR2NW5rZW93ZUF0RXNZUTl2cU8xUmlyWElhUHpKQ2xiZ1RDd0s2SHlPcUtmSHhQSkczcw?oc=5",
-   "pub": "Sat, 26 Dec 2026 03:44:08 GMT"
-  },
-  {
    "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
    "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
   },
   {
-   "t": "Brennende Tanker vor Oman: Iran öffnet die Straße von Hormus nur unter einer Bedingung wieder - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGhYa2MxRnpwYkh3RF82MmZZRFJoNjJrd1BULTV0QTc1d0J6Q2g5dDhaOXlCWHAwZEFlalpSNlRrd0hNRXl6azBhamZhZmVfOXVsdkZLeUh2LUtJaUp5ZndwVTF6VVUtcDFJMVRmTGZNQkRXZ1ZWZ2NMT1ByOVVYUTA5WUdYclRiX213ajMyeDMtMl9UdXJjd1FaU2Y2QlN6eExTUTd1RjY?oc=5",
-   "pub": "Fri, 25 Dec 2026 11:04:08 GMT"
-  },
-  {
-   "t": "Iran und USA: Wie geht der Konflikt 2027 weiter? - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0JKU0xENlZhMk9PQ0wyU2NINDRqQWhlYk16aUhCSWhVb0RBUDE3d0VqcTBfSUpVM1ZJYVNfelVyZTQzdzFBNDJvdGZwSFhfSUMyYmc4S090VFpIQUNjc1hyRGlMU2M0cW5wa01NRDR1R3Y5S1hxclZGd2ZMQVZZUnphOGY3d9IBhgFBVV95cUxNVnE3VERQOExLUXYwNmZfWUFrbzc0WkZkZTZMeGFxN2N3dWxISWlmcFFfUjVkTmhQajBWWjZoTHpaY2NJYkwwWHpNWTN3cFZlSHM3LXRwRVpTSlplTjRNSVVJang1dVJnMC02NUoxLUxMSkJ6Z1FEX0hBcmg2UnNVaDRqX3k3QQ?oc=5",
-   "pub": "Thu, 24 Dec 2026 12:34:45 GMT"
+   "t": "Iran sieht keine Fortschritte bei Waffenstillstandsgesprächen: Was Teheran von den USA fordert - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHNxMzktbjk2QWVIWE9CZ0tHSllUNV9RU0FSRWhKREJicHNjYUlfYlpfV284dWdkVU1BV2hjREduZFc4UFNaVFFWWGd4Y2w0cVZjU1FlUlppOUNBTWg3aW91YzRCUlRwNGNBTEVoSm9ESy1sd0NIT1pGVXJtWXQwS1ZoeDljX2hXYlV4RDVCZXNYWHBUZzdVRVlGcWxmLTk5MnhkLTlrb2NsNnEySlhGSlB6blpaMzhGSVQ0SzlWUGVvU2pjOUI3T2VMdkJZbjNVZmxnNkMxZ2JuX3M?oc=5",
+   "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
   },
   {
    "t": "Iran hat offenbar Drohnen mit Nvidia-Chips gegen US-Armee eingesetzt - Spiegel",
@@ -79,9 +64,14 @@
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
-   "t": "Trump und Eisenkot: Warum Iran ihre Pläne als Schwäche sieht - SWR",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnZCVFYxSzVYcDJoVnhvMnB4WnExNWlGOVppdFpaWTA2SjdBaElMcWk4NnZ3WUVDNWdwV3FBTmJhMTJVUzlHWUc5dHdxcHZRRXNQUENQeEdLaS1CQ1VYcHJCbzdyWVF1cm95ZzQ2QkNMWTJWQVlsLXQ1ZlRSc2h2SVRhMXVodEdxdG5GejBCTm8?oc=5",
-   "pub": "Wed, 23 Dec 2026 08:13:48 GMT"
+   "t": "\"Die Hilferufe von Seeleuten reißen nicht ab\" - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDAxOGxEV2ZzR3VJOUpUamdwbFBNZld4NlFqb253OFBGTW1RNDFWZXJCTHd6dVk4RjByY2hFREdJV0FIbncwbEYtM3BCZnBXUy1JN2QzZEwwQ3NqTGctRTZTaG0yNzh0VGZlTmhGMTdlSmZvS3NpamtMa3Uxd1FDbW9tbEdmT3h3LVB2SHBLLTgzR3JQSlE?oc=5",
+   "pub": "Fri, 25 Dec 2026 14:32:28 GMT"
+  },
+  {
+   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
+   "pub": "Thu, 24 Dec 2026 17:33:56 GMT"
   },
   {
    "t": "iShares STOXX Europe 600 Oil & Gas ETF in Grün - Finanzen.net",
@@ -89,9 +79,14 @@
    "pub": "Sat, 26 Dec 2026 00:00:52 GMT"
   },
   {
-   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
-   "pub": "Thu, 24 Dec 2026 17:33:56 GMT"
+   "t": "USA und Israel: Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot - WELT",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNU3NmeldJUlpOcm9RdFM1d1hobFZnMER2MU5rQVBHYU1aV25YUFZwSjNNUnc2SWRtSDVjX3JVX21ybXRxTlU3a3ZiTUdGa1ZaSl9QbExtanM5bDVqbFJKaldmWjRXTEhKREV6c0l1ZXVubV9XV3F6VHRGbWQ0enl6QzM0ODdZZUlQT0RZUDZvVk5XMUhxczkwQ2pGbC1sY2VRZ2dVazcySWRaVVdreGxmdTBRLXJYck00SU84Vy1vNVBLUktxdzdHa2xqcV9JeXZfTmJyUzRyUWJSUVVjVDBpbG4zUjUzWnFmSVo2TWdQeWw4QzNzc0dwUWZZZjJKYWczN3ExRFQ1VQ?oc=5",
+   "pub": "Wed, 23 Dec 2026 03:24:32 GMT"
+  },
+  {
+   "t": "Brennende Tanker vor Oman: Iran öffnet die Straße von Hormus nur unter einer Bedingung wieder - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGhYa2MxRnpwYkh3RF82MmZZRFJoNjJrd1BULTV0QTc1d0J6Q2g5dDhaOXlCWHAwZEFlalpSNlRrd0hNRXl6azBhamZhZmVfOXVsdkZLeUh2LUtJaUp5ZndwVTF6VVUtcDFJMVRmTGZNQkRXZ1ZWZ2NMT1ByOVVYUTA5WUdYclRiX213ajMyeDMtMl9UdXJjd1FaU2Y2QlN6eExTUTd1RjY?oc=5",
+   "pub": "Fri, 25 Dec 2026 11:04:08 GMT"
   },
   {
    "t": "Iran: Trump und Eisenkot sehen keinen Handlungszwang - ZDFheute",
@@ -104,9 +99,14 @@
    "pub": "Wed, 23 Dec 2026 19:38:59 GMT"
   },
   {
-   "t": "Explosion nahe Teheran: Ein Attentat in Iran gibt Rätsel auf - FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblFZcEJ1Tm02YWJ1cmd6b0ExX0xQNVVhZHRXMF83WlVZQjhRY1h5VUpqS3F1VnVNbXJ3RGxqSW9OS2lXVHRocHE4SVlCZnctNUliUGFGSDJfNUg1QTZvY0NUZVNrS3VnaGlJQklmMGNHcXZsSjB0Tm10QXNtdGdoUFBmV0ViNFZJSk5JZUkxVWtJNDZsd0ZMZXBuR3VfaDNrX01tNnNaZl9sZm5JS2hOTGlyaEdycHpoNmRfdlZjWFB4UQ?oc=5",
-   "pub": "Mon, 21 Dec 2026 10:25:38 GMT"
+   "t": "USA und Israel haben für Iran »keinen unmittelbaren Plan« - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUEx3QnJiUDVXSGozV0RaUVV4V3JaRGxSZ0tmN1dXQmR3NWZydmV5S3RndS02a0xzdEV1NXFjdGVRd2ZQSFZJa3VqOWNOWmZPS20yVU5QVHlSY2FIZGFEQ3dWLW96MXAyOUtTSjVwRnVtT3R3Z3Q2YktPWGtDc2V2Um00ZWsyeVdhMng4aDZiQU4zS0NZSHNBMFM1bmpaMUlhd3laLUc4c3BEUnRWNGtIenpRQ2pJbWxUa2tvemIta08zWjROcXg4R2JWdWhjVzB0TFN5alpR?oc=5",
+   "pub": "Wed, 23 Dec 2026 06:15:00 GMT"
+  },
+  {
+   "t": "Trends im Nahen Osten 2027: Der Iran-Krieg ist keinesfalls vorüber - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFZpYjd3aElLcllpY0NsWmljYk0xdmYxcUpSV2NlU18tNnZ6U3JpMHNpbkd3MnBEd1pvZGd1cFV0WEdoejFsa3NyVWhVTjJKWEdOREF5RjVDUTV3alhpdi04bjlXMWpDSXcwMFJOeUFEUlJDZ3hqTHh1djk0QzBJaFIxNkQ5cWhJamYw?oc=5",
+   "pub": "Thu, 24 Dec 2026 10:36:58 GMT"
   }
  ]
 }
