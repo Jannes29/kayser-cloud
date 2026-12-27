@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-27T08:51:52Z",
+ "collected_at": "2026-12-27T16:12:45Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -49,21 +49,6 @@
  },
  "headlines": [
   {
-   "t": "Frauen-Spiel im Iran: Dieser Elfer ist schlimm, aber es wird schlimmer - BILD",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk1WNXIyaUFnY051X08tVW81ZzYzQlRHZjhOWFNQekROTWhncWhWYjNjQy1Ha3JlWTB5Q1Z3TVV6OTExakNNQnVKdTJ3UXFUeUtHU0dTbE5fSEpOejh1TzlTSUpiMXdBd1ZRR0ZEYWZTNjBSOEhYMlRVeC1zWi1NWjhqVGtfU0ZSRTFYc3UxR29YYzFYWjR6ZnlmT2lBS3hHRUhqZGtNWkZlS2dzMnVnWG5ZV18yOUUyR2t4bDdCNnpCaWpUcUpz?oc=5",
-   "pub": "Sat, 26 Dec 2026 19:28:34 GMT"
-  },
-  {
-   "t": "Iran sieht keine Fortschritte bei Waffenstillstandsgesprächen: Was Teheran von den USA fordert - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHNxMzktbjk2QWVIWE9CZ0tHSllUNV9RU0FSRWhKREJicHNjYUlfYlpfV284dWdkVU1BV2hjREduZFc4UFNaVFFWWGd4Y2w0cVZjU1FlUlppOUNBTWg3aW91YzRCUlRwNGNBTEVoSm9ESy1sd0NIT1pGVXJtWXQwS1ZoeDljX2hXYlV4RDVCZXNYWHBUZzdVRVlGcWxmLTk5MnhkLTlrb2NsNnEySlhGSlB6blpaMzhGSVQ0SzlWUGVvU2pjOUI3T2VMdkJZbjNVZmxnNkMxZ2JuX3M?oc=5",
-   "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
-  },
-  {
-   "t": "Iran ruft zu Zurückhaltung auf: Miliz ruft zum Verlassen der Gegend um US-Botschaft in Irak auf - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGxRazZrbHdWaWRvTWRDRjFmX1lHR1VhelkxenJsSTVFV2NjeF9jUVRKUEpPaUQyclNCNDd0U3pnWlpnSENfcDFLUmdydkF5YlhsV3gtY2NncG9pdjYtQkhuMjQ2SUgtRkRqRXgtRGpIbC10ZjV0TkVkTFdmZV9vMzBFakpzRGQ5Z092Znc0Nk9CT3YzTFBKa1Iyd2RZa2hNeC1WY2ZsZ1o0ZkU?oc=5",
-   "pub": "Sat, 26 Dec 2026 15:49:41 GMT"
-  },
-  {
    "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRWNDZTdnRheHNvTmtRdWZKOXdyMGJMSE5sVHhZeFAtWmJCdndNQi0xQnNMYTRYS2NYZDdfamVmdy1mQzlCQjBsOGlxUndwSTJzSzhuTFJGeGFoYjB2VjU2Vkd2LVo0YS14aGVQQVQxQUtSXzl3NTdXTlVxRzMwa0lhb09ScUR0aUVPOHUzdk1VcmlKTFRobjlB?oc=5",
    "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
@@ -74,24 +59,19 @@
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
-   "t": "Grafiken zur US-Politik 2026: Donald Trump, Iran-Krieg, Kongresswahlen – Bilanz eines Jahres - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXViQUREcldobndMZENNNms3Vlh5TmRlS3Z0S1NlQWRlOF9LSkZja1k3b2IySzVXVmtpQzBndm5yRGY0blBNOGxRQ0RLNDRtYXllcTN0SE5NS0xvQ19TNGFrMkpKRmtoSThfdmYyRVY3OWFLSk1CcVBYajhTRFJKTzFvZ2tvZUJzM3RpdUVKSXVYTlYwQ2dDMmh0ZmVXRWpfclE?oc=5",
-   "pub": "Sat, 26 Dec 2026 20:16:29 GMT"
+   "t": "Frauen-Spiel im Iran: Dieser Elfer ist schlimm, aber es wird schlimmer - BILD",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk1WNXIyaUFnY051X08tVW81ZzYzQlRHZjhOWFNQekROTWhncWhWYjNjQy1Ha3JlWTB5Q1Z3TVV6OTExakNNQnVKdTJ3UXFUeUtHU0dTbE5fSEpOejh1TzlTSUpiMXdBd1ZRR0ZEYWZTNjBSOEhYMlRVeC1zWi1NWjhqVGtfU0ZSRTFYc3UxR29YYzFYWjR6ZnlmT2lBS3hHRUhqZGtNWkZlS2dzMnVnWG5ZV18yOUUyR2t4bDdCNnpCaWpUcUpz?oc=5",
+   "pub": "Sat, 26 Dec 2026 19:28:34 GMT"
   },
   {
-   "t": "Eisenkot: Iran bei Treffen mit Trump wichtigstes Thema - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX0dkbEI0NktydTJJeF9ZcEpNRnB2dTNsd21vdDJMazEzU0Y2Qjc5UFVETjh5Q3NOZURrYW9EZG9tN2FYamtfQ1pPZG1VVl9wWFlTVUhrc0RYSnVSczBKWEk0RUtSUEZ4OWlrNjFNOG9acXhZQXNHNS1wMWM4TWFrYzh3?oc=5",
-   "pub": "Tue, 22 Dec 2026 01:59:00 GMT"
+   "t": "Iran sieht keine Fortschritte bei Waffenstillstandsgesprächen: Was Teheran von den USA fordert - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHNxMzktbjk2QWVIWE9CZ0tHSllUNV9RU0FSRWhKREJicHNjYUlfYlpfV284dWdkVU1BV2hjREduZFc4UFNaVFFWWGd4Y2w0cVZjU1FlUlppOUNBTWg3aW91YzRCUlRwNGNBTEVoSm9ESy1sd0NIT1pGVXJtWXQwS1ZoeDljX2hXYlV4RDVCZXNYWHBUZzdVRVlGcWxmLTk5MnhkLTlrb2NsNnEySlhGSlB6blpaMzhGSVQ0SzlWUGVvU2pjOUI3T2VMdkJZbjNVZmxnNkMxZ2JuX3M?oc=5",
+   "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
   },
   {
-   "t": "Reisejahr 2026: Iran-Krieg, EES-Start und neue EU-Fluggastrechte - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTRKVHNkRExMSWtlVWZ0bXB5cnFXN3JsV3VINk5EQ0d2aURweGZKVWgtZHhyUm5hZGgxQTNhYTFJMUpnc2QzWllQemVGRWlGMUtOX05CQWJlM2I3M2l4WVotTkNqdzBQSWFyNURnUGRlLWJlQzVHNDd2NnFFV2x3V1ZZaUFKbWFpU3JWMzlYR3hZQW13TkFyMl83NjdhUQ?oc=5",
-   "pub": "Sun, 27 Dec 2026 06:00:56 GMT"
-  },
-  {
-   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
-   "pub": "Thu, 24 Dec 2026 17:33:56 GMT"
+   "t": "Harry-Potter-Autorin J.K. Rowling bezeichnet viele Iraner als Gryffindors - SWR3",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fR01PSGdBWi1SdGp2Y0E4SDd4T1ItWExad1Y2NmYxbjNhZkJuNmczcHZRRExFTjM1QWk3NGctQ2l0aVBMcGg5Vy1BU2ZZRVZFLW96b25LXzVWSG1sR2ctTzZQbE8tc1NIeFQtc05yd2dQcU94ZkRSN0hkYzFoZw?oc=5",
+   "pub": "Sun, 27 Dec 2026 14:48:48 GMT"
   },
   {
    "t": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
@@ -99,14 +79,34 @@
    "pub": "Sun, 27 Dec 2026 07:42:00 GMT"
   },
   {
+   "t": "Yen Vu führt Verein Horizonte in Ennigerloh allein weiter - Die Glocke",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVNiSDhTUTNjQ21CUF8zaFNHUnl1WERMcHM2SFVyWU1XUjVOV3d1S1BqdGp0THdCSXlCQnEwMFdtMi12X2NkS0pwc2diY241VHhlX01vSEVxTm5CM1RWWE1zZGV2NjlQcXlfZ0JyT3NscVpnU19hVjdoNUJ3Nnk5c0F2WTRqa2N5dVBQV0VhM3BidVVPVlI4cm5JV1hzWFkzT0lZT19iNTJFSFlsQU5aZXhwQllHVnk0YU9PWGZVZU1QcF9Vb0xacy1B?oc=5",
+   "pub": "Sun, 27 Dec 2026 14:00:00 GMT"
+  },
+  {
+   "t": "\"Die Hilferufe von Seeleuten reißen nicht ab\" - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDAxOGxEV2ZzR3VJOUpUamdwbFBNZld4NlFqb253OFBGTW1RNDFWZXJCTHd6dVk4RjByY2hFREdJV0FIbncwbEYtM3BCZnBXUy1JN2QzZEwwQ3NqTGctRTZTaG0yNzh0VGZlTmhGMTdlSmZvS3NpamtMa3Uxd1FDbW9tbEdmT3h3LVB2SHBLLTgzR3JQSlE?oc=5",
+   "pub": "Fri, 25 Dec 2026 14:32:28 GMT"
+  },
+  {
+   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
+   "pub": "Thu, 24 Dec 2026 17:33:56 GMT"
+  },
+  {
+   "t": "Brennende Tanker vor Oman: Iran öffnet die Straße von Hormus nur unter einer Bedingung wieder - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGhYa2MxRnpwYkh3RF82MmZZRFJoNjJrd1BULTV0QTc1d0J6Q2g5dDhaOXlCWHAwZEFlalpSNlRrd0hNRXl6azBhamZhZmVfOXVsdkZLeUh2LUtJaUp5ZndwVTF6VVUtcDFJMVRmTGZNQkRXZ1ZWZ2NMT1ByOVVYUTA5WUdYclRiX213ajMyeDMtMl9UdXJjd1FaU2Y2QlN6eExTUTd1RjY?oc=5",
+   "pub": "Fri, 25 Dec 2026 11:04:08 GMT"
+  },
+  {
    "t": "Politische Hinrichtungen im Iran: Das Regime tötet, um zu beweisen, dass es lebt - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJFWnVUekFzOGV2Z0xwUG40MDNMVUphVGdaWWJSMm0tZ3dUSFBZREtIcWUyZ1d3ckVRV19FTklXTmxkajg4Z3lPa1RNcHFlZ0dZU0xVeXVTZ1VTTmxYQS1PWWR2NzZKNndoNmR3Ti1BRTRIZFhXc3VuTG1BdkdlMy12SFowMXNKdW5tUE04b0pxWmJHNFFIYmFqUjZ3aTVVbUE?oc=5",
    "pub": "Wed, 23 Dec 2026 19:38:59 GMT"
   },
   {
-   "t": "USA und Israel haben für Iran »keinen unmittelbaren Plan« - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUEx3QnJiUDVXSGozV0RaUVV4V3JaRGxSZ0tmN1dXQmR3NWZydmV5S3RndS02a0xzdEV1NXFjdGVRd2ZQSFZJa3VqOWNOWmZPS20yVU5QVHlSY2FIZGFEQ3dWLW96MXAyOUtTSjVwRnVtT3R3Z3Q2YktPWGtDc2V2Um00ZWsyeVdhMng4aDZiQU4zS0NZSHNBMFM1bmpaMUlhd3laLUc4c3BEUnRWNGtIenpRQ2pJbWxUa2tvemIta08zWjROcXg4R2JWdWhjVzB0TFN5alpR?oc=5",
-   "pub": "Wed, 23 Dec 2026 06:15:00 GMT"
+   "t": "Eisenkot: Iran bei Treffen mit Trump wichtigstes Thema - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX0dkbEI0NktydTJJeF9ZcEpNRnB2dTNsd21vdDJMazEzU0Y2Qjc5UFVETjh5Q3NOZURrYW9EZG9tN2FYamtfQ1pPZG1VVl9wWFlTVUhrc0RYSnVSczBKWEk0RUtSUEZ4OWlrNjFNOG9acXhZQXNHNS1wMWM4TWFrYzh3?oc=5",
+   "pub": "Tue, 22 Dec 2026 01:59:00 GMT"
   }
  ]
 }
