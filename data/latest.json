@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-27T01:31:03Z",
+ "collected_at": "2026-12-27T08:51:52Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -35,16 +35,16 @@
    "chg1d_pct": -2.99
   },
   "GOLD": {
-   "price": 3646.7,
-   "chg1d_pct": 0.78
+   "price": 3651.5,
+   "chg1d_pct": 0.91
   },
   "SPX_FUT": {
-   "price": 7494.25,
-   "chg1d_pct": 0.71
+   "price": 7490.25,
+   "chg1d_pct": 0.66
   },
   "NAS_FUT": {
-   "price": 28272.5,
-   "chg1d_pct": 0.46
+   "price": 28246.5,
+   "chg1d_pct": 0.37
   }
  },
  "headlines": [
@@ -57,11 +57,6 @@
    "t": "Iran sieht keine Fortschritte bei Waffenstillstandsgesprächen: Was Teheran von den USA fordert - Berliner Zeitung",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHNxMzktbjk2QWVIWE9CZ0tHSllUNV9RU0FSRWhKREJicHNjYUlfYlpfV284dWdkVU1BV2hjREduZFc4UFNaVFFWWGd4Y2w0cVZjU1FlUlppOUNBTWg3aW91YzRCUlRwNGNBTEVoSm9ESy1sd0NIT1pGVXJtWXQwS1ZoeDljX2hXYlV4RDVCZXNYWHBUZzdVRVlGcWxmLTk5MnhkLTlrb2NsNnEySlhGSlB6blpaMzhGSVQ0SzlWUGVvU2pjOUI3T2VMdkJZbjNVZmxnNkMxZ2JuX3M?oc=5",
    "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
-  },
-  {
-   "t": "Grafiken zur US-Politik 2026: Donald Trump, Iran-Krieg, Kongresswahlen – Bilanz eines Jahres - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXViQUREcldobndMZENNNms3Vlh5TmRlS3Z0S1NlQWRlOF9LSkZja1k3b2IySzVXVmtpQzBndm5yRGY0blBNOGxRQ0RLNDRtYXllcTN0SE5NS0xvQ19TNGFrMkpKRmtoSThfdmYyRVY3OWFLSk1CcVBYajhTRFJKTzFvZ2tvZUJzM3RpdUVKSXVYTlYwQ2dDMmh0ZmVXRWpfclE?oc=5",
-   "pub": "Sat, 26 Dec 2026 20:16:29 GMT"
   },
   {
    "t": "Iran ruft zu Zurückhaltung auf: Miliz ruft zum Verlassen der Gegend um US-Botschaft in Irak auf - n-tv.de",
@@ -79,9 +74,9 @@
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
-   "t": "„Iran ist voller Gryffindors“: J.K. Rowling sendet Solidaritätsbotschaft an die Menschen im Iran - Rolling Stone",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2kweUw3Njh6RFFoUkxLOFQyaHlWbDloLVpfUHo3X3VoZ0ppVmwwdDB4R3VxaTVSa3JmRWdmTjZKb0g0NE10aFVOVm5jVDZCaEZsRlFrTUc2NjBlUGpUUEpCTnlnN0ptOTc1SnZFWld4RlRZT3VxOUZYaUhMTWh3eEpRM0lpNmZvZGw4Vw?oc=5",
-   "pub": "Sat, 26 Dec 2026 22:05:13 GMT"
+   "t": "Grafiken zur US-Politik 2026: Donald Trump, Iran-Krieg, Kongresswahlen – Bilanz eines Jahres - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXViQUREcldobndMZENNNms3Vlh5TmRlS3Z0S1NlQWRlOF9LSkZja1k3b2IySzVXVmtpQzBndm5yRGY0blBNOGxRQ0RLNDRtYXllcTN0SE5NS0xvQ19TNGFrMkpKRmtoSThfdmYyRVY3OWFLSk1CcVBYajhTRFJKTzFvZ2tvZUJzM3RpdUVKSXVYTlYwQ2dDMmh0ZmVXRWpfclE?oc=5",
+   "pub": "Sat, 26 Dec 2026 20:16:29 GMT"
   },
   {
    "t": "Eisenkot: Iran bei Treffen mit Trump wichtigstes Thema - ZDFheute",
@@ -89,14 +84,19 @@
    "pub": "Tue, 22 Dec 2026 01:59:00 GMT"
   },
   {
+   "t": "Reisejahr 2026: Iran-Krieg, EES-Start und neue EU-Fluggastrechte - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTRKVHNkRExMSWtlVWZ0bXB5cnFXN3JsV3VINk5EQ0d2aURweGZKVWgtZHhyUm5hZGgxQTNhYTFJMUpnc2QzWllQemVGRWlGMUtOX05CQWJlM2I3M2l4WVotTkNqdzBQSWFyNURnUGRlLWJlQzVHNDd2NnFFV2x3V1ZZaUFKbWFpU3JWMzlYR3hZQW13TkFyMl83NjdhUQ?oc=5",
+   "pub": "Sun, 27 Dec 2026 06:00:56 GMT"
+  },
+  {
    "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
    "pub": "Thu, 24 Dec 2026 17:33:56 GMT"
   },
   {
-   "t": "WM, Wal & Iran-Krieg: Das suchten die Deutschen 2026 bei Google - RTL.de",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUxjeUlGVGEzd1ZkdUw4OG1RbjJOTWcxY1NwU18yakZnVDh5aW10dmhka3JaU2hCbzY4QU9nRTgxNXRtaEJ0MHl6YkxIc1hyeXEybGtrUU9FQlY3b0JZWGtmTndhUmd0VEZDMng0U1BLVVluN18wanFVaTRpdDd5aVhEUEZMUzlZeFdYTHExcG9abDRjancyYUpBejFPT29W?oc=5",
-   "pub": "Sat, 26 Dec 2026 18:38:44 GMT"
+   "t": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUzRCdXNsWlVSLXVTdzNIOUNwcVJOOC03VU04YmtzVVJmMnpGeTQtR2ljdzFEME04aHdqMlVYR3M0cXZzUzlXOVpYZVJMNXBoR1VjNGxFWGl5Ql8wZ2ppRVVVRnE1UU9qZUk1dEY3V2RobUVDcUJpQWVGM2RHRHdnS09XV0ljQ0htb29xTFZKRWZLRl8wVTVtSGlZY0hILUpLY2ZnUFRyMHY2cFR4X1dILTdsaFlxazk0Qkh5LTZ0NFVIdnZEVXNucThsQ0wtcjgyMWlLdUlPNWszaTNsTGY3VWpfTm9zdlpqOXpXVzQySFl3bzRNVmtpbUZQTHU5MTdScFQ4?oc=5",
+   "pub": "Sun, 27 Dec 2026 07:42:00 GMT"
   },
   {
    "t": "Politische Hinrichtungen im Iran: Das Regime tötet, um zu beweisen, dass es lebt - DIE ZEIT",
