@@ -1,57 +1,62 @@
 {
- "collected_at": "2026-12-27T20:41:26Z",
+ "collected_at": "2026-12-28T01:08:30Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8625,
-   "chg1d_pct": -0.27
+   "price": 0.8619,
+   "chg1d_pct": -0.41
   },
   "USDJPY": {
-   "price": 161.8,
+   "price": 162.0,
    "chg1d_pct": 0.12
   },
   "GBPCAD": {
-   "price": 1.8342,
+   "price": 1.8341,
    "chg1d_pct": 0.14
   },
   "AUDJPY": {
-   "price": 105.349,
-   "chg1d_pct": 0.14
+   "price": 105.547,
+   "chg1d_pct": 0.33
   },
   "EURUSD": {
-   "price": 1.0696,
-   "chg1d_pct": 0.2
+   "price": 1.0705,
+   "chg1d_pct": 0.28
   },
   "GBPCHF": {
-   "price": 1.1036,
-   "chg1d_pct": 0.03
+   "price": 1.1021,
+   "chg1d_pct": -0.1
   },
   "WTI": {
-   "price": 80.63,
-   "chg1d_pct": -0.81
+   "price": 80.1,
+   "chg1d_pct": -1.03
   },
   "BRENT": {
-   "price": 87.94,
-   "chg1d_pct": -2.99
+   "price": 87.3,
+   "chg1d_pct": -3.85
   },
   "GOLD": {
-   "price": 3651.5,
-   "chg1d_pct": 0.91
+   "price": 3648.6,
+   "chg1d_pct": 0.05
   },
   "SPX_FUT": {
-   "price": 7490.25,
-   "chg1d_pct": 0.66
+   "price": 7475.5,
+   "chg1d_pct": -0.25
   },
   "NAS_FUT": {
-   "price": 28246.5,
-   "chg1d_pct": 0.37
+   "price": 28135.0,
+   "chg1d_pct": -0.49
   }
  },
  "headlines": [
   {
    "t": "Bericht der »New York Times«: U.S. Air Force war offenbar schlecht auf Irankrieg vorbereitet - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd0trbHNYaVVCV3c2SlFidnVfbnhOTkE3TE9WWnVWejJITk5WajhsaFYwcnpvNlVGX2NnaFJXZnc2cW8wWWVWVDNxZ1gwV1BOWWJSUVc0QnZjRTA2REwtOXkxRS1CbXJ0VHdDWkk4NG5CTlhpOE1sdDBydnpJVnlXOGhvQW1rZlBsUVNpVHI1alZyT0hUV1luQTYtQnM5Q3hJLU1VdnFHYWR2eklCald6ZFgxTkRWdnZJN29FMmVfclN4WGMwUlc4dmNaZEEtOW9BSTRMX3RsWURURk9xZHhJ?oc=5",
-   "pub": "Sun, 27 Dec 2026 20:07:00 GMT"
+   "pub": "Sun, 27 Dec 2026 18:48:00 GMT"
+  },
+  {
+   "t": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc055R1ZSWV9sanMxNTE3Z3VvWFZDRkViQW9QUy04amF2ODJBOTVVaTVHN1hHRmYtb0FUdE9vd3cxZUJKdGRlYU1yc0VuQndoQnJzRFpVcTJ4MXc5bWNVUVZnTEZzQ1VDLXVEYUdsV1FJY1VIajhVX2xQRXdWa2hsaU52Y1lPdUd4OHlaWHEyN25UTmFhZ2tWT0o0V1pQQ3V4?oc=5",
+   "pub": "Sun, 27 Dec 2026 23:34:29 GMT"
   },
   {
    "t": "Harry-Potter-Autorin J.K. Rowling bezeichnet viele Iraner als Gryffindors - SWR3",
@@ -69,6 +74,16 @@
    "pub": "Sun, 27 Dec 2026 19:43:01 GMT"
   },
   {
+   "t": "Iran sieht keine Fortschritte bei Waffenstillstandsgesprächen: Was Teheran von den USA fordert - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHNxMzktbjk2QWVIWE9CZ0tHSllUNV9RU0FSRWhKREJicHNjYUlfYlpfV284dWdkVU1BV2hjREduZFc4UFNaVFFWWGd4Y2w0cVZjU1FlUlppOUNBTWg3aW91YzRCUlRwNGNBTEVoSm9ESy1sd0NIT1pGVXJtWXQwS1ZoeDljX2hXYlV4RDVCZXNYWHBUZzdVRVlGcWxmLTk5MnhkLTlrb2NsNnEySlhGSlB6blpaMzhGSVQ0SzlWUGVvU2pjOUI3T2VMdkJZbjNVZmxnNkMxZ2JuX3M?oc=5",
+   "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
+  },
+  {
+   "t": "SPD-Außenpolitiker warnt vor US-Intervention auf Kuba - EU-Schwerbehinderung",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTIxME9fZHRkWFZvM1BUMWxicG5IY21aUy1QUmRhaG80YUtmUmVKTnJldDBsSXpHWWdKR2Zvay1TaVA2bWNCZm1JaHk5NXJBYkNxWU9zNU82MUk5QlhnRGtwd0Rpc1czdjZDRUR6V2JlMHRfY1o2bFo3cnZpcm1paXg5Mk04QTZNb0ZqaGV2MTBDN09LVDFRZWFhV0tMRTJkTVotYmU2R3llVlVsdjZ5QUJSTmxxbWp1MTVj?oc=5",
+   "pub": "Sun, 27 Dec 2026 23:10:00 GMT"
+  },
+  {
    "t": "Apple Japan: Neujahrsaktion bietet bis zu 48.000 Yen und Daruma-AirTag - BornCity",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXhlSDE0N1FvZ2dDd1kyS3RqSjhNUVRYMUR5M3RhVTR6cHV2eGc3ZXBMdHZsN2pfNVpaMmZFYU44VG9Ody04QnFFaE9CbmFJLVphQVlJZkxpX3BjTzlqcDVHREhacmJKSmpCVXoyX2QxajkyU0RkZUFGaHZBOThEY1FKVGd0UmNadGdYUlpFV3dlT0JfdVc0VURCQ3U?oc=5",
    "pub": "Sun, 27 Dec 2026 17:06:08 GMT"
@@ -79,29 +94,14 @@
    "pub": "Wed, 23 Dec 2026 05:58:24 GMT"
   },
   {
-   "t": "Iran sieht keine Fortschritte bei Waffenstillstandsgesprächen: Was Teheran von den USA fordert - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHNxMzktbjk2QWVIWE9CZ0tHSllUNV9RU0FSRWhKREJicHNjYUlfYlpfV284dWdkVU1BV2hjREduZFc4UFNaVFFWWGd4Y2w0cVZjU1FlUlppOUNBTWg3aW91YzRCUlRwNGNBTEVoSm9ESy1sd0NIT1pGVXJtWXQwS1ZoeDljX2hXYlV4RDVCZXNYWHBUZzdVRVlGcWxmLTk5MnhkLTlrb2NsNnEySlhGSlB6blpaMzhGSVQ0SzlWUGVvU2pjOUI3T2VMdkJZbjNVZmxnNkMxZ2JuX3M?oc=5",
-   "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
-  },
-  {
-   "t": "\"Die Hilferufe von Seeleuten reißen nicht ab\" - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDAxOGxEV2ZzR3VJOUpUamdwbFBNZld4NlFqb253OFBGTW1RNDFWZXJCTHd6dVk4RjByY2hFREdJV0FIbncwbEYtM3BCZnBXUy1JN2QzZEwwQ3NqTGctRTZTaG0yNzh0VGZlTmhGMTdlSmZvS3NpamtMa3Uxd1FDbW9tbEdmT3h3LVB2SHBLLTgzR3JQSlE?oc=5",
-   "pub": "Fri, 25 Dec 2026 14:32:28 GMT"
-  },
-  {
-   "t": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran - Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFmYU54S3IzdXpxVk9DU0htbVF5eUp6bFU3YjI0UWNLdWNLRV9OZWszS3oydmNtOEJHeGFheUhZMllGZDU3Nm85ZE5tV05MWkg3LWMyaWlSV216Ti1UZ1kxdVRZa1ZrQVpRbnBscGVHQlhyYlVWOUNFNlNsbUhldjdkc18tQmNIcHI0LWRIc0ZZSXhfN3RoLURfY0d2NFRCUThNUFctc1NTZw?oc=5",
-   "pub": "Thu, 24 Dec 2026 17:33:56 GMT"
-  },
-  {
    "t": "Iran hat offenbar Drohnen mit Nvidia-Chips gegen US-Armee eingesetzt - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMmR5SGI0aEtlYXlaMlp5dnNCR1ZmOTlOc0l0ZlN1U3hiRmRHQUtmWk5YUC1PWFpKSm1oZmdFcGY0dDZLQmZDYV8yUFpUSlNZQUVNU1IxbllrMElqUDkwNzh2QjJTU1l5ZVd2VVRNejVQTE43WlBubHdBdHo2SjZVRWJBMGFJU3drVXIxVWN6dVhXWFVjSUd0eW1CVU9xckxadU5LcDNWYmg2OWgtMDlfM1FQUS00ZTgwT19YN3BsN0F4enNJbWt0Q2ZMc0F3N3A4MlpoUUg3QkhranYyLVE?oc=5",
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
-   "t": "Politische Hinrichtungen im Iran: Das Regime tötet, um zu beweisen, dass es lebt - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJFWnVUekFzOGV2Z0xwUG40MDNMVUphVGdaWWJSMm0tZ3dUSFBZREtIcWUyZ1d3ckVRV19FTklXTmxkajg4Z3lPa1RNcHFlZ0dZU0xVeXVTZ1VTTmxYQS1PWWR2NzZKNndoNmR3Ti1BRTRIZFhXc3VuTG1BdkdlMy12SFowMXNKdW5tUE04b0pxWmJHNFFIYmFqUjZ3aTVVbUE?oc=5",
-   "pub": "Wed, 23 Dec 2026 19:38:59 GMT"
+   "t": "Frauen-Spiel im Iran: Dieser Elfer ist schlimm, aber es wird schlimmer - BILD",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk1WNXIyaUFnY051X08tVW81ZzYzQlRHZjhOWFNQekROTWhncWhWYjNjQy1Ha3JlWTB5Q1Z3TVV6OTExakNNQnVKdTJ3UXFUeUtHU0dTbE5fSEpOejh1TzlTSUpiMXdBd1ZRR0ZEYWZTNjBSOEhYMlRVeC1zWi1NWjhqVGtfU0ZSRTFYc3UxR29YYzFYWjR6ZnlmT2lBS3hHRUhqZGtNWkZlS2dzMnVnWG5ZV18yOUUyR2t4bDdCNnpCaWpUcUpz?oc=5",
+   "pub": "Sat, 26 Dec 2026 19:28:34 GMT"
   },
   {
    "t": "Eisenkot: Iran bei Treffen mit Trump wichtigstes Thema - ZDFheute",
