@@ -1,62 +1,67 @@
 {
- "collected_at": "2026-12-28T01:08:30Z",
+ "collected_at": "2026-12-28T08:09:24Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8619,
-   "chg1d_pct": -0.41
+   "price": 0.8656,
+   "chg1d_pct": 0.02
   },
   "USDJPY": {
-   "price": 162.0,
-   "chg1d_pct": 0.12
+   "price": 162.791,
+   "chg1d_pct": 0.61
   },
   "GBPCAD": {
-   "price": 1.8341,
-   "chg1d_pct": 0.14
+   "price": 1.8321,
+   "chg1d_pct": 0.03
   },
   "AUDJPY": {
-   "price": 105.547,
-   "chg1d_pct": 0.33
+   "price": 105.511,
+   "chg1d_pct": 0.29
   },
   "EURUSD": {
-   "price": 1.0705,
-   "chg1d_pct": 0.28
+   "price": 1.0679,
+   "chg1d_pct": 0.04
   },
   "GBPCHF": {
-   "price": 1.1021,
-   "chg1d_pct": -0.1
+   "price": 1.1043,
+   "chg1d_pct": 0.1
   },
   "WTI": {
-   "price": 80.1,
-   "chg1d_pct": -1.03
+   "price": 81.38,
+   "chg1d_pct": 0.56
   },
   "BRENT": {
-   "price": 87.3,
-   "chg1d_pct": -3.85
+   "price": 88.61,
+   "chg1d_pct": -2.41
   },
   "GOLD": {
-   "price": 3648.6,
-   "chg1d_pct": 0.05
+   "price": 3609.0,
+   "chg1d_pct": -1.03
   },
   "SPX_FUT": {
-   "price": 7475.5,
-   "chg1d_pct": -0.25
+   "price": 7451.5,
+   "chg1d_pct": -0.57
   },
   "NAS_FUT": {
-   "price": 28135.0,
-   "chg1d_pct": -0.49
+   "price": 27920.0,
+   "chg1d_pct": -1.25
   }
  },
  "headlines": [
+  {
+   "t": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc055R1ZSWV9sanMxNTE3Z3VvWFZDRkViQW9QUy04amF2ODJBOTVVaTVHN1hHRmYtb0FUdE9vd3cxZUJKdGRlYU1yc0VuQndoQnJzRFpVcTJ4MXc5bWNVUVZnTEZzQ1VDLXVEYUdsV1FJY1VIajhVX2xQRXdWa2hsaU52Y1lPdUd4OHlaWHEyN25UTmFhZ2tWT0o0V1pQQ3V4?oc=5",
+   "pub": "Sun, 27 Dec 2026 23:34:29 GMT"
+  },
   {
    "t": "Bericht der »New York Times«: U.S. Air Force war offenbar schlecht auf Irankrieg vorbereitet - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd0trbHNYaVVCV3c2SlFidnVfbnhOTkE3TE9WWnVWejJITk5WajhsaFYwcnpvNlVGX2NnaFJXZnc2cW8wWWVWVDNxZ1gwV1BOWWJSUVc0QnZjRTA2REwtOXkxRS1CbXJ0VHdDWkk4NG5CTlhpOE1sdDBydnpJVnlXOGhvQW1rZlBsUVNpVHI1alZyT0hUV1luQTYtQnM5Q3hJLU1VdnFHYWR2eklCald6ZFgxTkRWdnZJN29FMmVfclN4WGMwUlc4dmNaZEEtOW9BSTRMX3RsWURURk9xZHhJ?oc=5",
    "pub": "Sun, 27 Dec 2026 18:48:00 GMT"
   },
   {
-   "t": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc055R1ZSWV9sanMxNTE3Z3VvWFZDRkViQW9QUy04amF2ODJBOTVVaTVHN1hHRmYtb0FUdE9vd3cxZUJKdGRlYU1yc0VuQndoQnJzRFpVcTJ4MXc5bWNVUVZnTEZzQ1VDLXVEYUdsV1FJY1VIajhVX2xQRXdWa2hsaU52Y1lPdUd4OHlaWHEyN25UTmFhZ2tWT0o0V1pQQ3V4?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:34:29 GMT"
+   "t": "Bericht der „New York Times“: Zu wenig Munition, zu wenig Personal – Iran-Krieg offenbart Defizite der US-Armee - WELT",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcC04R0NFQXZVOHEydUptZldZNm9NWWlLUXI0M0NJWFgtbXAyV0JWZ3doTFBPeFpfVno0d2tidjhwd1FiUWU2dVoxMGdqV3pvdjJ5ODJIY3Q5VG5iUVZvX3h4MWhuMGRCRXpRVzNnclJjRHg1cy11ZTZLZFlGbndRLXN5TGRyYXMxMEtxb21IRTVFUTRjSjdydUhjQWtBU1BlZlNpNElEVVpmTjFySjBDcGZ5bzZtTmxsZUk4WndRVmV2bENxMXpzTFJfMmhHM1ZKR0UxamQtQVg1NGd2bHJIYnQwRndGVVp2TGFVTUhJd3UycGNlZmVQb1RMMG1JTEZ2QXdqQmdCLU9PZw?oc=5",
+   "pub": "Sun, 27 Dec 2026 20:03:11 GMT"
   },
   {
    "t": "Harry-Potter-Autorin J.K. Rowling bezeichnet viele Iraner als Gryffindors - SWR3",
@@ -64,9 +69,9 @@
    "pub": "Sun, 27 Dec 2026 14:48:48 GMT"
   },
   {
-   "t": "Bericht der „New York Times“: Zu wenig Munition, zu wenig Personal – Iran-Krieg offenbart Defizite der US-Armee - WELT",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcC04R0NFQXZVOHEydUptZldZNm9NWWlLUXI0M0NJWFgtbXAyV0JWZ3doTFBPeFpfVno0d2tidjhwd1FiUWU2dVoxMGdqV3pvdjJ5ODJIY3Q5VG5iUVZvX3h4MWhuMGRCRXpRVzNnclJjRHg1cy11ZTZLZFlGbndRLXN5TGRyYXMxMEtxb21IRTVFUTRjSjdydUhjQWtBU1BlZlNpNElEVVpmTjFySjBDcGZ5bzZtTmxsZUk4WndRVmV2bENxMXpzTFJfMmhHM1ZKR0UxamQtQVg1NGd2bHJIYnQwRndGVVp2TGFVTUhJd3UycGNlZmVQb1RMMG1JTEZ2QXdqQmdCLU9PZw?oc=5",
-   "pub": "Sun, 27 Dec 2026 20:03:11 GMT"
+   "t": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUzRCdXNsWlVSLXVTdzNIOUNwcVJOOC03VU04YmtzVVJmMnpGeTQtR2ljdzFEME04aHdqMlVYR3M0cXZzUzlXOVpYZVJMNXBoR1VjNGxFWGl5Ql8wZ2ppRVVVRnE1UU9qZUk1dEY3V2RobUVDcUJpQWVGM2RHRHdnS09XV0ljQ0htb29xTFZKRWZLRl8wVTVtSGlZY0hILUpLY2ZnUFRyMHY2cFR4X1dILTdsaFlxazk0Qkh5LTZ0NFVIdnZEVXNucThsQ0wtcjgyMWlLdUlPNWszaTNsTGY3VWpfTm9zdlpqOXpXVzQySFl3bzRNVmtpbUZQTHU5MTdScFQ4?oc=5",
+   "pub": "Mon, 28 Dec 2026 06:26:00 GMT"
   },
   {
    "t": "Trump stürzte US-Militär völlig unvorbereitet in den Iran-Krieg - BILD",
@@ -79,14 +84,14 @@
    "pub": "Sat, 26 Dec 2026 10:59:02 GMT"
   },
   {
-   "t": "SPD-Außenpolitiker warnt vor US-Intervention auf Kuba - EU-Schwerbehinderung",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTIxME9fZHRkWFZvM1BUMWxicG5IY21aUy1QUmRhaG80YUtmUmVKTnJldDBsSXpHWWdKR2Zvay1TaVA2bWNCZm1JaHk5NXJBYkNxWU9zNU82MUk5QlhnRGtwd0Rpc1czdjZDRUR6V2JlMHRfY1o2bFo3cnZpcm1paXg5Mk04QTZNb0ZqaGV2MTBDN09LVDFRZWFhV0tMRTJkTVotYmU2R3llVlVsdjZ5QUJSTmxxbWp1MTVj?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:10:00 GMT"
+   "t": "Yen-Carry-Trade 2027: Bei 158 Yen kippt die Rechnung - AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwcmstcU13NmxGckpObEc1V0JLcWZZNjVlRkJMU3NmdmJ2TGpXWkN5QXNyX2hfa2dFb0xSMFU2QXRQQ29ENDFabTh4bXYwdlg5dE1QcjNVZk95NEtKSGZLaXdiclhvUzYzZHJxTXVEWXNjTDJxN3RneENiczZ1dw?oc=5",
+   "pub": "Mon, 28 Dec 2026 06:54:17 GMT"
   },
   {
-   "t": "Apple Japan: Neujahrsaktion bietet bis zu 48.000 Yen und Daruma-AirTag - BornCity",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXhlSDE0N1FvZ2dDd1kyS3RqSjhNUVRYMUR5M3RhVTR6cHV2eGc3ZXBMdHZsN2pfNVpaMmZFYU44VG9Ody04QnFFaE9CbmFJLVphQVlJZkxpX3BjTzlqcDVHREhacmJKSmpCVXoyX2QxajkyU0RkZUFGaHZBOThEY1FKVGd0UmNadGdYUlpFV3dlT0JfdVc0VURCQ3U?oc=5",
-   "pub": "Sun, 27 Dec 2026 17:06:08 GMT"
+   "t": "Aktuelle Lage im Persischen Golf: Tägliches Update zu festgesetzten Öl-Tankern - RND.de",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1Zmdmx4Q3N2d0Z5T1laVXRkNkd6RGlKRDZqNTBQaGljYkRCbnZaQnVFODBJQVZOTFhwWEhFR052ZUNQZUFPQXp1azZXVXVuUUNURW5XN09OWG5XcEVDQTl1Rm1FVGh6RnpfZ3czVDBXNlNRR2ZMVVA5cXVVOEpiNFRSRDVzQ0pKYndONkZYbl9odTNVR1hBRVBYT2xieWJQUXd4WWQtUFp6clNvNnNONmx6RWphNXVjTXBaMDZCSWxOSFpQQ2c?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:48:05 GMT"
   },
   {
    "t": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran - DIE ZEIT",
@@ -99,14 +104,9 @@
    "pub": "Thu, 24 Dec 2026 06:41:00 GMT"
   },
   {
-   "t": "Frauen-Spiel im Iran: Dieser Elfer ist schlimm, aber es wird schlimmer - BILD",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk1WNXIyaUFnY051X08tVW81ZzYzQlRHZjhOWFNQekROTWhncWhWYjNjQy1Ha3JlWTB5Q1Z3TVV6OTExakNNQnVKdTJ3UXFUeUtHU0dTbE5fSEpOejh1TzlTSUpiMXdBd1ZRR0ZEYWZTNjBSOEhYMlRVeC1zWi1NWjhqVGtfU0ZSRTFYc3UxR29YYzFYWjR6ZnlmT2lBS3hHRUhqZGtNWkZlS2dzMnVnWG5ZV18yOUUyR2t4bDdCNnpCaWpUcUpz?oc=5",
-   "pub": "Sat, 26 Dec 2026 19:28:34 GMT"
-  },
-  {
-   "t": "Eisenkot: Iran bei Treffen mit Trump wichtigstes Thema - ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX0dkbEI0NktydTJJeF9ZcEpNRnB2dTNsd21vdDJMazEzU0Y2Qjc5UFVETjh5Q3NOZURrYW9EZG9tN2FYamtfQ1pPZG1VVl9wWFlTVUhrc0RYSnVSczBKWEk0RUtSUEZ4OWlrNjFNOG9acXhZQXNHNS1wMWM4TWFrYzh3?oc=5",
-   "pub": "Tue, 22 Dec 2026 01:59:00 GMT"
+   "t": "Bank of Japan: Der schwache Yen machte Warten riskant - AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWhlZFU3VVVSM0NkVUM0LThtV1ROTEczNHJrcEl1cjZmTUVyVkxQNjZNbjI4OG5LNXZqSGZMNG1wNzYzTEpvTlQtdXU4SXIyaTZ5R1lTdjJuekZRLVlTMGVBYXkwcXptdjVqREpyYkxxNmItUHJQd1E4UUdRMVhMQlVPS2hYWVN2WFFzNUlqdUU?oc=5",
+   "pub": "Mon, 28 Dec 2026 06:02:45 GMT"
   }
  ]
 }
