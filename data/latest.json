@@ -1,67 +1,72 @@
 {
- "collected_at": "2026-12-29T02:25:26Z",
+ "collected_at": "2026-12-29T11:02:34Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.865,
-   "chg1d_pct": 0.29
+   "price": 0.8659,
+   "chg1d_pct": 0.4
   },
   "USDJPY": {
-   "price": 162.708,
-   "chg1d_pct": 0.49
+   "price": 162.723,
+   "chg1d_pct": 0.5
   },
   "GBPCAD": {
-   "price": 1.8348,
-   "chg1d_pct": 0.03
+   "price": 1.8374,
+   "chg1d_pct": 0.17
   },
   "AUDJPY": {
-   "price": 105.926,
-   "chg1d_pct": 0.51
+   "price": 106.05,
+   "chg1d_pct": 0.62
   },
   "EURUSD": {
-   "price": 1.0676,
-   "chg1d_pct": -0.21
+   "price": 1.0679,
+   "chg1d_pct": -0.18
   },
   "GBPCHF": {
-   "price": 1.1056,
-   "chg1d_pct": 0.26
+   "price": 1.1074,
+   "chg1d_pct": 0.42
   },
   "WTI": {
-   "price": 80.44,
-   "chg1d_pct": 0.69
+   "price": 80.49,
+   "chg1d_pct": 0.75
   },
   "BRENT": {
-   "price": 88.56,
-   "chg1d_pct": -1.76
+   "price": 88.55,
+   "chg1d_pct": -1.77
   },
   "GOLD": {
-   "price": 3608.9,
-   "chg1d_pct": 0.16
+   "price": 3606.8,
+   "chg1d_pct": 0.1
   },
   "SPX_FUT": {
-   "price": 7472.75,
-   "chg1d_pct": -0.1
+   "price": 7474.25,
+   "chg1d_pct": -0.08
   },
   "NAS_FUT": {
-   "price": 28161.75,
-   "chg1d_pct": -0.08
+   "price": 28129.75,
+   "chg1d_pct": -0.2
   }
  },
  "headlines": [
   {
-   "t": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWEtidlRGd0NseWNtU3daUUdwa1NWZVIxazVuVU52QWR6MUdGRXVBdkRlMEttMlNMSm1xUGZoZVg5YXdNNUlMVUxuNzFPUnV2VHRVY3J4TWRmREdWZERYVEU5WkxqYTM4N05wMThZRmp0OUNzbHhJcEgxNzRNZWc5bm0xbUpibExvckhvUGZ2RG4yb093LXk0aktzcHVnaXFVOV9VS3ZBSlFWd0c1MDdwRWQ3T2s4MkpnWGxGZ2dqWVB3amlXdmYtVEd6cWFvdDhxQi14VElUbmhKcEE?oc=5",
-   "pub": "Mon, 28 Dec 2026 17:43:00 GMT"
+   "t": "Iran: Inhaftierter Deutscher und Mitgefangene richten Hilferuf an Europa - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMl9YUFhfTzNPQ1pzN0EzdW9SRzhlWXBoQTRPeDl5SmJnejNjandydDlVaDJseUpBby1IT285MDZFYXA5RXlfdXc5RmxFdng5eXEtV0pHTHNoYlVhamtlOTZNTVI4bF92U1RMbER2V19naVpiYVlXME5GLUdJcVByemRnc29HVlNsZHdNSkxQWFM0RjNEQzZpcXZsT21VYjgwUk1CMy1MQlRxamR4ODB1ZkJsTFJTcFVoNndEN1FoMmVXckYxLThrNjNyaWJ0cGNlX242ZA?oc=5",
+   "pub": "Mon, 28 Dec 2026 23:19:00 GMT"
   },
   {
-   "t": "Inhaftiert im Iran: Deutscher und drei Mitgefangene bitten in „Akt der Verzeiflung“ um Hilfe - Tagesspiegel",
+   "t": "Inhaftiert im Iran: Deutscher und drei Mitgefangene bitten in „Akt der Verzweiflung“ um Hilfe - Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0oxQVJoaGlndDYwckRtS2I0TDFrMEVSdzFnSG1teERLYkdWQlh4OGR5d1JySmVVa0xud2xxQ01GdHpwTjNnb0NmQk5UVi1wbDRxV2dKWjA0T2tMeWkwSktVU3FjcnlqQy01SkFrVDAtY2VSdExwRzcxYzhFS21TVFBnWV84UWRYRXVoVDdraVRDMnA1c3plemstSnRfUTU2NGJXNF9OdDlqWlBjcTZUa25uWWUzaVhDTVJLekt2TVRvUkxBWUpxaExZSkEtMDU3WnY4OUVWLUNFV1I3eHFQdA?oc=5",
    "pub": "Mon, 28 Dec 2026 19:16:58 GMT"
   },
   {
-   "t": "Luftwaffen-Major soll mit Geheiminformationen über Iran-Krieg 52.000 Dollar verdient haben - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXB1Mm92Wm5uX2dLZm91NXA2ZkdQTFZYY2M0Y1lRUTBha0M4YzZoMVI5eWkxQmM2TU5tS21wLUlOXzQ5eUFoRzhxcDdsU2RPdmFXNmY0LXJXT2NZeEMyeTh2UG5Qc1pQNXlQMU83WFJZRHVEYjhjUHpQNW5kbmhpUk1rYXZieDhxOENmb2lsdXdQREVvbmU0NGxrdlR3VEVxSElSRnF4aVQ5blRjelpmdVFuZ2tWUjR5TmZLYWhVT0RoQjVsQUNVTjlOeXF3MVlG?oc=5",
-   "pub": "Mon, 28 Dec 2026 10:28:00 GMT"
+   "t": "Beste Nebenrolle - IPG Journal",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmJ4cGNKWEt3d2ZxOUdpc0R4clgyZElKMndIM2dFem5kcFYxZ3ZpZ2c1U2I0cUNKWkhGOThuNEx5b3QzY2xHYjUtX0M0N3I5UmlzVDhnREJ2Z2gwWUpVc0w2TlNFOE5LcGUyWS1wSkstTWpDSFQ2OFo0WTc3TFh4R1E1Q18?oc=5",
+   "pub": "Tue, 29 Dec 2026 09:38:00 GMT"
+  },
+  {
+   "t": "Trump droht Iran mit Angriff auf Atomanlage - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWJQbzlSZFpmbktlUHhwSGI0QmRWWWozZU5uMW5weGlXcFpZeW1fUHhiN0JKYjFldHVLdFNGZlBlTF9FMFNCZUhGWU5xbm5TZW82UkNrcy1laGxVckNfYzVDeGEzaFIxOWJZNUFKYmNwMWp6bVFvbk9aWUtzMWMwQ0RJZTZfTW5faVB4TWZVNXRXUQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 10:41:00 GMT"
   },
   {
    "t": "Iran: Im Iran inhaftierte Europäer bitten in Brief um Hilfe bei Freilassung - DIE ZEIT",
@@ -69,29 +74,14 @@
    "pub": "Mon, 28 Dec 2026 22:05:37 GMT"
   },
   {
-   "t": "Brief von Vance und Bessent: Iran lehnt US-Gesprächsangebot ab - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFA5ejAzZkp1QTNKbVozRUpQZnRaaWU0NzZrMGhraTBQblhNNGZERG9ueHFycXdsRjBIaXF1cUxMRmpPbkQxZlBVaVRxR1Q4aF9WLVpmSWFsbm01TjlYMW9GSTRjaHQ0MGtvU3hXQzNBNEZVaUhNMUwzYTNmc0Mtb18wMlg?oc=5",
-   "pub": "Mon, 28 Dec 2026 14:19:09 GMT"
-  },
-  {
-   "t": "Iran verurteilt Angriff auf Kuba - tagesschau.de",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aR0VTODZ3WHcycE1JYjAwOE9pbUV6OEhlVGJFNzlkYTBRNEp3RkdXWUIxNEJSTkpPalVTOXdFWjA1czhEVXNmSDc5SFhsNkNCVlRicTlDYlZGR1ItUXRMRl9OQlM0VGlHUjFIX0VB?oc=5",
-   "pub": "Mon, 28 Dec 2026 11:50:46 GMT"
-  },
-  {
    "t": "\"Alles, was in unserem Leben wichtig war, wurde uns genommen\": Hilferuf von Serkan Eren aus iranischem Gefängnis - SWR",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ05zUFB5OVV4Q1F4MUhSVWxMaW1WZ3htNUtfZi1WYmx3SFV1NFZKbXp2MW1uQkVNclNEZVEzNXZBTmxpZ1YyeWtlVm9BZmlld0ozcTNQbnV2VXpEb1cxMklsNl9wbkx6b2g1RVpGNVNHZ094NERLWTdfWnN0ODlYd09CYjVfNHdzVjR5OXp1RDBEOG1VNE1TdVZIejBWcXFyeC1JX0JnUQ?oc=5",
    "pub": "Mon, 28 Dec 2026 14:58:00 GMT"
   },
   {
-   "t": "Die USA haben in einem Brief nach direkten Verhandlungen mit Iran gefragt – Teheran lehnt ab - NZZ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVJITUd6SkVjRlUzcXU4Y3dqWHE0cHFMZGZPZTluei1fckdwQWtXN1BFRURsTy1BOGpBVzV5Zk5zNnIza09KQnZiZEJLdHFnd1FteWl4MU5LNDBXQ3JmbmN2Mm9uRG5sZ2htNnZRNXgteGhoTXdiVWwwRVlPTTFuLXJwVVkyNUc0MGV4V3NDVF9SeERnOGJRR1BMWQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 13:31:49 GMT"
-  },
-  {
-   "t": "Kampfdrohnen aus dem Modellbau: Iran umgeht Sanktionen - ESUT - Europäische Sicherheit & Technik",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQzhERlg2Wml2a3JEM0dwYUdYQU9ybVRKY3MySHJMS3lzZW0wMjg3YnFmakU1ZGRQYTdOZDBZNWdxNjFMTlVIMzByLUoyMGNvazJ0OVdMTDdzRmhJc3dsMHRMXzRJVkpRUFpiMEcydDVYM0NpVS1j?oc=5",
-   "pub": "Mon, 28 Dec 2026 15:51:53 GMT"
+   "t": "Brief von Vance und Bessent: Iran lehnt US-Gesprächsangebot ab - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFA5ejAzZkp1QTNKbVozRUpQZnRaaWU0NzZrMGhraTBQblhNNGZERG9ueHFycXdsRjBIaXF1cUxMRmpPbkQxZlBVaVRxR1Q4aF9WLVpmSWFsbm01TjlYMW9GSTRjaHQ0MGtvU3hXQzNBNEZVaUhNMUwzYTNmc0Mtb18wMlg?oc=5",
+   "pub": "Mon, 28 Dec 2026 14:19:09 GMT"
   },
   {
    "t": "Bericht der „New York Times“: Zu wenig Munition, zu wenig Personal – Iran-Krieg offenbart Defizite der US-Armee - WELT",
@@ -99,14 +89,24 @@
    "pub": "Sun, 27 Dec 2026 20:03:11 GMT"
   },
   {
-   "t": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUzRCdXNsWlVSLXVTdzNIOUNwcVJOOC03VU04YmtzVVJmMnpGeTQtR2ljdzFEME04aHdqMlVYR3M0cXZzUzlXOVpYZVJMNXBoR1VjNGxFWGl5Ql8wZ2ppRVVVRnE1UU9qZUk1dEY3V2RobUVDcUJpQWVGM2RHRHdnS09XV0ljQ0htb29xTFZKRWZLRl8wVTVtSGlZY0hILUpLY2ZnUFRyMHY2cFR4X1dILTdsaFlxazk0Qkh5LTZ0NFVIdnZEVXNucThsQ0wtcjgyMWlLdUlPNWszaTNsTGY3VWpfTm9zdlpqOXpXVzQySFl3bzRNVmtpbUZQTHU5MTdScFQ4?oc=5",
-   "pub": "Mon, 28 Dec 2026 18:48:00 GMT"
+   "t": "Iran verurteilt Angriff auf Kuba - tagesschau.de",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aR0VTODZ3WHcycE1JYjAwOE9pbUV6OEhlVGJFNzlkYTBRNEp3RkdXWUIxNEJSTkpPalVTOXdFWjA1czhEVXNmSDc5SFhsNkNCVlRicTlDYlZGR1ItUXRMRl9OQlM0VGlHUjFIX0VB?oc=5",
+   "pub": "Mon, 28 Dec 2026 11:50:46 GMT"
   },
   {
-   "t": "Teheran fordert Ende der Seeblockade Iran will erst nach Aufhebung der Sanktionen mit den USA verhandeln - Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSWR1cVVQakdHS21vc3dPYURxd2IzOWtpQnhGNU0wczBRanNvOHdFS0FQS2RqdlFQbEVsZ1hWU3B5VUIzS3U5QmVNc09KQkg2MnU3aU5mZDlyMXRBMDJHc1VWcHI1bUJWellMRkJiLUd5Mm9sSlhiMVZhbTI5cTNsRVRtU1hrZWpIV2pWSllQdHdrY2I3S0llY3ZFTGZTTjhXVy04a0hRc0FZWDM2NGxnQ3ZsRnBlQTdIOG1RaklDczRtSHRHZzBSNlAyTzNtSURJWVE1NFRaUFBSdGJ4a1VHT3lSUE1OM1FnQVlUNE1fMUxUc0RI?oc=5",
-   "pub": "Mon, 28 Dec 2026 12:33:29 GMT"
+   "t": "Ein Jahr ohne Maduro: Wohin steuert Venezuela nach der US-Intervention? - WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTZfLWQ2ZEdmUU5ibElrT0xqYlJEYjBIYXRpWHhxdE1DUGtVZTdJaG9Gc19kZ0xsTzlxSkVZM2x2bDgtRTBvMU1kS3dMdWhFRkcwSHlhQmdCeHNhbjVpN1BoOE9yOFA5MkptaTYtRVVROWFBQVVLR1FhdnB1bkN2OHVCSFljRnNVWXV0RjdQUkkyZGlnbzMtNTlnSFEzcnAxTTVaSXpfczc1TjczWVMyRmxGVzdJMlRPQWtaUQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 07:43:00 GMT"
+  },
+  {
+   "t": "Am Ölmarkt ist Trumps Iran-Krieg das Ereignis des Jahres (29.12.2026) - esyoil",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjdzcFhPcU5BTkwzelZzS09FenJVRmZrTlZmVEowZGVYQUMtOGJRVFd2RkVqNmlpdFZ3b2dFY3JfVWswSG1PeHVVUmZ3T0dJRm9PemVESzJ2WFNJdG45YnVicVBvSTlpVkxTWVlkYzdtLXRDczlCUEtvT2x5Y3h0RS1GaDczbDRmb29DZHJqcUJla1R1OHFOeDVQdw?oc=5",
+   "pub": "Tue, 29 Dec 2026 09:28:00 GMT"
+  },
+  {
+   "t": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWEtidlRGd0NseWNtU3daUUdwa1NWZVIxazVuVU52QWR6MUdGRXVBdkRlMEttMlNMSm1xUGZoZVg5YXdNNUlMVUxuNzFPUnV2VHRVY3J4TWRmREdWZERYVEU5WkxqYTM4N05wMThZRmp0OUNzbHhJcEgxNzRNZWc5bm0xbUpibExvckhvUGZ2RG4yb093LXk0aktzcHVnaXFVOV9VS3ZBSlFWd0c1MDdwRWQ3T2s4MkpnWGxGZ2dqWVB3amlXdmYtVEd6cWFvdDhxQi14VElUbmhKcEE?oc=5",
+   "pub": "Mon, 28 Dec 2026 17:43:00 GMT"
   }
  ]
 }
