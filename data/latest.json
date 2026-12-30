@@ -1,50 +1,50 @@
 {
- "collected_at": "2026-12-29T18:51:09Z",
+ "collected_at": "2026-12-30T00:40:19Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8683,
-   "chg1d_pct": 0.67
+   "price": 0.8674,
+   "chg1d_pct": 0.31
   },
   "USDJPY": {
-   "price": 162.716,
-   "chg1d_pct": 0.5
+   "price": 162.738,
+   "chg1d_pct": 0.1
   },
   "GBPCAD": {
-   "price": 1.8336,
-   "chg1d_pct": -0.03
+   "price": 1.8343,
+   "chg1d_pct": 0.06
   },
   "AUDJPY": {
-   "price": 105.716,
-   "chg1d_pct": 0.31
+   "price": 105.698,
+   "chg1d_pct": -0.19
   },
   "EURUSD": {
    "price": 1.0633,
-   "chg1d_pct": -0.61
+   "chg1d_pct": -0.4
   },
   "GBPCHF": {
-   "price": 1.1053,
-   "chg1d_pct": 0.23
+   "price": 1.1043,
+   "chg1d_pct": -0.05
   },
   "WTI": {
-   "price": 78.93,
-   "chg1d_pct": -1.2
+   "price": 78.71,
+   "chg1d_pct": -1.48
   },
   "BRENT": {
-   "price": 87.12,
-   "chg1d_pct": -3.36
+   "price": 86.92,
+   "chg1d_pct": -3.58
   },
   "GOLD": {
-   "price": 3561.1,
-   "chg1d_pct": -1.17
+   "price": 3555.0,
+   "chg1d_pct": -1.33
   },
   "SPX_FUT": {
-   "price": 7441.25,
-   "chg1d_pct": -0.52
+   "price": 7449.75,
+   "chg1d_pct": -0.41
   },
   "NAS_FUT": {
-   "price": 28014.25,
-   "chg1d_pct": -0.6
+   "price": 27992.75,
+   "chg1d_pct": -0.68
   }
  },
  "headlines": [
@@ -59,14 +59,14 @@
    "pub": "Tue, 29 Dec 2026 10:41:00 GMT"
   },
   {
+   "t": "Trump zu Kuba: Brisant ist sein Vergleich mit dem Iran - AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUN4bVRMSm84c1dxT01wUWRvcmVuZmVyd2dnRkFxbklTZDlqRTdlOTFJMlVDdkUxNVRzbVZqazVYTjVVWTZLWnJNSVVDRGQtYWNhQkROUlNKTnBLVF9rSlpZc3p1YW95Qk1aaEV3SUFmcm9lUThqN3I1WnhMSmZVS3ItZy1UWnl4UlhMag?oc=5",
+   "pub": "Tue, 29 Dec 2026 17:53:28 GMT"
+  },
+  {
    "t": "Iran: Inhaftierter Deutscher und Mitgefangene richten Hilferuf an Europa - Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMl9YUFhfTzNPQ1pzN0EzdW9SRzhlWXBoQTRPeDl5SmJnejNjandydDlVaDJseUpBby1IT285MDZFYXA5RXlfdXc5RmxFdng5eXEtV0pHTHNoYlVhamtlOTZNTVI4bF92U1RMbER2V19naVpiYVlXME5GLUdJcVByemRnc29HVlNsZHdNSkxQWFM0RjNEQzZpcXZsT21VYjgwUk1CMy1MQlRxamR4ODB1ZkJsTFJTcFVoNndEN1FoMmVXckYxLThrNjNyaWJ0cGNlX242ZA?oc=5",
    "pub": "Mon, 28 Dec 2026 23:19:00 GMT"
-  },
-  {
-   "t": "Inhaftiert im Iran: Deutscher und drei Mitgefangene bitten in „Akt der Verzweiflung“ um Hilfe - Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0oxQVJoaGlndDYwckRtS2I0TDFrMEVSdzFnSG1teERLYkdWQlh4OGR5d1JySmVVa0xud2xxQ01GdHpwTjNnb0NmQk5UVi1wbDRxV2dKWjA0T2tMeWkwSktVU3FjcnlqQy01SkFrVDAtY2VSdExwRzcxYzhFS21TVFBnWV84UWRYRXVoVDdraVRDMnA1c3plemstSnRfUTU2NGJXNF9OdDlqWlBjcTZUa25uWWUzaVhDTVJLekt2TVRvUkxBWUpxaExZSkEtMDU3WnY4OUVWLUNFV1I3eHFQdA?oc=5",
-   "pub": "Mon, 28 Dec 2026 19:16:58 GMT"
   },
   {
    "t": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet - DIE ZEIT",
@@ -74,9 +74,19 @@
    "pub": "Sun, 27 Dec 2026 23:34:29 GMT"
   },
   {
+   "t": "Inhaftiert im Iran: Deutscher und drei Mitgefangene bitten in „Akt der Verzweiflung“ um Hilfe - Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0oxQVJoaGlndDYwckRtS2I0TDFrMEVSdzFnSG1teERLYkdWQlh4OGR5d1JySmVVa0xud2xxQ01GdHpwTjNnb0NmQk5UVi1wbDRxV2dKWjA0T2tMeWkwSktVU3FjcnlqQy01SkFrVDAtY2VSdExwRzcxYzhFS21TVFBnWV84UWRYRXVoVDdraVRDMnA1c3plemstSnRfUTU2NGJXNF9OdDlqWlBjcTZUa25uWWUzaVhDTVJLekt2TVRvUkxBWUpxaExZSkEtMDU3WnY4OUVWLUNFV1I3eHFQdA?oc=5",
+   "pub": "Mon, 28 Dec 2026 19:16:58 GMT"
+  },
+  {
    "t": "Bericht der „New York Times“: Zu wenig Munition, zu wenig Personal – Iran-Krieg offenbart Defizite der US-Armee - WELT",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcC04R0NFQXZVOHEydUptZldZNm9NWWlLUXI0M0NJWFgtbXAyV0JWZ3doTFBPeFpfVno0d2tidjhwd1FiUWU2dVoxMGdqV3pvdjJ5ODJIY3Q5VG5iUVZvX3h4MWhuMGRCRXpRVzNnclJjRHg1cy11ZTZLZFlGbndRLXN5TGRyYXMxMEtxb21IRTVFUTRjSjdydUhjQWtBU1BlZlNpNElEVVpmTjFySjBDcGZ5bzZtTmxsZUk4WndRVmV2bENxMXpzTFJfMmhHM1ZKR0UxamQtQVg1NGd2bHJIYnQwRndGVVp2TGFVTUhJd3UycGNlZmVQb1RMMG1JTEZ2QXdqQmdCLU9PZw?oc=5",
    "pub": "Sun, 27 Dec 2026 20:03:11 GMT"
+  },
+  {
+   "t": "\"Alles, was in unserem Leben wichtig war, wurde uns genommen\": Hilferuf von Serkan Eren aus iranischem Gefängnis - SWR",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ05zUFB5OVV4Q1F4MUhSVWxMaW1WZ3htNUtfZi1WYmx3SFV1NFZKbXp2MW1uQkVNclNEZVEzNXZBTmxpZ1YyeWtlVm9BZmlld0ozcTNQbnV2VXpEb1cxMklsNl9wbkx6b2g1RVpGNVNHZ094NERLWTdfWnN0ODlYd09CYjVfNHdzVjR5OXp1RDBEOG1VNE1TdVZIejBWcXFyeC1JX0JnUQ?oc=5",
+   "pub": "Mon, 28 Dec 2026 14:58:00 GMT"
   },
   {
    "t": "Iran verurteilt Angriff auf Kuba - tagesschau.de",
@@ -89,24 +99,14 @@
    "pub": "Mon, 28 Dec 2026 14:19:09 GMT"
   },
   {
-   "t": "\"Alles, was in unserem Leben wichtig war, wurde uns genommen\": Hilferuf von Serkan Eren aus iranischem Gefängnis - SWR",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ05zUFB5OVV4Q1F4MUhSVWxMaW1WZ3htNUtfZi1WYmx3SFV1NFZKbXp2MW1uQkVNclNEZVEzNXZBTmxpZ1YyeWtlVm9BZmlld0ozcTNQbnV2VXpEb1cxMklsNl9wbkx6b2g1RVpGNVNHZ094NERLWTdfWnN0ODlYd09CYjVfNHdzVjR5OXp1RDBEOG1VNE1TdVZIejBWcXFyeC1JX0JnUQ?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:00:00 GMT"
-  },
-  {
-   "t": "Harry-Potter-Autorin J.K. Rowling bezeichnet viele Iraner als Gryffindors - SWR3",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fR01PSGdBWi1SdGp2Y0E4SDd4T1ItWExad1Y2NmYxbjNhZkJuNmczcHZRRExFTjM1QWk3NGctQ2l0aVBMcGg5Vy1BU2ZZRVZFLW96b25LXzVWSG1sR2ctTzZQbE8tc1NIeFQtc05yd2dQcU94ZkRSN0hkYzFoZw?oc=5",
-   "pub": "Sun, 27 Dec 2026 14:48:48 GMT"
-  },
-  {
-   "t": "Am Ölmarkt ist Trumps Iran-Krieg das Ereignis des Jahres (29.12.2026) - esyoil",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjdzcFhPcU5BTkwzelZzS09FenJVRmZrTlZmVEowZGVYQUMtOGJRVFd2RkVqNmlpdFZ3b2dFY3JfVWswSG1PeHVVUmZ3T0dJRm9PemVESzJ2WFNJdG45YnVicVBvSTlpVkxTWVlkYzdtLXRDczlCUEtvT2x5Y3h0RS1GaDczbDRmb29DZHJqcUJla1R1OHFOeDVQdw?oc=5",
-   "pub": "Tue, 29 Dec 2026 09:28:00 GMT"
-  },
-  {
    "t": "Luftwaffen-Major soll mit Geheiminformationen über Iran-Krieg 52.000 Dollar verdient haben - Jüdische Allgemeine",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXB1Mm92Wm5uX2dLZm91NXA2ZkdQTFZYY2M0Y1lRUTBha0M4YzZoMVI5eWkxQmM2TU5tS21wLUlOXzQ5eUFoRzhxcDdsU2RPdmFXNmY0LXJXT2NZeEMyeTh2UG5Qc1pQNXlQMU83WFJZRHVEYjhjUHpQNW5kbmhpUk1rYXZieDhxOENmb2lsdXdQREVvbmU0NGxrdlR3VEVxSElSRnF4aVQ5blRjelpmdVFuZ2tWUjR5TmZLYWhVT0RoQjVsQUNVTjlOeXF3MVlG?oc=5",
    "pub": "Mon, 28 Dec 2026 10:28:00 GMT"
+  },
+  {
+   "t": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWEtidlRGd0NseWNtU3daUUdwa1NWZVIxazVuVU52QWR6MUdGRXVBdkRlMEttMlNMSm1xUGZoZVg5YXdNNUlMVUxuNzFPUnV2VHRVY3J4TWRmREdWZERYVEU5WkxqYTM4N05wMThZRmp0OUNzbHhJcEgxNzRNZWc5bm0xbUpibExvckhvUGZ2RG4yb093LXk0aktzcHVnaXFVOV9VS3ZBSlFWd0c1MDdwRWQ3T2s4MkpnWGxGZ2dqWVB3amlXdmYtVEd6cWFvdDhxQi14VElUbmhKcEE?oc=5",
+   "pub": "Mon, 28 Dec 2026 17:43:00 GMT"
   }
  ]
 }
