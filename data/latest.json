@@ -1,62 +1,62 @@
 {
- "collected_at": "2026-12-30T16:08:27Z",
+ "collected_at": "2026-12-30T22:06:52Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8673,
-   "chg1d_pct": 0.3
+   "price": 0.8674,
+   "chg1d_pct": 0.31
   },
   "USDJPY": {
-   "price": 162.306,
-   "chg1d_pct": -0.17
-  },
-  "GBPCAD": {
-   "price": 1.832,
-   "chg1d_pct": -0.07
-  },
-  "AUDJPY": {
-   "price": 105.195,
-   "chg1d_pct": -0.67
-  },
-  "EURUSD": {
-   "price": 1.0613,
-   "chg1d_pct": -0.59
-  },
-  "GBPCHF": {
-   "price": 1.1032,
+   "price": 162.344,
    "chg1d_pct": -0.15
   },
+  "GBPCAD": {
+   "price": 1.8317,
+   "chg1d_pct": -0.08
+  },
+  "AUDJPY": {
+   "price": 105.015,
+   "chg1d_pct": -0.84
+  },
+  "EURUSD": {
+   "price": 1.0603,
+   "chg1d_pct": -0.68
+  },
+  "GBPCHF": {
+   "price": 1.1025,
+   "chg1d_pct": -0.21
+  },
   "WTI": {
-   "price": 76.86,
-   "chg1d_pct": -2.62
+   "err": "'close'"
   },
   "BRENT": {
-   "price": 84.96,
-   "chg1d_pct": -4.93
+   "err": "'close'"
   },
   "GOLD": {
-   "price": 3548.1,
-   "chg1d_pct": -0.45
+   "err": "'close'"
   },
   "SPX_FUT": {
-   "price": 7424.5,
-   "chg1d_pct": -0.41
+   "err": "'close'"
   },
   "NAS_FUT": {
-   "price": 27923.75,
-   "chg1d_pct": -0.35
+   "err": "'close'"
   }
  },
  "headlines": [
+  {
+   "t": "Beste Nebenrolle - IPG Journal",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmJ4cGNKWEt3d2ZxOUdpc0R4clgyZElKMndIM2dFem5kcFYxZ3ZpZ2c1U2I0cUNKWkhGOThuNEx5b3QzY2xHYjUtX0M0N3I5UmlzVDhnREJ2Z2gwWUpVc0w2TlNFOE5LcGUyWS1wSkstTWpDSFQ2OFo0WTc3TFh4R1E1Q18?oc=5",
+   "pub": "Tue, 29 Dec 2026 09:38:00 GMT"
+  },
   {
    "t": "Schon bald wieder Angriffe?: Vance bespricht Iran-Strategie mit Israels neuer Führung - Der Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUJ1VEZDNUVqYllhLTI5VHVWQVBaWTRQbW4wcHR5TE92V0xrci02YkcwbHFuQ0QyQTlORklDQjQwTWhjY0lDYVRYVS1aajQ5SFVjTnVTT2xyRnZkakp1ZHlvN1ptbWZmNzVKQ2FOREdKNWhQOEhkN082dzViWXB6bWpyRXh1a2wxbGpLUENWVWxUbS1SbDZCSHI3THQtZmhrUEtXYlY2VFE1WUN1NGtpc0h1WENKSURZbmFIRW5UbFZvS0hXYTFUYUJmaGc0Q1VhS3g3MDdOWlg?oc=5",
    "pub": "Wed, 30 Dec 2026 07:27:15 GMT"
   },
   {
-   "t": "Beste Nebenrolle - IPG Journal",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmJ4cGNKWEt3d2ZxOUdpc0R4clgyZElKMndIM2dFem5kcFYxZ3ZpZ2c1U2I0cUNKWkhGOThuNEx5b3QzY2xHYjUtX0M0N3I5UmlzVDhnREJ2Z2gwWUpVc0w2TlNFOE5LcGUyWS1wSkstTWpDSFQ2OFo0WTc3TFh4R1E1Q18?oc=5",
-   "pub": "Tue, 29 Dec 2026 09:38:00 GMT"
+   "t": "Iran wirft Israel Ermordung von Wissenschaftlern vor - beide waren wohl Chemiewaffen-Experten - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVlXMHpEU0FaUzRReUM0TTVsUTdTQ3hmMERNYzFyUjJpOUgwVG45MUpVTmN0SFptRzhmZUlmRThwamI1WVRTbDBqYU1mTDRkTHpjZ3pwVTV6TEhLempxMkN5TE0zbThIZDBiTmllSEZ6SlZIUVpFT3JETzZzVUoyMVpZd3VlbnUxN0Vpc3JpTjF5RmU1cnViV1V0eWNnOERqMjV3Y2xMZFVQNmd6M29wLVRwWExiazBOOWRvdkRfaXRTWVlXeEhFNTFENThTc1hBTk5vUHFoUk1jWWlheEthblloUmZsLUVqVVFGak16YmZDTUU?oc=5",
+   "pub": "Wed, 30 Dec 2026 18:31:00 GMT"
   },
   {
    "t": "Kuba könnte Waffentechnik aus Iran haben, so Trump – Rubio betont, „keine Vorherrschaft“ anzustreben - WELT",
@@ -69,14 +69,9 @@
    "pub": "Wed, 30 Dec 2026 07:55:18 GMT"
   },
   {
-   "t": "Aus nach 25 Jahren: Wirtsleute schließen ihr Restaurant – und erzählen ihre unglaubliche Lebensgeschichte - HNA",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVl5RkVIZDQ3Z1VYZGtQMTZTci0xLWJZaHVOX0R6SXBoY0hKZk15SkN6cnF5aEY4TC1haUY0NEtjZGVvOHhTVVNUNzFnR1dHTTU1QmFEcDYya2p3eHRFZ1ZuQ1ZseWlfdWMzenN1OXhzNEktS3JUd0pGMnNkbjMwMWUxOGxYcURDem1QNkNNZ3ZpRHNDQ0hURFZOWEJ4MkZ0MkJfN2pyWThTanRwcW1v?oc=5",
-   "pub": "Wed, 30 Dec 2026 08:58:28 GMT"
-  },
-  {
-   "t": "Iran: Inhaftierter Deutscher und Mitgefangene richten Hilferuf an Europa - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMl9YUFhfTzNPQ1pzN0EzdW9SRzhlWXBoQTRPeDl5SmJnejNjandydDlVaDJseUpBby1IT285MDZFYXA5RXlfdXc5RmxFdng5eXEtV0pHTHNoYlVhamtlOTZNTVI4bF92U1RMbER2V19naVpiYVlXME5GLUdJcVByemRnc29HVlNsZHdNSkxQWFM0RjNEQzZpcXZsT21VYjgwUk1CMy1MQlRxamR4ODB1ZkJsTFJTcFVoNndEN1FoMmVXckYxLThrNjNyaWJ0cGNlX242ZA?oc=5",
-   "pub": "Mon, 28 Dec 2026 23:19:00 GMT"
+   "t": "Trump droht Iran mit Angriff auf Atomanlage - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWJQbzlSZFpmbktlUHhwSGI0QmRWWWozZU5uMW5weGlXcFpZeW1fUHhiN0JKYjFldHVLdFNGZlBlTF9FMFNCZUhGWU5xbm5TZW82UkNrcy1laGxVckNfYzVDeGEzaFIxOWJZNUFKYmNwMWp6bVFvbk9aWUtzMWMwQ0RJZTZfTW5faVB4TWZVNXRXUQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 10:41:00 GMT"
   },
   {
    "t": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet - DIE ZEIT",
@@ -84,29 +79,29 @@
    "pub": "Sun, 27 Dec 2026 23:34:29 GMT"
   },
   {
-   "t": "Luftwaffen-Major soll mit Geheiminformationen über Iran-Krieg 52.000 Dollar verdient haben - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXB1Mm92Wm5uX2dLZm91NXA2ZkdQTFZYY2M0Y1lRUTBha0M4YzZoMVI5eWkxQmM2TU5tS21wLUlOXzQ5eUFoRzhxcDdsU2RPdmFXNmY0LXJXT2NZeEMyeTh2UG5Qc1pQNXlQMU83WFJZRHVEYjhjUHpQNW5kbmhpUk1rYXZieDhxOENmb2lsdXdQREVvbmU0NGxrdlR3VEVxSElSRnF4aVQ5blRjelpmdVFuZ2tWUjR5TmZLYWhVT0RoQjVsQUNVTjlOeXF3MVlG?oc=5",
-   "pub": "Mon, 28 Dec 2026 10:28:00 GMT"
+   "t": "Aus nach 25 Jahren: Wirtsleute schließen ihr Restaurant – und erzählen ihre unglaubliche Lebensgeschichte - HNA",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVl5RkVIZDQ3Z1VYZGtQMTZTci0xLWJZaHVOX0R6SXBoY0hKZk15SkN6cnF5aEY4TC1haUY0NEtjZGVvOHhTVVNUNzFnR1dHTTU1QmFEcDYya2p3eHRFZ1ZuQ1ZseWlfdWMzenN1OXhzNEktS3JUd0pGMnNkbjMwMWUxOGxYcURDem1QNkNNZ3ZpRHNDQ0hURFZOWEJ4MkZ0MkJfN2pyWThTanRwcW1v?oc=5",
+   "pub": "Wed, 30 Dec 2026 08:58:28 GMT"
+  },
+  {
+   "t": "Düstere Prognose für 2027 – Masala warnt vor Ausweitung des Schattenkriegs - Berliner Morgenpost",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaDNhUkVNUlpwWkg5b2c3UDZMd2piWDJEenJyNGhOdjI4elY1V3BYdG9CUHIyX2k2NlprNHNtWnJpNVV5NW5pdkFuNFlZOUFrVkg4RlVDcVV2TXFUNTBEeU1qM0t3dEpFbTdYUE9zLVdVTE9oTC1aN0duay1tVnNKOGNvMXh4Y09iejBHYmlTRXFnSXIxMTVibEdCR1d0Y0xaZjVHQTBTOFdOM0RESDgwTFFXNzlPSzVrUXdSTmdYQQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 16:34:55 GMT"
   },
   {
    "t": "\"Alles, was in unserem Leben wichtig war, wurde uns genommen\": Hilferuf von Serkan Eren aus iranischem Gefängnis - SWR",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ05zUFB5OVV4Q1F4MUhSVWxMaW1WZ3htNUtfZi1WYmx3SFV1NFZKbXp2MW1uQkVNclNEZVEzNXZBTmxpZ1YyeWtlVm9BZmlld0ozcTNQbnV2VXpEb1cxMklsNl9wbkx6b2g1RVpGNVNHZ094NERLWTdfWnN0ODlYd09CYjVfNHdzVjR5OXp1RDBEOG1VNE1TdVZIejBWcXFyeC1JX0JnUQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 14:58:00 GMT"
+   "pub": "Sun, 27 Dec 2026 23:00:00 GMT"
+  },
+  {
+   "t": "FOMC Protokolle im Check: Falkenhafte Fed Signale stützen den US-Dollar - XTB.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMklTYk9sWUg3cm1pMHVGZ0sybEJMSDZ0TFIzcEViM21wZDBsUUxJZXU0M1dkV1psNDcwYW1RbVNobEI5dl8zNUwycnhDcjJYUG9Eb1ItWGZrekFKbkkxUl9XTXlJZ3ZWY3BkcVN5UGdhbklSS01XQThTQlhzakZQeFZha05OajhlWnBLMWxhTllJYmR4cGxRQ1gydXdUU24tRGYxZjQ2Tlp3UEdyWVJPRHhqWDZFS2lLRnVPdXV3?oc=5",
+   "pub": "Wed, 30 Dec 2026 19:16:00 GMT"
   },
   {
    "t": "Irak will Milizen im Land entwaffnen – doch Iran hält dagegen - Politik - SZ.de - SZ.de",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOekNwQUFhRllrNXI1N3RfVGlTQ1R3a1ROck5FRjVYeHdUTUY5c0g3ZW5wcnp3VkNVS01ZYTI0eWc2MTNlMUR6RXY5WU1jcFNhM3ExUWExZFNIRWJkWnpnMVFRc1dBbVBvYU4ta3lnUXdiSGdiVlpKZExGU0pmZmJNdmFMUGp2XzVQMnhGU2hPVWJ4eUJieWE1TmdFM283SlBsaVdJ?oc=5",
    "pub": "Wed, 30 Dec 2026 13:53:33 GMT"
-  },
-  {
-   "t": "Trump droht Iran mit Angriff auf Atomanlage - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWJQbzlSZFpmbktlUHhwSGI0QmRWWWozZU5uMW5weGlXcFpZeW1fUHhiN0JKYjFldHVLdFNGZlBlTF9FMFNCZUhGWU5xbm5TZW82UkNrcy1laGxVckNfYzVDeGEzaFIxOWJZNUFKYmNwMWp6bVFvbk9aWUtzMWMwQ0RJZTZfTW5faVB4TWZVNXRXUQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 10:41:00 GMT"
-  },
-  {
-   "t": "Inhaftiert im Iran: Deutscher und drei Mitgefangene bitten in „Akt der Verzweiflung“ um Hilfe - Der Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0oxQVJoaGlndDYwckRtS2I0TDFrMEVSdzFnSG1teERLYkdWQlh4OGR5d1JySmVVa0xud2xxQ01GdHpwTjNnb0NmQk5UVi1wbDRxV2dKWjA0T2tMeWkwSktVU3FjcnlqQy01SkFrVDAtY2VSdExwRzcxYzhFS21TVFBnWV84UWRYRXVoVDdraVRDMnA1c3plemstSnRfUTU2NGJXNF9OdDlqWlBjcTZUa25uWWUzaVhDTVJLekt2TVRvUkxBWUpxaExZSkEtMDU3WnY4OUVWLUNFV1I3eHFQdA?oc=5",
-   "pub": "Mon, 28 Dec 2026 19:16:58 GMT"
   }
  ]
 }
