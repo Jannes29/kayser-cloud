@@ -1,30 +1,30 @@
 {
- "collected_at": "2026-12-31T02:44:54Z",
+ "collected_at": "2026-12-31T10:59:30Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
-   "price": 0.8696,
-   "chg1d_pct": 0.2
+   "price": 0.8719,
+   "chg1d_pct": 0.46
   },
   "USDJPY": {
-   "price": 162.383,
-   "chg1d_pct": -0.22
+   "price": 162.498,
+   "chg1d_pct": -0.15
   },
   "GBPCAD": {
-   "price": 1.8304,
-   "chg1d_pct": -0.2
+   "price": 1.8355,
+   "chg1d_pct": 0.08
   },
   "AUDJPY": {
-   "price": 105.242,
-   "chg1d_pct": -0.42
+   "price": 105.322,
+   "chg1d_pct": -0.35
   },
   "EURUSD": {
    "price": 1.0595,
    "chg1d_pct": -0.32
   },
   "GBPCHF": {
-   "price": 1.1036,
-   "chg1d_pct": -0.1
+   "price": 1.1086,
+   "chg1d_pct": 0.35
   },
   "WTI": {
    "err": "'close'"
@@ -44,9 +44,24 @@
  },
  "headlines": [
   {
-   "t": "Iran wirft Israel Ermordung von Wissenschaftlern vor - beide waren wohl Chemiewaffen-Experten - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVlXMHpEU0FaUzRReUM0TTVsUTdTQ3hmMERNYzFyUjJpOUgwVG45MUpVTmN0SFptRzhmZUlmRThwamI1WVRTbDBqYU1mTDRkTHpjZ3pwVTV6TEhLempxMkN5TE0zbThIZDBiTmllSEZ6SlZIUVpFT3JETzZzVUoyMVpZd3VlbnUxN0Vpc3JpTjF5RmU1cnViV1V0eWNnOERqMjV3Y2xMZFVQNmd6M29wLVRwWExiazBOOWRvdkRfaXRTWVlXeEhFNTFENThTc1hBTk5vUHFoUk1jWWlheEthblloUmZsLUVqVVFGak16YmZDTUU?oc=5",
-   "pub": "Wed, 30 Dec 2026 18:31:00 GMT"
+   "t": "Israel in Alarmbereitschaft: Trump erwägt neue Schläge gegen Iran - Jüdische Allgemeine",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3BzMDIwcGxJUV9fMWpsb1lxX1loY0RDb0dsUTlrU3NMZk5hQ3VkRFVNYnp6UnNiWC0tYWx3bWs2eEtTUF9iMTdDUG1jd3JHNDhza25STWFjcVpjQlUxTndoMWxXTFFwQlVBMUhrMU9PLXk5ajJlMmZNYzR4Uk12clRwanp4aktkNm5qcURON3dSRWFhdEJDbWxrdEVELVVNeDNvR2lMT0UzNXpCNTNxVDJlV3czQ3hzMmc?oc=5",
+   "pub": "Thu, 31 Dec 2026 08:21:00 GMT"
+  },
+  {
+   "t": "Trump erwägt Berichten zufolge neue Angriffe gegen Iran - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzJndGMySVE1Yko4LTdSa1RKN3F0LUMtN0h6NzN1eDcxV3VOeWJoaU1WRzJpZEloVy16UU5udXZxc1A3eXE2WWRNd2dJVHY2NWpiLVBJdkZVTjdmQnJpZUF4YzZETjVsaF9HdGxFMXE5MkxBc0lQeVBSdzRmNHFRdFRaUzFLcEFuT1ZabGE1VzlzZzB5NlA1NWVUVk1GUEpUSWpkWVZkMTAzMEhkN0ZXT2pZeGY?oc=5",
+   "pub": "Thu, 31 Dec 2026 05:11:00 GMT"
+  },
+  {
+   "t": "Irankrieg: Donald Trump erwägt offenbar neue Angriffe gegen den Iran - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObzhtT2N4WG9idVlDNGREZ2R6MHdDYVR6SllwWUNUZ0RaZ2JQeUttOGVPQ2FlRVdQc2tPWThmcFhhcEJBclZOVXpNdHRYZ01Sd2FSbHFRNEJvb1Z1S0FNZTBESG5ra2JmNzRIUDhqclRKcmU5R0NiMGstb21MWm9QVFlBR3VQUlc2bG9CSTVB?oc=5",
+   "pub": "Thu, 31 Dec 2026 03:25:39 GMT"
+  },
+  {
+   "t": "Medienberichte: Trump-Regierung erwägt offenbar neue Angriffe gegen den Iran - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOE1vOUp1d2wyNHNxRmw0QmdaeDRMbGNBQkJPd1RXQ3VYa2Z1dmdSRklsOHhTd3JTN0hiVDI3dWU0WmlrQl9tbDMxYnAwZHFQMEtOYnk4SGMzbk41WVZjMWVBWFBXWnBtUW9KWU5CbmF3Yl9QWXhRVXd0enhMUDBKMVRmWHhEVFBKa0U1WXpxMVRWWElQTW9jM1drdUMwdFlTTkk5QktreTZtdmpOYjVNM0FMR2M2LVY0RU9fWTJTejF5d1JMMW1LSklLcnBVVXdlaDU0TUZwcGlZUko2ZGgxRWxjQQ?oc=5",
+   "pub": "Thu, 31 Dec 2026 02:49:46 GMT"
   },
   {
    "t": "Beste Nebenrolle - IPG Journal",
@@ -54,54 +69,39 @@
    "pub": "Tue, 29 Dec 2026 09:38:00 GMT"
   },
   {
-   "t": "Schon bald wieder Angriffe?: Vance bespricht Iran-Strategie mit Israels neuer Führung - Der Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUJ1VEZDNUVqYllhLTI5VHVWQVBaWTRQbW4wcHR5TE92V0xrci02YkcwbHFuQ0QyQTlORklDQjQwTWhjY0lDYVRYVS1aajQ5SFVjTnVTT2xyRnZkakp1ZHlvN1ptbWZmNzVKQ2FOREdKNWhQOEhkN082dzViWXB6bWpyRXh1a2wxbGpLUENWVWxUbS1SbDZCSHI3THQtZmhrUEtXYlY2VFE1WUN1NGtpc0h1WENKSURZbmFIRW5UbFZvS0hXYTFUYUJmaGc0Q1VhS3g3MDdOWlg?oc=5",
-   "pub": "Wed, 30 Dec 2026 07:27:15 GMT"
+   "t": "Brennende Tanker in der Straße von Hormus Trump erwägt offenbar neuen Großangriff gegen den Iran - Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRkdpc20zWmNDUFhzbHVMR3czdGFOWUxDOHVyS2F0bGdrNHNYbWd4X0ZTcGM3YXJfYWtqV1FOZmd4SWNqQ0NWS3Ita2M1SlJKQm1GWG4yVkFsZ3QxNzVLaWpnQktiX0lfOW14ZE9TVmhzQ25RRlNRbFE5X2dDTUtRYVVZSDhnUUZPX0N2elYwbmxtVmVxQVZWVFhKekFJcllGNTNSLVA5LU1WNlF0U05Na2FWMHptN1B4RnFtcEtnRlFvRnlFWlZJc1dBdzFMSVdFWXhtREpDYlV3Y2d6UnZ1ZDExdk5Xdw?oc=5",
+   "pub": "Thu, 31 Dec 2026 09:35:00 GMT"
   },
   {
-   "t": "Kuba könnte Waffentechnik aus Iran haben, so Trump – Rubio betont, „keine Vorherrschaft“ anzustreben - WELT",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNampaMkhtQzZUTDF5bVh1RGFzNVNvdjlMd0ZtV1lmRHMtTmFoanhfZ29kQzRBcjVRU3NVWTlQdzVSQ3dTX0w4TEhaS1FyUjV4eF9weDVDdEE2SWh1c1VQMFF5b2xfSUJtQXFwajVsUUpYVDhwZnR1QVdGbXpkczV1SkZoWDgta1llYUppWXBwcm9QWng5dkdrWEMyM0VsMWhZT1YwM2UtQTBtTDlDVzh3anZoZGg3Z19jLWo4MFF0MDBXbGMtbGktN01MUlQ0QjJIalF4c3hMeFp2ZFQ2TVhQY1FKQThyYVdJMW43OVFfRVhfOUtvdE1ZVHJiU2pHWnBwRDdkWXlOazI4OHBpRl9qRFQwSGVLUmc0S0pV?oc=5",
-   "pub": "Wed, 30 Dec 2026 05:06:47 GMT"
+   "t": "„Kriegspornografie“ für Trump: Wie Hegseth auf neue Iran-Angriffe drängen soll - Berliner Morgenpost",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0xobXRUTGFxNWxMR0EwWHpVZldZZ3M2a3Qwd0RmNjIzZU55OHRZSHJXaVJzVHh4aDd3cVNJOU9yM1paWHRVbUs1dlRWVnlNTGh1ajlNWlNaZW5BUHl5eXg3aDJCWHpDb1g0U1VUNG5sbEdWOEhEZk4yRVpMelUwUDU2emtTSFQ5eF9iczVjSXllNnBFdXFqM2NnRFNhNFVkMzRhaHNQeG11dWhFVUhMX2hDM2ttNU1hOUNIVS03N0ZTdEhlbWE1VDB2VkEwUQ?oc=5",
+   "pub": "Thu, 31 Dec 2026 10:07:46 GMT"
   },
   {
-   "t": "Iran will US-Blockade durchbrechen: Trump noch unentschlossen - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzhqZ1Rfa0FBd0ZaV3hlOXhpbkZGbUxVZ0VIb3lMd3pXSm9fOEhocEVyR2RqbGVubng0b0c4cEhwWnVOMzZYZFpwWnhxNmtWM1B6Nk5CTG92WXZKWDlYX2oyczlhbDFtbnpsSGdGNE9jS2FMQWxkbm9PbDg2MTB0Q1RieGd4VkpZekxNeVlHV2VwSkNybl9KUmw3VEk3M1FWMF9XQXBvclFuX2s?oc=5",
-   "pub": "Wed, 30 Dec 2026 20:25:17 GMT"
+   "t": "Trump berät über neue US-Militärschläge gegen Iran: Lage in der Straße von Hormus spitzt sich zu - Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWxDc3NvYVBpLTJKV01CemV0ZFFQbC0zbzhjWW1JQ2J1QnE0VnNuUmF2SGIyV0xZRlJaU0pmWWZpQmxadzgweWpoQ2JCeVJkY0prSGdyMnl6MWs1U01zRk1zejZoZmpVam52a0c5ZUNGRWVZWWpwM2IxRkpzOHV1M2owRlROOFY0cU1MeXFPdGJPOF9fRjZxenlNOWE?oc=5",
+   "pub": "Thu, 31 Dec 2026 06:29:00 GMT"
   },
   {
-   "t": "„Es könnte der Iran gewesen sein“: Trump spekuliert nach dem Kuba-Angriff über die Herkunft von Waffen - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYnhBbjFvQ0pSamxGUml0ZlZHMEJoZFl1bDJwTW42aHUxS3JNQ25valJnMGI1VnQ4dGpnWWdoakg2MGtKcWVXdW85SW11X0d0S3ZFYm9qZkF1dTUydXhVQUd4NUVCVVNrR1h1bzJGQ1NfTWhYeG9yZGJ6NGxaV3RmMmJlRXk4QkpCQlA5UzR0VWhTcTFRNWxucFp0ZWVFTjJSaEx3VDNn?oc=5",
-   "pub": "Wed, 30 Dec 2026 07:55:18 GMT"
+   "t": "Donald Trump denkt wohl über neue Angriffe auf Iran nach | USA-News - T-Online",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTNRdzRHeG96QVJiY1YyNTlMenFtQ1AzYk8wTmszSHBUWEtHY1hfLUJ3OS1YTEZtd09xTGxyQ05Pc2ZQcTZTTE1ZUFptSmRVNTVfT3RwZFBzZ2JwTS1BNkpPdXREcDlTVGZaUklUUlo3OElNMzBld3F5VmJiVDRqdnpnXzJTekNkZHdHS3ZYUHRYTkdjaTA4aEdwb2pjX1ZOQjJldTZFbXdocnQzWkxaeFFoUjM1c1RCVlVmWlN6TktILTVmNVVZVVg0c1UtcmNP?oc=5",
+   "pub": "Thu, 31 Dec 2026 05:51:00 GMT"
   },
   {
-   "t": "Trump droht Iran mit Angriff auf Atomanlage - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWJQbzlSZFpmbktlUHhwSGI0QmRWWWozZU5uMW5weGlXcFpZeW1fUHhiN0JKYjFldHVLdFNGZlBlTF9FMFNCZUhGWU5xbm5TZW82UkNrcy1laGxVckNfYzVDeGEzaFIxOWJZNUFKYmNwMWp6bVFvbk9aWUtzMWMwQ0RJZTZfTW5faVB4TWZVNXRXUQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 10:41:00 GMT"
+   "t": "Iran-Krieg: Trump erwägt neue US-Angriffe – Israel in erhöhter Alarmbereitschaft - Berliner Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOENlMFpmSnU1dDI2TjVDS3pHTk9mY3d2dHhDWDRiV2dWZVUwczFnNE9kdTI2T0huTEtqNC12SG5kQ0g3UENKTWtNOGpCa1FNa2VXZ2hMTjhEQlVUd0hfUU50bGdYbE9EWmJsOG5FbjByazViMl9UNFRMZ1JhN1pTLXoydnZaclRtdkFhSncyV2NNMTltN3pibGx2UURHZWh2U3NhdlpiaWV5dFd6?oc=5",
+   "pub": "Thu, 31 Dec 2026 07:04:23 GMT"
   },
   {
-   "t": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc055R1ZSWV9sanMxNTE3Z3VvWFZDRkViQW9QUy04amF2ODJBOTVVaTVHN1hHRmYtb0FUdE9vd3cxZUJKdGRlYU1yc0VuQndoQnJzRFpVcTJ4MXc5bWNVUVZnTEZzQ1VDLXVEYUdsV1FJY1VIajhVX2xQRXdWa2hsaU52Y1lPdUd4OHlaWHEyN25UTmFhZ2tWT0o0V1pQQ3V4?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:34:29 GMT"
+   "t": "Forex Betrug bei Wertix Markets, Zeptorion, Veltagon und AlgoraMarket: Handel ohne Erlaubnis laut BaFin - Anwalt.de",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUVZRUmUya3c5TmV0NDU2eFJNZnMxWjR2YlA3WWtheVRQRnl2Zl90cFJlMGhLSXliUW54R0Exd2FYbXJZSVgzR21jTGtVaWMxMDFtcmxpNVhEaG9PY0VQWmNFQXBGTnFkSEJEd3BJY1lvY3oyUHpJYXZBWXBlaTBtaW1zX0pnb3lmdG80T1VDdGUybW1BbFJrS1R4ejE5OWl6UVZNOG05R3N6WmV3bDhhRjBHbEl5enVmUEJ2T0p4Q2NtQmM1N0ZpUWlGaWtSTTI4cXZfQktZdlhHckZfSEJv?oc=5",
+   "pub": "Thu, 31 Dec 2026 09:32:36 GMT"
   },
   {
-   "t": "Aus nach 25 Jahren: Wirtsleute schließen ihr Restaurant – und erzählen ihre unglaubliche Lebensgeschichte - HNA",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVl5RkVIZDQ3Z1VYZGtQMTZTci0xLWJZaHVOX0R6SXBoY0hKZk15SkN6cnF5aEY4TC1haUY0NEtjZGVvOHhTVVNUNzFnR1dHTTU1QmFEcDYya2p3eHRFZ1ZuQ1ZseWlfdWMzenN1OXhzNEktS3JUd0pGMnNkbjMwMWUxOGxYcURDem1QNkNNZ3ZpRHNDQ0hURFZOWEJ4MkZ0MkJfN2pyWThTanRwcW1v?oc=5",
-   "pub": "Wed, 30 Dec 2026 08:58:28 GMT"
-  },
-  {
-   "t": "Iran-Krieg: Trump erwägt laut Axios größere Angriffe – warum fällt Brent trotzdem auf 87 Dollar? - AktienCheck.de",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRkFXRkhaTzZPZjdKMExBSzZEdXdoNEhQNjJoZE9pbHFzWk1jNmlKSFl4aWxTeUZjcUpuZFpYY2xmY3pUZWNiUGxsR3VqcW9semJrV3NGaFh3WFhHY0xoeE92SFdXb3VnU2tlR0gyN204NGJ2Y0J2YjhwVlhrc1ByanRWVDNQcERrUzRrbGl1OTJtS0dHRGlvMDVIRzNZX2Ri?oc=5",
-   "pub": "Wed, 30 Dec 2026 20:07:41 GMT"
-  },
-  {
-   "t": "\"Alles, was in unserem Leben wichtig war, wurde uns genommen\": Hilferuf von Serkan Eren aus iranischem Gefängnis - SWR",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ05zUFB5OVV4Q1F4MUhSVWxMaW1WZ3htNUtfZi1WYmx3SFV1NFZKbXp2MW1uQkVNclNEZVEzNXZBTmxpZ1YyeWtlVm9BZmlld0ozcTNQbnV2VXpEb1cxMklsNl9wbkx6b2g1RVpGNVNHZ094NERLWTdfWnN0ODlYd09CYjVfNHdzVjR5OXp1RDBEOG1VNE1TdVZIejBWcXFyeC1JX0JnUQ?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:00:00 GMT"
-  },
-  {
-   "t": "FOMC Protokolle im Check: Falkenhafte Fed Signale stützen den US-Dollar - XTB.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMklTYk9sWUg3cm1pMHVGZ0sybEJMSDZ0TFIzcEViM21wZDBsUUxJZXU0M1dkV1psNDcwYW1RbVNobEI5dl8zNUwycnhDcjJYUG9Eb1ItWGZrekFKbkkxUl9XTXlJZ3ZWY3BkcVN5UGdhbklSS01XQThTQlhzakZQeFZha05OajhlWnBLMWxhTllJYmR4cGxRQ1gydXdUU24tRGYxZjQ2Tlp3UEdyWVJPRHhqWDZFS2lLRnVPdXV3?oc=5",
-   "pub": "Wed, 30 Dec 2026 19:16:00 GMT"
+   "t": "Iran wirft Israel Ermordung von Wissenschaftlern vor - beide waren wohl Chemiewaffen-Experten - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVlXMHpEU0FaUzRReUM0TTVsUTdTQ3hmMERNYzFyUjJpOUgwVG45MUpVTmN0SFptRzhmZUlmRThwamI1WVRTbDBqYU1mTDRkTHpjZ3pwVTV6TEhLempxMkN5TE0zbThIZDBiTmllSEZ6SlZIUVpFT3JETzZzVUoyMVpZd3VlbnUxN0Vpc3JpTjF5RmU1cnViV1V0eWNnOERqMjV3Y2xMZFVQNmd6M29wLVRwWExiazBOOWRvdkRfaXRTWVlXeEhFNTFENThTc1hBTk5vUHFoUk1jWWlheEthblloUmZsLUVqVVFGak16YmZDTUU?oc=5",
+   "pub": "Wed, 30 Dec 2026 18:31:00 GMT"
   }
  ]
 }
