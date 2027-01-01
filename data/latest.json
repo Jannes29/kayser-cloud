@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-01T17:27:36Z",
+ "collected_at": "2027-01-01T23:41:09Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
@@ -19,12 +19,12 @@
    "chg1d_pct": 0.26
   },
   "EURUSD": {
-   "price": 1.0552,
-   "chg1d_pct": -0.43
+   "price": 1.0544,
+   "chg1d_pct": -0.5
   },
   "GBPCHF": {
-   "price": 1.1089,
-   "chg1d_pct": 0.48
+   "price": 1.1082,
+   "chg1d_pct": 0.42
   },
   "WTI": {
    "err": "'close'"
@@ -44,19 +44,44 @@
  },
  "headlines": [
   {
+   "t": "Iran meldet Explosionen in mehreren Städten - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0VDWjVRNWltVXlObFFTQmQwVVpoemV3V1l6clFuaDlBQjFzVzdYVHR2RzZ6dm1Tbmx2dFAtME9RaVBoaUU4Mm52dlVtUjdGSXkxaGIxY1g2YTg4LUNjaW5ZNXNQMVZocFIyc2VPZ1UxLWhFZVNLS2lJM3NrX2RTME15NzU1UjU1MFVSS1B5azI0UQ?oc=5",
+   "pub": "Fri, 01 Jan 2027 23:06:34 GMT"
+  },
+  {
+   "t": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTzRuNHN4UmdpTjNITXQzd3NRWVJ6Zi1yRjZnQ0EwTWJWbFZTOW9ZYmJPX2pGMnBfOGp6UHctWkhkTno4aGtjNmRhQzdmU2htUmNTNThPTzJlQ2dGeHBkQ2w4YnNFLVo1ajlfY2lRTmRDdHJycGpfbnVxTnFZTElKVmRyOWRRVE9kdVBfTXE0a01tSTNHenVrcUQyWWJWU3RHSWR4QkhUVjNMQzA5dWotMi1FcTNpUEpQdl8xbU1UQnU4alJBUS15VEg0b054a29qV2o4dGUxbXFQZw?oc=5",
+   "pub": "Fri, 01 Jan 2027 22:00:00 GMT"
+  },
+  {
+   "t": "Krieg in Nahost: Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2pyVUp3MVpYcm41UzVrNHlDejAySklzM09fTnF5Snd2MjdyQzVBNEpSdHcwbkxnUmZ2VFRFQjBQYW11VXh3QUxtOW9FT0F3ZC0xSlMzbDVfQWxiV0lpcFg1cGRoeXVhbWhlSzI3SEZSNmFaRGtfTW5uNjdvQXFzMGROOVBBNWZmRTQyaTZkSUpadHVHUkE4a19iVGxoQjRwbkhHTjhhb0xfZ1Boa0tvNkJXVE1mNjNrbW94T3dvRHAwSWV1bVBmSF9hZmotQXNBRWVpUnpGSGs2Vy14aUltNTh5NVUzMW5tZ09PMkVFekhVekZSN3cw?oc=5",
+   "pub": "Fri, 01 Jan 2027 22:23:45 GMT"
+  },
+  {
+   "t": "\"Beispiellose Wirtschaftskrise\": Iran warnt USA vor Angriff - Trump berät wohl mit Sicherheitsteam - n-tv.de",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHkwU2VtWmMxcnBrbDROekVld05RWWFnajkzVnlaZjB2NU00Z1hCN01lX3YyWTN5LThIVFc2c2YtX0wxa0YzNWczRmFlam5aaTJaWkpDMGdINEduamlaMWxmRVJhSVY0V1JlSTJFRUwyZjMyamZmMXE0b0VXM3BFeUVrZGgtQlkxMWJ0bno3dncwTnRSR1UybVdKMWJmUzh2UkdFOVg1UjZhR1l4?oc=5",
+   "pub": "Fri, 01 Jan 2027 21:21:25 GMT"
+  },
+  {
    "t": "Trump entkräftet Spekulationen über kurz bevorstehenden Angriff auf Iran - Jüdische Allgemeine",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNG5fY2thbVMwRE5YcGJfNE9UZ2VfZ2xadXRTWkdYZ2NPd3ppLUhCc2FOTkVFc0ZMZWNJamJJNlZuR3JfR2RwZFlYTjV3QWJBMTBkT0dxdjJqUF9BQl8tZ2lVNFFoTnVfcFh6N1RpTXV6N0NrUFR0ZnNmNkI2a3d6MXpFN0wwYlp6ZjJYSE9nWkNVcTZTc2I0ZWJvWGlsVmZWd3NvZnh3YTVvOVpCRl83ODNnOFE4STBUcXc?oc=5",
    "pub": "Fri, 01 Jan 2027 08:07:00 GMT"
   },
   {
-   "t": "Iran: Donald Trump wettert gegen Teheran und vertagt Angriff - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPamMxWllFRTk0bktZY1UzakQ2T2szY1NqX2x3WDhxaWtoblVHTnlHZGNnaGpuWTdDV2ZJc1paYXhuYW4xOXRPSm44alNaZjFCZHVHMTFPZ2R6WGtja1FxUzdpSXRsWFg3OWlJYkZ6bzQxYjlrTldCamxkb3N0QnVYalJMY0JXQ1M0bTF2V1U3U3o4MFBHa2RfLXJOckVKaUM3eE12WWV2T3h5c210d0VnYmkyRmdodnBuR3VybHkwRXVUdGhXdGd6SnY3RXMyM3Fw?oc=5",
-   "pub": "Fri, 01 Jan 2027 04:24:00 GMT"
+   "t": "Berlin / Brandenburg: Medien: USA und Israel greifen Iran an - Der Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTllYVHpHckZvMXZKV3dRcGpmS0FjTlF6djVXZEZPZXA5RHYzamp0Snp1eVRBbmlHSWdPRC1IVVM0MWZFanoxQmo4TFJfQlJ2ZDBKVTk0RHpCbkcxZ1hFemhuZ3dfLVZlN1VtNDhuRnItZXRPSXk4cWdHZXFyOXAwNm1lRVdjc09VV2VTQm0tNUdEc2dtejVnNkdHWnprM3ZUZ3NNcmpqU3BEVnk4SVd0YjVEUG9iUU8tMkE?oc=5",
+   "pub": "Fri, 01 Jan 2027 23:09:21 GMT"
   },
   {
-   "t": "USA-News | Neue Angriffe gegen Iran? Trump äußert sich - T-Online",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZFJPY0pObEt4Ujl2RXlFUElQV0xJQ0g3UGZGdFR4ZDNxcl9yRlU1ZUFHZm5jZlFjSXYzT2ZVS3lxdjBtZU9RWFhMVnNGTXZfOHoyRTIzM3p2NDBtU0JGWE9HVXNES2FPUWl0NWRlVmd4R0pEX0JiWGMtRFMydWY0MlRKWUN4M203SEZtZHBLZk16MjVVUGpFVjdrUHZaMG5oSnFucXB2SlhSRjJRMDVYVUpaY1RBSmVWNG5r?oc=5",
-   "pub": "Fri, 01 Jan 2027 13:47:48 GMT"
+   "t": "Schlägt Trump heute Nacht gegen den Iran zu? Hinweise verdichten sich - BILD",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdURqRnR6ZmMybjZ6ODFEX3dxREh3OTFCTGt0NmtGRlhOd2owLUVYaXR1SkFsOEJtZWVhOEZDUXUtaWd1OEpza1hseE1RTTBDcEZtUDFxd3dZZkhON3QtUTJkUlN3WnRQZTRRZVZpbjU1ODR5ZFFHc1dHS01VWXNzSUlKYS1ENmNGMTQ3RmZVNWVpeUs5dWxCTWdBZ2xVdXhfWlRyZktUSHVzN2xtSW5PV3FfTm1TcFI5a0w1QlNfRUw3dWRyRmFWNTRtQWc5Y1RYS0FNblpxR21URUZkQkRDck9EYlU?oc=5",
+   "pub": "Fri, 01 Jan 2027 22:27:27 GMT"
+  },
+  {
+   "t": "Spekulationen über erneuten US-Angriff: Großbritannien zieht Botschaftspersonal aus Iran ab - ZDFheute",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0ZaYVFxSUd3SS1HLXBCaHZ1VmNMOXpaZnN1TXBQSTlscmpkWlhPTUJKY3VzR0J0T2VFeEhfY3c1ZHdxcmNBX2JLZUo1bENSN2hpVjM3ckFrTGFqNlNkbVdyTVdCM1ZmcWVYLWYzaVRHZGJWVzR4eXBVb2h2aXluRVJ1cjBoRWk2U3cyQnY2cVZlWjJuamFMOVkyUlc2VHRTNzF2TS1LUGpQdw?oc=5",
+   "pub": "Fri, 01 Jan 2027 22:23:00 GMT"
   },
   {
    "t": "Beste Nebenrolle - IPG Journal",
@@ -64,44 +89,19 @@
    "pub": "Tue, 29 Dec 2026 09:38:00 GMT"
   },
   {
+   "t": "Iran-USA-Spannungen: Großbritannien zieht Botschaftspersonal aus Iran ab - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMlE3VS1lWVZmNG1ZMEJSd00xaUtNeVNrQ1UxOHdKbzJEampIWEJZQnppRzc0NTd0ZnlMNlVJejdwajJrd0gtSUcxX0dtcndIUlFXRldLR1YxcV9ZNXlHamdDay1KSDR3emgzdXRtN0dpTnlGNEQ3UWdFaDZKVHdRY2kydTRPaFl1aHktZHJJQ3hIaWRSY1VfQ0lKSWNMcE9KdlUxaGVpQk9nY3NMaUtHaWkzTjZYNGZpYVFxQ2lmaXh2NlRPSFc3NFhaWEstUk52bkl6bVo1S09uZw?oc=5",
+   "pub": "Fri, 01 Jan 2027 19:10:00 GMT"
+  },
+  {
+   "t": "Krieg: Explosionen in Teheran und Maschhad – USA und Israel greifen Iran an - WELT",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0U0S051WXgzT2pQeE9QeUJSd2RZWGFKeElKWV9uUWJzWGtTckJtZllYa1FTemoyeW1KVkFEcUR2NmF5cUw0UXJubkRheEFmQmozN181MkJSMk9VZUpkMFlkdjJlT1Uwc3JHdHpydXpNdEhTWFpmcmt4eGM0LVVPX0syVV9qdWFFMXU4Vk1MNU9ad2JqU045ZF9qcTlCVlhVUjNJNUhMVF9kVFhQakw2ZTVlRHl3a0s5M1RfTnBHZnJGWlB2dUhHTXlzSXNDWHVodU9sdGtfTWs0SXlpc0E?oc=5",
+   "pub": "Fri, 01 Jan 2027 23:23:55 GMT"
+  },
+  {
    "t": "Sorge vor erneuter Eskalation: Trump: Iran benimmt sich nicht - n-tv.de",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GbzRYRUZSUjZweHYyZG1yYms2TThEWHQxdnMxZy15QmJ2TExrVEtwOG5ZNDBveEVRWlRCalB0MGdTVF9nQlhxcnRCeUpSdHdVQzUzM3BRaDR3cmhJbTNGamVCYXFxSXd2aGotSHk0NW9WWXI1WHlBZ0xtcXBDQQ?oc=5",
    "pub": "Fri, 01 Jan 2027 10:51:58 GMT"
-  },
-  {
-   "t": "„Nichts unmittelbar bevorstehend“ Trump entkräftet Spekulationen zu kurz bevorstehenden Iran-Angriffen - Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSnZvYkxETnExeTBSbTI3d2QtNFhJU2JHRGJieFU0ejdsTjY2bDdncXdidTN5R2FIcDNJekZJMmpsWnZoQlYzeF9ob3A2QWtBLWN5ZnNhR0tFU0t6dE9YZFg3YjJKakNlWnpVd3BEajNzcFhXa01NQnZmUWpyblpxWVkzOFJjc3lSYS1MZmVQSG9KYk1XcGdheE83NnFKdXFtd09OT1ZUT0NqYWFxRWxTZ2FmbmE5R19LdlFkbXRrTHVFY1paNENhS2FnNmk1VmwwMnNMS2Y5eUhfcENsNDVZM0VjNlIzSjdycjJmSnIwbw?oc=5",
-   "pub": "Fri, 01 Jan 2027 07:42:03 GMT"
-  },
-  {
-   "t": "Neue Eskalation im Iran-Krieg? Israel „auf jedes Szenario vorbereitet“ – Trump erwägt US-Militärschläge - Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWxDc3NvYVBpLTJKV01CemV0ZFFQbC0zbzhjWW1JQ2J1QnE0VnNuUmF2SGIyV0xZRlJaU0pmWWZpQmxadzgweWpoQ2JCeVJkY0prSGdyMnl6MWs1U01zRk1zejZoZmpVam52a0c5ZUNGRWVZWWpwM2IxRkpzOHV1M2owRlROOFY0cU1MeXFPdGJPOF9fRjZxenlNOWE?oc=5",
-   "pub": "Fri, 01 Jan 2027 05:42:41 GMT"
-  },
-  {
-   "t": "USA dementieren Angriff: Berichte über zahlreiche Explosionen im Süden des Iran - Berliner Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcXV1SlJRd1UxazVSM2ZTTkExaE9TVG9ESWo5amxxemtzd2ZwOUN6Y3lzOFZ4RjNmMFpMUlFKbGZWTTlmQVQ0QXlDcnBaNmJhX2dRd0ZDcU9kME1mWTFzMUcxZ19Vajg4WGpCdW9sbkVzTzhlSmNiMW1LdFQ2UE1BUDcwMjM3LVBYUVpELThfdEdBM3FLSXc5TU00aTlxTmtpd2RjZW4tRUw0aUdRT05UY0hHaDBqbHY4TVdtb0Y4Mkg3OTMxZkZPSG1wMXNkMk5W?oc=5",
-   "pub": "Fri, 01 Jan 2027 00:02:34 GMT"
-  },
-  {
-   "t": "Iran-Explosionen ungeklärt: Trump erwägt neue Angriffe - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjByTzJUYkgyVTI2V1ZYYUVseWtrTXR1VlZFdkwwb2I5OW14bEVoN2VYNEltVzktTEk0X0wzWU5DZUUyN3kzUjZTbUJDSXdQZDdUclpjZDZOMVA1alhnLXN3LUVZRmN4dzdaWkZqRjJweUxKUEhLcWRVWDdxd0NUeTdHX0NmUk92RGpkVzFzNjlaelFLQ1d3dHJwaEVwMnJLLXhScFpn?oc=5",
-   "pub": "Fri, 01 Jan 2027 14:58:22 GMT"
-  },
-  {
-   "t": "Konflikt zwischen USA und Iran: Plant Trump neue Angriffe gegen Iran? - taz.de",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWZ2RGFZVUNvaHl1dmRpYWlObEhJRWczdE5UUGstOUNQdmJOaGJkOVdNWUdsUTNqMENid3pJdHFtWWswLVUwSmt0akNPZ2hoM0p6YVRITlgyWVo3YmJ2UjFkaXE4UQ?oc=5",
-   "pub": "Thu, 31 Dec 2026 16:16:17 GMT"
-  },
-  {
-   "t": "Irankrieg: Donald Trump erwägt offenbar neue Angriffe gegen den Iran - DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObzhtT2N4WG9idVlDNGREZ2R6MHdDYVR6SllwWUNUZ0RaZ2JQeUttOGVPQ2FlRVdQc2tPWThmcFhhcEJBclZOVXpNdHRYZ01Sd2FSbHFRNEJvb1Z1S0FNZTBESG5ra2JmNzRIUDhqclRKcmU5R0NiMGstb21MWm9QVFlBR3VQUlc2bG9CSTVB?oc=5",
-   "pub": "Thu, 31 Dec 2026 03:25:39 GMT"
-  },
-  {
-   "t": "Donald Trump zum Iran-Krieg: „Der Iran benimmt sich daneben“ - BILD",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEdtUllkaGVaTGdEOW1EbExENkxwUVNSX2tHQTFwMEVkRzdCY0FxODdieGR1TjZuUWE2OFBFeHcxbDBaMy1OSWtNM3lqZmVHU3dZNG1uRGxBYWdYTW5ISDJQWVNKZWFIVlJ6eHpnSTNwSm91SlVjTG51aFBlV1BodWs5RjZWNld4ZWRWc1ZLaGNBOVR2TnBnQXhpeGJxUUVYbUtZOWJtT3ZxVlk?oc=5",
-   "pub": "Fri, 01 Jan 2027 12:52:38 GMT"
   }
  ]
 }
