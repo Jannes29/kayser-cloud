@@ -1,14 +1,14 @@
 {
- "collected_at": "2027-01-01T23:41:09Z",
+ "collected_at": "2027-01-02T06:23:29Z",
  "source": "GitHub Actions Cloud (laeuft auch bei Mac aus)",
  "quotes": {
   "USDCHF": {
    "price": 0.8743,
-   "chg1d_pct": 0.62
+   "chg1d_pct": 0.74
   },
   "USDJPY": {
    "price": 162.55,
-   "chg1d_pct": 0.08
+   "chg1d_pct": -0.11
   },
   "GBPCAD": {
    "price": 1.8334,
@@ -16,15 +16,15 @@
   },
   "AUDJPY": {
    "price": 105.384,
-   "chg1d_pct": 0.26
+   "chg1d_pct": -0.29
   },
   "EURUSD": {
    "price": 1.0544,
-   "chg1d_pct": -0.5
+   "chg1d_pct": -0.8
   },
   "GBPCHF": {
-   "price": 1.1082,
-   "chg1d_pct": 0.42
+   "price": 1.1089,
+   "chg1d_pct": 0.48
   },
   "WTI": {
    "err": "'close'"
@@ -44,14 +44,29 @@
  },
  "headlines": [
   {
-   "t": "Iran meldet Explosionen in mehreren Städten - DIE ZEIT",
+   "t": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzE2ckVsTk5TUmxqTnNjWi02MGRQOEpnU3JHajlQVW1uMzFaWEYwZjhtSWRCTkk5c1pDcGVveUhVcmRCSl9sVWZyWXBJNjV4UzdZZzFUNGZ5Y3NnTjJKVlBLU1VUSnZGQldIMGZ1RWo4OFlZYlFLb3pseGJqa1JwUDZFaF9yVm5Ja0Z2bWhETGpMSjN5MEJ2V0N0VTdXN25xTGV0VDhPUXE5N01mc09JeHpXNWFxWWk1emN5cWJsWE93MTRMTjJV?oc=5",
+   "pub": "Sat, 02 Jan 2027 05:46:48 GMT"
+  },
+  {
+   "t": "Meinung: Die Lage am Morgen - Neuer US-Kongress, Laura Dahlmeier - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY05aaFlEWl9XeGlGV3lJQUxfZ2FteGtKSzBLQ2VVRi1OMmNlUGdXaWNobG4tUnktVk9TTE1rTkRSREhNbzdlZXk4M3pKX3FrUzBUV0tGYXVhLXZNakFEVWVwX0ZEXzZfODJneDFDdUc1amIyMmhZZ0Z3ajlMdE1GVlN2Q2lVNVU1TjRtb2thbmFYMXFLd0tsZ3d4OVRkdk9uakdwYWQ3Q2FmS0paSUJXb01wZ2JaR1FJZksyV29aSDJJdnV4cDNCTlZTUjdNVV9XaVEw?oc=5",
+   "pub": "Sat, 02 Jan 2027 05:21:00 GMT"
+  },
+  {
+   "t": "Michael Heussen, ARD New York, zu den Angriffen auf Iran - tagesschau.de",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MeFg1dHByMEJ6aXNSODBGSHM3eGx5SXFnQW45TzcxODRVU0g3T3NMbUVYa0hRZUdXU0ZfTUc3U19GdW5nTERVUm1feXVqQnVhX1FmT0FoakJ1VTc4TE5v?oc=5",
+   "pub": "Sat, 02 Jan 2027 00:47:08 GMT"
+  },
+  {
+   "t": "Irankrieg: USA und Israel greifen den Iran erneut an - DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0VDWjVRNWltVXlObFFTQmQwVVpoemV3V1l6clFuaDlBQjFzVzdYVHR2RzZ6dm1Tbmx2dFAtME9RaVBoaUU4Mm52dlVtUjdGSXkxaGIxY1g2YTg4LUNjaW5ZNXNQMVZocFIyc2VPZ1UxLWhFZVNLS2lJM3NrX2RTME15NzU1UjU1MFVSS1B5azI0UQ?oc=5",
    "pub": "Fri, 01 Jan 2027 23:06:34 GMT"
   },
   {
-   "t": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTzRuNHN4UmdpTjNITXQzd3NRWVJ6Zi1yRjZnQ0EwTWJWbFZTOW9ZYmJPX2pGMnBfOGp6UHctWkhkTno4aGtjNmRhQzdmU2htUmNTNThPTzJlQ2dGeHBkQ2w4YnNFLVo1ajlfY2lRTmRDdHJycGpfbnVxTnFZTElKVmRyOWRRVE9kdVBfTXE0a01tSTNHenVrcUQyWWJWU3RHSWR4QkhUVjNMQzA5dWotMi1FcTNpUEpQdl8xbU1UQnU4alJBUS15VEg0b054a29qV2o4dGUxbXFQZw?oc=5",
-   "pub": "Fri, 01 Jan 2027 22:00:00 GMT"
+   "t": "Krieg in Nahost: USA und Israel greifen Iran an - Politik - SZ.de - SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZEdWaWZjM0RHa3RHcUM0R1Z6d0RFMENwV25wcjM1enZVVzNlWGtIVG9QejBuaXdPMlg5TDNydDQyZC1EMmFzU3JxN1NVczVPTklDZS1kQlNWbUZrYVRMU3RWV0NKYUxqUjRDUjVEeUdoeEo4d1M3ZzBlSVJ3Z0RPcVRjazJqOEp5MWR3ZlhYdHJyRGxUOG1zQlhQVGkyZXJNUkNfajJYdFdvRjF1M2hFSnZYZHVlb0N1NWFXbHk2NVdFcTNwTUdKTENUNXJHYVVWZFp6dGE4MmNjR1h6dHc?oc=5",
+   "pub": "Sat, 02 Jan 2027 00:21:53 GMT"
   },
   {
    "t": "Krieg in Nahost: Trump berät über Iran – US-Medien spekulieren über aggressive Luftangriffe - WELT",
@@ -59,49 +74,34 @@
    "pub": "Fri, 01 Jan 2027 22:23:45 GMT"
   },
   {
-   "t": "\"Beispiellose Wirtschaftskrise\": Iran warnt USA vor Angriff - Trump berät wohl mit Sicherheitsteam - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHkwU2VtWmMxcnBrbDROekVld05RWWFnajkzVnlaZjB2NU00Z1hCN01lX3YyWTN5LThIVFc2c2YtX0wxa0YzNWczRmFlam5aaTJaWkpDMGdINEduamlaMWxmRVJhSVY0V1JlSTJFRUwyZjMyamZmMXE0b0VXM3BFeUVrZGgtQlkxMWJ0bno3dncwTnRSR1UybVdKMWJmUzh2UkdFOVg1UjZhR1l4?oc=5",
-   "pub": "Fri, 01 Jan 2027 21:21:25 GMT"
-  },
-  {
-   "t": "Trump entkräftet Spekulationen über kurz bevorstehenden Angriff auf Iran - Jüdische Allgemeine",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNG5fY2thbVMwRE5YcGJfNE9UZ2VfZ2xadXRTWkdYZ2NPd3ppLUhCc2FOTkVFc0ZMZWNJamJJNlZuR3JfR2RwZFlYTjV3QWJBMTBkT0dxdjJqUF9BQl8tZ2lVNFFoTnVfcFh6N1RpTXV6N0NrUFR0ZnNmNkI2a3d6MXpFN0wwYlp6ZjJYSE9nWkNVcTZTc2I0ZWJvWGlsVmZWd3NvZnh3YTVvOVpCRl83ODNnOFE4STBUcXc?oc=5",
-   "pub": "Fri, 01 Jan 2027 08:07:00 GMT"
-  },
-  {
-   "t": "Berlin / Brandenburg: Medien: USA und Israel greifen Iran an - Der Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTllYVHpHckZvMXZKV3dRcGpmS0FjTlF6djVXZEZPZXA5RHYzamp0Snp1eVRBbmlHSWdPRC1IVVM0MWZFanoxQmo4TFJfQlJ2ZDBKVTk0RHpCbkcxZ1hFemhuZ3dfLVZlN1VtNDhuRnItZXRPSXk4cWdHZXFyOXAwNm1lRVdjc09VV2VTQm0tNUdEc2dtejVnNkdHWnprM3ZUZ3NNcmpqU3BEVnk4SVd0YjVEUG9iUU8tMkE?oc=5",
-   "pub": "Fri, 01 Jan 2027 23:09:21 GMT"
-  },
-  {
-   "t": "Schlägt Trump heute Nacht gegen den Iran zu? Hinweise verdichten sich - BILD",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdURqRnR6ZmMybjZ6ODFEX3dxREh3OTFCTGt0NmtGRlhOd2owLUVYaXR1SkFsOEJtZWVhOEZDUXUtaWd1OEpza1hseE1RTTBDcEZtUDFxd3dZZkhON3QtUTJkUlN3WnRQZTRRZVZpbjU1ODR5ZFFHc1dHS01VWXNzSUlKYS1ENmNGMTQ3RmZVNWVpeUs5dWxCTWdBZ2xVdXhfWlRyZktUSHVzN2xtSW5PV3FfTm1TcFI5a0w1QlNfRUw3dWRyRmFWNTRtQWc5Y1RYS0FNblpxR21URUZkQkRDck9EYlU?oc=5",
-   "pub": "Fri, 01 Jan 2027 22:27:27 GMT"
+   "t": "Krieg in Nahost eskaliert erneut: Israel und USA greifen Iran mit Raketen und Drohnen an - Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVGxRQ3VRMkZhbnVYLW8wdnVSVmtpdFEwam54SWw4amlsdjFqYzMzUkkzZTVZd01USmh3THg3RktfbUdlVzlFZHFpLWNlWEdZWWFTbUZDMTVoOTNITkJhU2VTLTNqMDRodno0ZWd3VGRJeFhZcmxOT0lYX1I5ZFB0RGVabUJVUWR4ems2V3FNS1FhNXhoSzFFQTBpcldNOEVlbWlueGowVDF4NVRoN3NXTE5HYjl4M0prVGF6ZWhCVGh6NkZtMGU1dXdYZ1FocXRrc3l3WVlQY3Jjdw?oc=5",
+   "pub": "Sat, 02 Jan 2027 00:12:00 GMT"
   },
   {
    "t": "Spekulationen über erneuten US-Angriff: Großbritannien zieht Botschaftspersonal aus Iran ab - ZDFheute",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0ZaYVFxSUd3SS1HLXBCaHZ1VmNMOXpaZnN1TXBQSTlscmpkWlhPTUJKY3VzR0J0T2VFeEhfY3c1ZHdxcmNBX2JLZUo1bENSN2hpVjM3ckFrTGFqNlNkbVdyTVdCM1ZmcWVYLWYzaVRHZGJWVzR4eXBVb2h2aXluRVJ1cjBoRWk2U3cyQnY2cVZlWjJuamFMOVkyUlc2VHRTNzF2TS1LUGpQdw?oc=5",
-   "pub": "Fri, 01 Jan 2027 22:23:00 GMT"
+   "pub": "Sat, 02 Jan 2027 01:11:00 GMT"
   },
   {
-   "t": "Beste Nebenrolle - IPG Journal",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmJ4cGNKWEt3d2ZxOUdpc0R4clgyZElKMndIM2dFem5kcFYxZ3ZpZ2c1U2I0cUNKWkhGOThuNEx5b3QzY2xHYjUtX0M0N3I5UmlzVDhnREJ2Z2gwWUpVc0w2TlNFOE5LcGUyWS1wSkstTWpDSFQ2OFo0WTc3TFh4R1E1Q18?oc=5",
-   "pub": "Tue, 29 Dec 2026 09:38:00 GMT"
+   "t": "US-Angriffe auf den Iran: US-Demokraten wollen Irankrieg beenden - DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0dqVjRrUFdKOGE4VFJMWUFfMUdvUkZudHloZGFfRzVncW4zTHUzdmNmTUVGbkI3eVRHOW8xZ3A0aXRBVWYwQUpZOFhlS2FVeFBYaWY2QklHT1FfdkJqWHhhY2tBbnF1ZEZxOGxZT1JvcWpwR05SbnA2ZVFKT2w2THlyUjVBWUd4YW9weWRpRGxuUXhKMHdGelBVdG5vZ1RyU3c?oc=5",
+   "pub": "Sat, 02 Jan 2027 01:44:28 GMT"
   },
   {
-   "t": "Iran-USA-Spannungen: Großbritannien zieht Botschaftspersonal aus Iran ab - Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMlE3VS1lWVZmNG1ZMEJSd00xaUtNeVNrQ1UxOHdKbzJEampIWEJZQnppRzc0NTd0ZnlMNlVJejdwajJrd0gtSUcxX0dtcndIUlFXRldLR1YxcV9ZNXlHamdDay1KSDR3emgzdXRtN0dpTnlGNEQ3UWdFaDZKVHdRY2kydTRPaFl1aHktZHJJQ3hIaWRSY1VfQ0lKSWNMcE9KdlUxaGVpQk9nY3NMaUtHaWkzTjZYNGZpYVFxQ2lmaXh2NlRPSFc3NFhaWEstUk52bkl6bVo1S09uZw?oc=5",
-   "pub": "Fri, 01 Jan 2027 19:10:00 GMT"
+   "t": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten - Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTzRuNHN4UmdpTjNITXQzd3NRWVJ6Zi1yRjZnQ0EwTWJWbFZTOW9ZYmJPX2pGMnBfOGp6UHctWkhkTno4aGtjNmRhQzdmU2htUmNTNThPTzJlQ2dGeHBkQ2w4YnNFLVo1ajlfY2lRTmRDdHJycGpfbnVxTnFZTElKVmRyOWRRVE9kdVBfTXE0a01tSTNHenVrcUQyWWJWU3RHSWR4QkhUVjNMQzA5dWotMi1FcTNpUEpQdl8xbU1UQnU4alJBUS15VEg0b054a29qV2o4dGUxbXFQZw?oc=5",
+   "pub": "Fri, 01 Jan 2027 22:00:00 GMT"
   },
   {
-   "t": "Krieg: Explosionen in Teheran und Maschhad – USA und Israel greifen Iran an - WELT",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0U0S051WXgzT2pQeE9QeUJSd2RZWGFKeElKWV9uUWJzWGtTckJtZllYa1FTemoyeW1KVkFEcUR2NmF5cUw0UXJubkRheEFmQmozN181MkJSMk9VZUpkMFlkdjJlT1Uwc3JHdHpydXpNdEhTWFpmcmt4eGM0LVVPX0syVV9qdWFFMXU4Vk1MNU9ad2JqU045ZF9qcTlCVlhVUjNJNUhMVF9kVFhQakw2ZTVlRHl3a0s5M1RfTnBHZnJGWlB2dUhHTXlzSXNDWHVodU9sdGtfTWs0SXlpc0E?oc=5",
-   "pub": "Fri, 01 Jan 2027 23:23:55 GMT"
+   "t": "Nahost - Präsident Trump: USA haben erneut Luftangriffe auf den Iran geflogen - auch israelisches Militär bestätigt gemeinsame Angriffe - Deutschlandfunk",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMllKaEJOdDFZQUNWUzY5U2hkQ3N2eHpKNTI0ZWdEbXluQlJQRzVuTjNEX3NxMmlCc042cHhqWmVmVE9iYVhqb1lkMHA0Wkp3YlhzeC1RNGtmMkpFVkZ2MjVDandlRGJkMjRSLWpOQzJraFU5a3haNERpXzExYzVMMXFXWDl1WG5qb1BzWllGc3ZpZVBKdHBTdUNEMDEyTFpZVk1iaEhPdXRnT2o1a0hkbmRwaEt3UFU5LUpIb3QyRGM1aDNSUzhvQ2l0QUtHemhkVVM5Q1BnWQ?oc=5",
+   "pub": "Sat, 02 Jan 2027 02:16:50 GMT"
   },
   {
-   "t": "Sorge vor erneuter Eskalation: Trump: Iran benimmt sich nicht - n-tv.de",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GbzRYRUZSUjZweHYyZG1yYms2TThEWHQxdnMxZy15QmJ2TExrVEtwOG5ZNDBveEVRWlRCalB0MGdTVF9nQlhxcnRCeUpSdHdVQzUzM3BRaDR3cmhJbTNGamVCYXFxSXd2aGotSHk0NW9WWXI1WHlBZ0xtcXBDQQ?oc=5",
-   "pub": "Fri, 01 Jan 2027 10:51:58 GMT"
+   "t": "Israel und USA greifen Iran an – Alarmsirenen in Israel - tagesschau.de",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JQUZDUXNfUGxSaVlzNFI2OGg1TTBTdlZ1RGF5b1hhVjFCNnFBVExDWVUtMUQtZzRZcGlpeWE2T0ZGS203bFh6TjBkVUlKb054YmZHRlhrS3F1c2dVdlVabDFldjF1SVpOa0dqNGZR?oc=5",
+   "pub": "Sat, 02 Jan 2027 00:00:01 GMT"
   }
  ]
 }
